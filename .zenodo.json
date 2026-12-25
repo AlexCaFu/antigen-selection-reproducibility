@@ -63,12 +63,5 @@
     "cluster bootstrap",
     "score degeneracy"
   ],
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/AlexCaFu/antigen-selection-reproducibility",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    }
-  ],
   "description": "Analysis code, curated sequence data with checksums, result files, figure scripts, two independent base R reimplementations and the full defect register for a study of whether conservation-based antigen selection reproduces across 31 viral antigens and five conservation scores, taking measles virus haemagglutinin and fusion protein as a worked pair. Every result file is produced by a single documented run of RUN_ALL.sh and verified by RUN_R.sh. The study concerns selection procedures and methodology. It identifies no vaccine candidate and makes no claim that any peptide is immunogenic, protective or safe. Peptide records are reproduced from the Immune Epitope Database with acknowledgement."
 }

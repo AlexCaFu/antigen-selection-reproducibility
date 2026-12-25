@@ -1932,3 +1932,10 @@ the documented run, and rerendering it would alter only its embedded timestamp.
 
 With this closed, no number in the manuscript traces to a result file without a deposited script
 that produces it.
+
+**66, continued.** The hand-added entry was removed rather than repointed. Zenodo's GitHub
+integration already records the repository in its own `code:codeRepository` field, which the record
+displays under Software, so the entry in `.zenodo.json` duplicated a link Zenodo supplies and added
+only a tag that could go stale. Verified on the edit form for record 25640445: the repository URL is
+held independently of the related-works list, so removing the latter loses nothing. The published
+v1.0.1 record was corrected the same way, as a metadata edit, which does not move the DOI.
