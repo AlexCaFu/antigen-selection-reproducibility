@@ -1901,3 +1901,34 @@ than trusting the release. The field now names the repository rather than a tag,
 stale again, and the version-specific binding is carried by the Zenodo version DOI itself, which is
 what the manuscript cites. The published v1.0.1 record needs the same correction applied by hand,
 which Zenodo permits as a metadata edit without affecting the DOI.
+
+**67. The last untraced result file now has a generator, and it reproduces the file byte for
+byte.** `results/score_grid_saturation.json`, which Figure 4 reads, was carried forward from an
+earlier session with no deposited script that writes it. Open since round 17 and flagged in every
+report since. `67_score_grid_saturation.py` now recomputes every field from the curated sequences
+and from deposited result files. Its output is byte-identical to the carried-forward file: 217
+fields compared, 0 differ, and the same sha256.
+
+Two field definitions had to be recovered rather than read, and both were confirmed against all 31
+antigens before anything was written. `grid_values` is the number of values the integer window score
+can take, which is w times the quantity n minus the ceiling of n over 20, plus one: each position's
+modal count is at most n and at least the ceiling of n over 20, because twenty residues cannot cover
+n sequences without one occurring that often, and a window score sums w such counts. `attainable` is
+the smaller of that grid and the window count, which is the binding constraint on how many distinct
+values can be observed. `observed_distinct` was not back-derived from the saturation figure; it is
+computed from the sequences as the number of distinct integer window sums, and it reproduces the
+carried value for every antigen.
+
+The script fails rather than writes on three conditions: fewer than 31 antigens assembled, a
+disagreement with the carried-forward file, or a disagreement with the distinct-score fraction that
+`29_rbo_selfbaseline.py` reports independently. It also fails if the attainable grid ever stops
+exceeding the window count, which is the claim Figure 4 annotates. On this panel the grid exceeds
+the window count by 2.1 to 294.4 fold, so ties are not forced by the coarseness of the score. The
+step is now in `RUN_ALL.sh` after 65 and before the figure block, since Figure 4 reads its output
+and it needs `rbo_self_baseline.json` from step 29.
+
+The figures were not regenerated. The input file is byte-identical, so Figure 4 is unchanged from
+the documented run, and rerendering it would alter only its embedded timestamp.
+
+With this closed, no number in the manuscript traces to a result file without a deposited script
+that produces it.

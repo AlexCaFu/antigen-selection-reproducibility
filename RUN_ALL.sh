@@ -66,6 +66,8 @@ NSEQ_MAP=100000 run scripts/62_epitope_mapping_audit.py
 run scripts/66_epitope_paired_comparison.py
 run scripts/64_chance_match.py
 run scripts/65_measles_summary.py
+# Needs rbo_self_baseline.json from step 29 and must precede Figure 4, which reads its output.
+run scripts/67_score_grid_saturation.py
 run scripts/52_deposit_untraced.py
 
 # Figures last, so every panel is drawn from the results this run produced.
