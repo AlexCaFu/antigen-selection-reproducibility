@@ -425,7 +425,7 @@ module.exports = {
  "decl": [
   [
    "Data availability",
-   "All sequence data were retrieved from public databases. Retrieval scripts, the provenance record for every accession with its retrieval date, the curation ledger, the panel background composition and all result files in JSON are deposited in the repository accompanying this article. No new sequences were generated. The deposit is archived at Zenodo under DOI [ZENODO DOI TO BE INSERTED AFTER MINTING] and mirrored at https://github.com/AlexCaFu/antigen-selection-reproducibility. The deterministic columns of Table 3 and the panel-wide quantities trace to results/multiscore.json, which holds the 400 resample run. The bootstrap column of Table 3 and the corresponding values in Figure 5 are the 3,000 resample means and trace to results/bootstrap_mcse.json."
+   "All sequence data were retrieved from public databases. Retrieval scripts, the provenance record for every accession with its retrieval date, the curation ledger, the panel background composition and all result files in JSON are deposited in the repository accompanying this article. No new sequences were generated. The exact state of the deposit analysed here is archived at Zenodo under DOI 10.5281/zenodo.25638694, which corresponds to release v1.0.0 of https://github.com/AlexCaFu/antigen-selection-reproducibility. The concept DOI 10.5281/zenodo.25638692 resolves to the most recent version. The deterministic columns of Table 3 and the panel-wide quantities trace to results/multiscore.json, which holds the 400 resample run. The bootstrap column of Table 3 and the corresponding values in Figure 5 are the 3,000 resample means and trace to results/bootstrap_mcse.json."
   ],
   [
    "Code availability",
