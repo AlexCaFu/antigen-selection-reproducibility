@@ -1,0 +1,76 @@
+============================================================
+ Independent verification, antigen-selection-reproducibility
+ started Wed Dec 23 12:20:50 CET 2026
+  R version 4.3.3 (2024-02-29) 
+============================================================
+
+[1/4] Checksums of every deposited file
+      MANIFEST verified: every file matches its recorded checksum.
+
+[2/4] Deterministic quantities, Python against base R, 566 comparisons
+CHIKV_E1           n=   433 L= 439  deterministic fields checked
+CMV_gB             n=   241 L= 907  deterministic fields checked
+DENV1_E            n=  3505 L= 495  deterministic fields checked
+DENV2_E            n=  5463 L= 495  deterministic fields checked
+DENV3_E            n=  1243 L= 493  deterministic fields checked
+DENV4_E            n=  1149 L= 495  deterministic fields checked
+EV71_VP1           n=  3114 L= 297  deterministic fields checked
+Ebola_GP           n=  2186 L= 676  deterministic fields checked
+HBV_HBsAg          n=  1104 L= 226  deterministic fields checked
+HPV16_L1           n=  1008 L= 531  deterministic fields checked
+InfluenzaA_H1_HA   n=  3558 L= 566  deterministic fields checked
+InfluenzaA_H3_HA   n= 19215 L= 566  deterministic fields checked
+InfluenzaA_H5_HA   n=  4003 L= 567  deterministic fields checked
+InfluenzaA_N2_NA   n=  4519 L= 469  deterministic fields checked
+InfluenzaB_HA      n=  1787 L= 582  deterministic fields checked
+JEV_E              n=   988 L= 500  deterministic fields checked
+Mumps_F            n=  1509 L= 538  deterministic fields checked
+Mumps_HN           n=   138 L= 582  deterministic fields checked
+Polio_VP1          n=  1414 L= 302  deterministic fields checked
+RSV_F              n= 18459 L= 574  deterministic fields checked
+RSV_G              n=   898 L= 321  deterministic fields checked
+Rabies_G           n=  2953 L= 524  deterministic fields checked
+Rotavirus_VP4      n=  1017 L= 775  deterministic fields checked
+Rotavirus_VP7      n=  1958 L= 326  deterministic fields checked
+Rubella_E1         n=   141 L= 481  deterministic fields checked
+SARSCoV2_N         n=  4404 L= 416  deterministic fields checked
+SARSCoV2_S         n=  1090 L=1269  deterministic fields checked
+VZV_gE             n=   160 L= 623  deterministic fields checked
+WNV_E              n=   247 L= 472  deterministic fields checked
+Measles_H          n=  4185 L= 617  deterministic fields checked
+Measles_F          n=  3066 L= 550  deterministic fields checked
+
+566 deterministic comparisons, 0 disagreements
+      done, output written to results/r_verification_local.tsv
+
+[3/4] Bootstrap quantities, compared within Monte Carlo error
+      resamples: 300   antigens: Measles_H,Measles_F,VZV_gE,CHIKV_E1
+      raise with:  BOOT_B=4000 BOOT_AG=all bash run_verification.sh
+antigen          w           R   python     diff    R_mcse
+Measles_H        9      0.6822   0.6785  +0.0037    0.0082
+Measles_H        15     0.9007   0.9000  +0.0007    0.0050
+Measles_F        9      0.5352   0.5312  +0.0040    0.0063
+Measles_F        15     0.4610   0.4726  -0.0116    0.0073
+VZV_gE           9      0.9429   0.9413  +0.0016    0.0015
+VZV_gE           15     0.9112   0.9093  +0.0019    0.0022
+CHIKV_E1         9      0.8015   0.7975  +0.0040    0.0042
+CHIKV_E1         15     0.7942   0.7922  +0.0020    0.0061
+      done, output written to results/r_bootstrap_local.txt
+
+[4/4] The analyses added in December 2026
+Independent base R check of the December 2026 analyses
+R version: R version 4.3.3 (2024-02-29) 
+
+PASS    distinct scores give correlation 1                 min 1.000000000000
+PASS    all tied averages zero                             mean 0.0037, sd 0.0689
+PASS    deposited worst case is below one half             deposited minimum 0.4885
+PASS    uniform background reproduces the entropy ordering CHIKV_E1.fasta.gz: correlation 1.0000000000
+PASS    background change moves the selected tier          CHIKV_E1.fasta.gz relent w9: tier Jaccard 0.2903, deposited panel median 0.3793
+PASS    threshold falls as persistence rises               0.550, 0.330, 0.250
+
+6 passed, 0 failed
+
+============================================================
+ ALL CHECKS PASSED
+ finished Wed Dec 23 12:21:39 CET 2026
+============================================================

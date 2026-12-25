@@ -1,0 +1,7 @@
+Independent base R check of the five-score analysis
+R version: R version 4.3.3 (2024-02-29) 
+
+PASS    deposited BLOSUM62 matches known entries             9 of 9 checked entries agree, matrix symmetric
+...............................
+
+PASS    five-score deterministic fields, Python against base R 2232 fields compared, 0 disagreements

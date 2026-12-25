@@ -1,0 +1,188 @@
+{
+  "CHIKV_E1": {
+    "taxid": "37124",
+    "family": "Togaviridae",
+    "scientific_name": "Chikungunya virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Alsuviricetes; Martellivirales; Togaviridae; Alphavirus; Alphavirus chikungunya"
+  },
+  "CMV_gB": {
+    "taxid": "10359",
+    "family": "Orthoherpesviridae",
+    "scientific_name": "Human betaherpesvirus 5",
+    "lineage": "Viruses; Duplodnaviria; Heunggongvirae; Peploviricota; Herviviricetes; Herpesvirales; Orthoherpesviridae; Betaherpesvirinae; Cytomegalovirus; Cytomegalovirus humanbeta5"
+  },
+  "DENV1_E": {
+    "taxid": "11053",
+    "family": "Flaviviridae",
+    "scientific_name": "dengue virus type 1",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes; Amarillovirales; Flaviviridae; Orthoflavivirus; Euflavivirus; Orthoflavivirus denguei; Dengue virus"
+  },
+  "DENV2_E": {
+    "taxid": "11060",
+    "family": "Flaviviridae",
+    "scientific_name": "dengue virus type 2",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes; Amarillovirales; Flaviviridae; Orthoflavivirus; Euflavivirus; Orthoflavivirus denguei; Dengue virus"
+  },
+  "DENV3_E": {
+    "taxid": "11069",
+    "family": "Flaviviridae",
+    "scientific_name": "dengue virus type 3",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes; Amarillovirales; Flaviviridae; Orthoflavivirus; Euflavivirus; Orthoflavivirus denguei; Dengue virus"
+  },
+  "DENV4_E": {
+    "taxid": "11070",
+    "family": "Flaviviridae",
+    "scientific_name": "dengue virus type 4",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes; Amarillovirales; Flaviviridae; Orthoflavivirus; Euflavivirus; Orthoflavivirus denguei; Dengue virus"
+  },
+  "EV71_VP1": {
+    "taxid": "39054",
+    "family": "Picornaviridae",
+    "scientific_name": "Enterovirus A71",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Pisuviricota; Pisoniviricetes; Picornavirales; Picornaviridae; Ensavirinae; Enterovirus; Enterovirus alphacoxsackie; Enterovirus A"
+  },
+  "Ebola_GP": {
+    "taxid": "186538",
+    "family": "Filoviridae",
+    "scientific_name": "Zaire ebolavirus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Filoviridae; Orthoebolavirus; Orthoebolavirus zairense"
+  },
+  "HBV_HBsAg": {
+    "taxid": "10407",
+    "family": "Hepadnaviridae",
+    "scientific_name": "Hepatitis B virus",
+    "lineage": "Viruses; Riboviria; Pararnavirae; Artverviricota; Revtraviricetes; Blubervirales; Hepadnaviridae; Orthohepadnavirus; Orthohepadnavirus hominoidei"
+  },
+  "HPV16_L1": {
+    "taxid": "333760",
+    "family": "Papillomaviridae",
+    "scientific_name": "Human papillomavirus 16",
+    "lineage": "Viruses; Floreoviria; Shotokuvirae; Cossaviricota; Papovaviricetes; Zurhausenvirales; Papillomaviridae; Firstpapillomavirinae; Alphapapillomavirus; Alphapapillomavirus 9"
+  },
+  "InfluenzaA_H1_HA": {
+    "taxid": "11320",
+    "family": "Orthomyxoviridae",
+    "scientific_name": "Influenza A virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Polyploviricotina; Insthoviricetes; Articulavirales; Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus influenzae"
+  },
+  "InfluenzaA_H3_HA": {
+    "taxid": "11320",
+    "family": "Orthomyxoviridae",
+    "scientific_name": "Influenza A virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Polyploviricotina; Insthoviricetes; Articulavirales; Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus influenzae"
+  },
+  "InfluenzaA_H5_HA": {
+    "taxid": "11320",
+    "family": "Orthomyxoviridae",
+    "scientific_name": "Influenza A virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Polyploviricotina; Insthoviricetes; Articulavirales; Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus influenzae"
+  },
+  "InfluenzaA_N2_NA": {
+    "taxid": "11320",
+    "family": "Orthomyxoviridae",
+    "scientific_name": "Influenza A virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Polyploviricotina; Insthoviricetes; Articulavirales; Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus influenzae"
+  },
+  "InfluenzaB_HA": {
+    "taxid": "11520",
+    "family": "Orthomyxoviridae",
+    "scientific_name": "Influenza B virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Polyploviricotina; Insthoviricetes; Articulavirales; Orthomyxoviridae; Betainfluenzavirus; Betainfluenzavirus influenzae"
+  },
+  "JEV_E": {
+    "taxid": "11072",
+    "family": "Flaviviridae",
+    "scientific_name": "Japanese encephalitis virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes; Amarillovirales; Flaviviridae; Orthoflavivirus; Euflavivirus; Orthoflavivirus japonicum"
+  },
+  "Measles_F": {
+    "taxid": "11234",
+    "family": "Paramyxoviridae",
+    "scientific_name": "Measles morbillivirus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Paramyxoviridae; Orthoparamyxovirinae; Morbillivirus; Morbillivirus hominis"
+  },
+  "Measles_H": {
+    "taxid": "11234",
+    "family": "Paramyxoviridae",
+    "scientific_name": "Measles morbillivirus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Paramyxoviridae; Orthoparamyxovirinae; Morbillivirus; Morbillivirus hominis"
+  },
+  "Mumps_F": {
+    "taxid": "2560602",
+    "family": "Paramyxoviridae",
+    "scientific_name": "Mumps orthorubulavirus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Paramyxoviridae; Rubulavirinae; Orthorubulavirus; Orthorubulavirus parotitidis"
+  },
+  "Mumps_HN": {
+    "taxid": "2560602",
+    "family": "Paramyxoviridae",
+    "scientific_name": "Mumps orthorubulavirus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Paramyxoviridae; Rubulavirinae; Orthorubulavirus; Orthorubulavirus parotitidis"
+  },
+  "Polio_VP1": {
+    "taxid": "12080",
+    "family": "Picornaviridae",
+    "scientific_name": "Poliovirus 1",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Pisuviricota; Pisoniviricetes; Picornavirales; Picornaviridae; Ensavirinae; Enterovirus; Enterovirus coxsackiepol; Enterovirus C"
+  },
+  "RSV_F": {
+    "taxid": "11250",
+    "family": "Pneumoviridae",
+    "scientific_name": "human respiratory syncytial virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae; Orthopneumovirus; Orthopneumovirus hominis"
+  },
+  "RSV_G": {
+    "taxid": "11250",
+    "family": "Pneumoviridae",
+    "scientific_name": "human respiratory syncytial virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Pneumoviridae; Orthopneumovirus; Orthopneumovirus hominis"
+  },
+  "Rabies_G": {
+    "taxid": "11292",
+    "family": "Rhabdoviridae",
+    "scientific_name": "Lyssavirus rabies",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Negarnaviricota; Haploviricotina; Monjiviricetes; Mononegavirales; Rhabdoviridae; Alpharhabdovirinae; Lyssavirus"
+  },
+  "Rotavirus_VP4": {
+    "taxid": "28875",
+    "family": "Sedoreoviridae",
+    "scientific_name": "Rotavirus A",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Duplornaviricota; Resentoviricetes; Reovirales; Sedoreoviridae; Rotavirus; Rotavirus alphagastroenteritidis"
+  },
+  "Rotavirus_VP7": {
+    "taxid": "28875",
+    "family": "Sedoreoviridae",
+    "scientific_name": "Rotavirus A",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Duplornaviricota; Resentoviricetes; Reovirales; Sedoreoviridae; Rotavirus; Rotavirus alphagastroenteritidis"
+  },
+  "Rubella_E1": {
+    "taxid": "11041",
+    "family": "Matonaviridae",
+    "scientific_name": "Rubella virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Alsuviricetes; Hepelivirales; Matonaviridae; Rubivirus; Rubivirus rubellae"
+  },
+  "SARSCoV2_N": {
+    "taxid": "2697049",
+    "family": "Coronaviridae",
+    "scientific_name": "Severe acute respiratory syndrome coronavirus 2",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Pisuviricota; Pisoniviricetes; Nidovirales; Cornidovirineae; Coronaviridae; Orthocoronavirinae; Betacoronavirus; Sarbecovirus; Betacoronavirus pandemicum"
+  },
+  "SARSCoV2_S": {
+    "taxid": "2697049",
+    "family": "Coronaviridae",
+    "scientific_name": "Severe acute respiratory syndrome coronavirus 2",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Pisuviricota; Pisoniviricetes; Nidovirales; Cornidovirineae; Coronaviridae; Orthocoronavirinae; Betacoronavirus; Sarbecovirus; Betacoronavirus pandemicum"
+  },
+  "VZV_gE": {
+    "taxid": "10335",
+    "family": "Orthoherpesviridae",
+    "scientific_name": "Human alphaherpesvirus 3",
+    "lineage": "Viruses; Duplodnaviria; Heunggongvirae; Peploviricota; Herviviricetes; Herpesvirales; Orthoherpesviridae; Alphaherpesvirinae; Varicellovirus; Varicellovirus humanalpha3"
+  },
+  "WNV_E": {
+    "taxid": "11082",
+    "family": "Flaviviridae",
+    "scientific_name": "West Nile virus",
+    "lineage": "Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes; Amarillovirales; Flaviviridae; Orthoflavivirus; Euflavivirus; Orthoflavivirus nilense"
+  }
+}

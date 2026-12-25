@@ -1,0 +1,307 @@
+{
+  "InfluenzaA_H1_HA": {
+    "usable_accession": "Q8JUU5",
+    "reference_length": 566,
+    "epitope_records": 137,
+    "coverage_pct": 99.8,
+    "coverage_positive_pct": 30.7,
+    "mean_density": 3.43,
+    "max_density": 15,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "InfluenzaA_H3_HA": {
+    "usable_accession": "Q8JUU5",
+    "reference_length": 566,
+    "epitope_records": 137,
+    "coverage_pct": 99.8,
+    "coverage_positive_pct": 30.7,
+    "mean_density": 3.43,
+    "max_density": 15,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "InfluenzaA_H5_HA": {
+    "usable_accession": "Q8JUU5",
+    "reference_length": 567,
+    "epitope_records": 137,
+    "coverage_pct": 99.6,
+    "coverage_positive_pct": 30.7,
+    "mean_density": 3.43,
+    "max_density": 15,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "InfluenzaA_N2_NA": {
+    "usable_accession": "NP_775534.1",
+    "reference_length": 469,
+    "epitope_records": 94,
+    "coverage_pct": 96.8,
+    "coverage_positive_pct": 7.5,
+    "mean_density": 2.94,
+    "max_density": 4,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "InfluenzaB_HA": {
+    "usable_accession": "1464282948",
+    "reference_length": 582,
+    "epitope_records": 203,
+    "coverage_pct": 53.3,
+    "coverage_positive_pct": 53.3,
+    "mean_density": 5.31,
+    "max_density": 59,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "SARSCoV2_S": {
+    "usable_accession": null,
+    "records_scanned": 0,
+    "capped": false
+  },
+  "SARSCoV2_N": {
+    "usable_accession": null,
+    "records_scanned": 0,
+    "capped": false
+  },
+  "HBV_HBsAg": {
+    "usable_accession": null,
+    "records_scanned": 0,
+    "capped": false
+  },
+  "HPV16_L1": {
+    "usable_accession": "AAA46943.1",
+    "reference_length": 531,
+    "epitope_records": 92,
+    "coverage_pct": 100.0,
+    "coverage_positive_pct": 80.4,
+    "mean_density": 2.85,
+    "max_density": 5,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Rabies_G": {
+    "usable_accession": "P03524.1",
+    "reference_length": 524,
+    "epitope_records": 33,
+    "coverage_pct": 54.0,
+    "coverage_positive_pct": 24.4,
+    "mean_density": 1.2,
+    "max_density": 7,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Polio_VP1": {
+    "usable_accession": null,
+    "records_scanned": 0,
+    "capped": false
+  },
+  "Rotavirus_VP7": {
+    "usable_accession": "P11853",
+    "reference_length": 326,
+    "epitope_records": 25,
+    "coverage_pct": 82.8,
+    "coverage_positive_pct": 79.8,
+    "mean_density": 1.53,
+    "max_density": 2,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Rotavirus_VP4": {
+    "usable_accession": "P11853",
+    "reference_length": 775,
+    "epitope_records": 25,
+    "coverage_pct": 34.8,
+    "coverage_positive_pct": 33.5,
+    "mean_density": 0.65,
+    "max_density": 2,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "VZV_gE": {
+    "usable_accession": "Q9J3M8.1",
+    "reference_length": 623,
+    "epitope_records": 195,
+    "coverage_pct": 100.0,
+    "coverage_positive_pct": 94.7,
+    "mean_density": 5.27,
+    "max_density": 7,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "JEV_E": {
+    "usable_accession": "AAK31640.1",
+    "reference_length": 500,
+    "epitope_records": 19,
+    "coverage_pct": 43.4,
+    "coverage_positive_pct": 43.4,
+    "mean_density": 0.64,
+    "max_density": 3,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "DENV1_E": {
+    "usable_accession": "AAS49691.2",
+    "reference_length": 495,
+    "epitope_records": 151,
+    "coverage_pct": 51.3,
+    "coverage_positive_pct": 51.3,
+    "mean_density": 1.98,
+    "max_density": 7,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "DENV2_E": {
+    "usable_accession": "AAS49691.2",
+    "reference_length": 495,
+    "epitope_records": 151,
+    "coverage_pct": 51.3,
+    "coverage_positive_pct": 51.3,
+    "mean_density": 1.98,
+    "max_density": 7,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "DENV3_E": {
+    "usable_accession": "AAS49691.2",
+    "reference_length": 493,
+    "epitope_records": 151,
+    "coverage_pct": 51.5,
+    "coverage_positive_pct": 51.5,
+    "mean_density": 1.99,
+    "max_density": 7,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "DENV4_E": {
+    "usable_accession": "AAS49691.2",
+    "reference_length": 495,
+    "epitope_records": 151,
+    "coverage_pct": 51.3,
+    "coverage_positive_pct": 51.3,
+    "mean_density": 1.98,
+    "max_density": 7,
+    "capped": true,
+    "is_lower_bound": true
+  },
+  "Mumps_F": {
+    "usable_accession": "AUN87692.1",
+    "reference_length": 538,
+    "epitope_records": 13,
+    "coverage_pct": 15.6,
+    "coverage_positive_pct": 15.6,
+    "mean_density": 0.23,
+    "max_density": 5,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Mumps_HN": {
+    "usable_accession": "AUN87694.1",
+    "reference_length": 582,
+    "epitope_records": 6,
+    "coverage_pct": 9.5,
+    "coverage_positive_pct": 9.5,
+    "mean_density": 0.09,
+    "max_density": 1,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Ebola_GP": {
+    "usable_accession": "AAB81004.1",
+    "reference_length": 676,
+    "epitope_records": 576,
+    "coverage_pct": 100.0,
+    "coverage_positive_pct": 96.2,
+    "mean_density": 9.8,
+    "max_density": 16,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "CMV_gB": {
+    "usable_accession": "P13201.1",
+    "reference_length": 907,
+    "epitope_records": 180,
+    "coverage_pct": 99.4,
+    "coverage_positive_pct": 73.5,
+    "mean_density": 2.99,
+    "max_density": 5,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "CHIKV_E1": {
+    "usable_accession": null,
+    "records_scanned": 0,
+    "capped": false
+  },
+  "WNV_E": {
+    "usable_accession": "ABI81324.1",
+    "reference_length": 472,
+    "epitope_records": 7,
+    "coverage_pct": 14.2,
+    "coverage_positive_pct": 7.8,
+    "mean_density": 0.2,
+    "max_density": 3,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "EV71_VP1": {
+    "usable_accession": null,
+    "records_scanned": 0,
+    "capped": false
+  },
+  "RSV_F": {
+    "usable_accession": "Q84850.1",
+    "reference_length": 574,
+    "epitope_records": 569,
+    "coverage_pct": 100.0,
+    "coverage_positive_pct": 53.5,
+    "mean_density": 9.94,
+    "max_density": 12,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "RSV_G": {
+    "usable_accession": "P20895.2",
+    "reference_length": 321,
+    "epitope_records": 108,
+    "coverage_pct": 34.3,
+    "coverage_positive_pct": 34.3,
+    "mean_density": 4.36,
+    "max_density": 19,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Rubella_E1": {
+    "usable_accession": "BAA19893.1",
+    "reference_length": 481,
+    "epitope_records": 23,
+    "coverage_pct": 36.8,
+    "coverage_positive_pct": 36.8,
+    "mean_density": 0.8,
+    "max_density": 8,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Measles_H": {
+    "usable_accession": "AAF85673.1",
+    "reference_length": 617,
+    "epitope_records": 122,
+    "coverage_pct": 100.0,
+    "coverage_positive_pct": 94.8,
+    "mean_density": 2.96,
+    "max_density": 3,
+    "capped": false,
+    "is_lower_bound": false
+  },
+  "Measles_F": {
+    "usable_accession": "P69353.1",
+    "reference_length": 550,
+    "epitope_records": 117,
+    "coverage_pct": 100.0,
+    "coverage_positive_pct": 100.0,
+    "mean_density": 3.19,
+    "max_density": 5,
+    "capped": false,
+    "is_lower_bound": false
+  }
+}

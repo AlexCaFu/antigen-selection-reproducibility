@@ -1,0 +1,11 @@
+Independent base R check of the December 2026 analyses
+R version: R version 4.3.3 (2024-02-29) 
+
+PASS    distinct scores give correlation 1                 min 1.000000000000
+PASS    all tied averages zero                             mean 0.0037, sd 0.0689
+PASS    deposited worst case is below one half             deposited minimum 0.4885
+PASS    uniform background reproduces the entropy ordering CHIKV_E1.fasta.gz: correlation 1.0000000000
+PASS    background change moves the selected tier          CHIKV_E1.fasta.gz relent w9: tier Jaccard 0.2903, deposited panel median 0.3793
+PASS    threshold falls as persistence rises               0.550, 0.330, 0.250
+
+6 passed, 0 failed

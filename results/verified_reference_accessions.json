@@ -1,0 +1,227 @@
+{
+  "InfluenzaA_H1_HA": {
+    "accession": "Q8JUU5",
+    "assumed_length": 566,
+    "src": "UniProt",
+    "acc": "P03452",
+    "len": 565,
+    "name": "Hemagglutinin",
+    "org": "Influenza A virus (strain A/Puerto Rico/8/1934 H1N1)"
+  },
+  "InfluenzaA_H3_HA": {
+    "accession": "Q8JUU5",
+    "assumed_length": 566,
+    "src": "UniProt",
+    "acc": "P03452",
+    "len": 565,
+    "name": "Hemagglutinin",
+    "org": "Influenza A virus (strain A/Puerto Rico/8/1934 H1N1)"
+  },
+  "InfluenzaA_H5_HA": {
+    "accession": "Q8JUU5",
+    "assumed_length": 567,
+    "src": "UniProt",
+    "acc": "P03452",
+    "len": 565,
+    "name": "Hemagglutinin",
+    "org": "Influenza A virus (strain A/Puerto Rico/8/1934 H1N1)"
+  },
+  "InfluenzaA_N2_NA": {
+    "accession": "NP_775534.1",
+    "assumed_length": 469,
+    "src": "NCBI",
+    "acc": "NP_775534.1",
+    "len": 454,
+    "name": "neuraminidase NA",
+    "org": "Influenza A virus (A/Puerto Rico/8/34/Mount Sinai(H1N1))"
+  },
+  "InfluenzaB_HA": {
+    "accession": "1464282948",
+    "assumed_length": 582,
+    "src": "NCBI",
+    "acc": "1464282948",
+    "len": 582,
+    "name": "hemagglutinin",
+    "org": "Influenza B virus"
+  },
+  "HPV16_L1": {
+    "accession": "AAA46943.1",
+    "assumed_length": 531,
+    "src": "NCBI",
+    "acc": "AAA46943.1",
+    "len": 531,
+    "name": "major capsid protein",
+    "org": "Human papillomavirus 16"
+  },
+  "Rabies_G": {
+    "accession": "P03524.1",
+    "assumed_length": 524,
+    "src": "UniProt",
+    "acc": "P03524",
+    "len": 524,
+    "name": "Glycoprotein",
+    "org": "Rabies virus (strain ERA)"
+  },
+  "Rotavirus_VP7": {
+    "accession": "P11853",
+    "assumed_length": 326,
+    "src": "UniProt",
+    "acc": "P11853",
+    "len": 326,
+    "name": "Outer capsid glycoprotein VP7",
+    "org": "Rotavirus A (strain RVA/Human/United States/D/1974/G1P1A[8])"
+  },
+  "Rotavirus_VP4": {
+    "accession": "P11853",
+    "assumed_length": 775,
+    "src": "UniProt",
+    "acc": "P11853",
+    "len": 326,
+    "name": "Outer capsid glycoprotein VP7",
+    "org": "Rotavirus A (strain RVA/Human/United States/D/1974/G1P1A[8])"
+  },
+  "VZV_gE": {
+    "accession": "Q9J3M8.1",
+    "assumed_length": 623,
+    "src": "UniProt",
+    "acc": "Q9J3M8",
+    "len": 623,
+    "name": "Envelope glycoprotein E",
+    "org": "Varicella-zoster virus (strain Oka vaccine)"
+  },
+  "JEV_E": {
+    "accession": "AAK31640.1",
+    "assumed_length": 500,
+    "src": "NCBI",
+    "acc": "AAK31640.1",
+    "len": 500,
+    "name": "envelope protein, partial",
+    "org": "Japanese encephalitis virus"
+  },
+  "DENV1_E": {
+    "accession": "AAS49691.2",
+    "assumed_length": 495,
+    "src": "NCBI",
+    "acc": "AAS49691.2",
+    "len": 468,
+    "name": "envelope glycoprotein, partial",
+    "org": "dengue virus type 2"
+  },
+  "DENV2_E": {
+    "accession": "AAS49691.2",
+    "assumed_length": 495,
+    "src": "NCBI",
+    "acc": "AAS49691.2",
+    "len": 468,
+    "name": "envelope glycoprotein, partial",
+    "org": "dengue virus type 2"
+  },
+  "DENV3_E": {
+    "accession": "AAS49691.2",
+    "assumed_length": 493,
+    "src": "NCBI",
+    "acc": "AAS49691.2",
+    "len": 468,
+    "name": "envelope glycoprotein, partial",
+    "org": "dengue virus type 2"
+  },
+  "DENV4_E": {
+    "accession": "AAS49691.2",
+    "assumed_length": 495,
+    "src": "NCBI",
+    "acc": "AAS49691.2",
+    "len": 468,
+    "name": "envelope glycoprotein, partial",
+    "org": "dengue virus type 2"
+  },
+  "Mumps_F": {
+    "accession": "AUN87692.1",
+    "assumed_length": 538,
+    "src": "NCBI",
+    "acc": "AUN87692.1",
+    "len": 538,
+    "name": "fusion protein",
+    "org": "Mumps virus genotype G"
+  },
+  "Mumps_HN": {
+    "accession": "AUN87694.1",
+    "assumed_length": 582,
+    "src": "NCBI",
+    "acc": "AUN87694.1",
+    "len": 582,
+    "name": "hemagglutinin-neuraminidase protein",
+    "org": "Mumps virus genotype G"
+  },
+  "Ebola_GP": {
+    "accession": "AAB81004.1",
+    "assumed_length": 676,
+    "src": "NCBI",
+    "acc": "AAB81004.1",
+    "len": 676,
+    "name": "glycoprotein",
+    "org": "Zaire ebolavirus"
+  },
+  "CMV_gB": {
+    "accession": "P13201.1",
+    "assumed_length": 907,
+    "src": "UniProt",
+    "acc": "P13201",
+    "len": 907,
+    "name": "Envelope glycoprotein B",
+    "org": "Human cytomegalovirus (strain Towne)"
+  },
+  "WNV_E": {
+    "accession": "ABI81324.1",
+    "assumed_length": 472,
+    "src": "NCBI",
+    "acc": "ABI81324.1",
+    "len": 472,
+    "name": "envelope, partial",
+    "org": "West Nile virus"
+  },
+  "RSV_F": {
+    "accession": "Q84850.1",
+    "assumed_length": 574,
+    "src": "UniProt",
+    "acc": "Q84850",
+    "len": 574,
+    "name": "Fusion glycoprotein F0",
+    "org": "Human respiratory syncytial virus"
+  },
+  "RSV_G": {
+    "accession": "P20895.2",
+    "assumed_length": 321,
+    "src": "UniProt",
+    "acc": "P20895",
+    "len": 298,
+    "name": "Major surface glycoprotein G",
+    "org": "Human respiratory syncytial virus"
+  },
+  "Rubella_E1": {
+    "accession": "BAA19893.1",
+    "assumed_length": 481,
+    "src": "NCBI",
+    "acc": "BAA19893.1",
+    "len": 481,
+    "name": "E1 protein, partial",
+    "org": "Rubella virus"
+  },
+  "Measles_H": {
+    "accession": "AAF85673.1",
+    "assumed_length": 617,
+    "src": "NCBI",
+    "acc": "AAF85673.1",
+    "len": 617,
+    "name": "hemagglutinin",
+    "org": "Measles virus strain Moraten"
+  },
+  "Measles_F": {
+    "accession": "P69353.1",
+    "assumed_length": 550,
+    "src": "UniProt",
+    "acc": "P69353",
+    "len": 550,
+    "name": "Fusion glycoprotein F0",
+    "org": "Measles virus (strain Edmonston)"
+  }
+}

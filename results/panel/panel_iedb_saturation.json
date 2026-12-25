@@ -1,0 +1,52 @@
+{
+  "InfluenzaA_H3_HA": {
+    "records_scanned": 12000,
+    "usable_accession": "AHX37629.1",
+    "reference_length": 566,
+    "distinct_epitope_records": 505,
+    "positions_covered_pct": 97.2,
+    "positions_covered_positive_pct": 96.6,
+    "mean_density": 13.3,
+    "max_density": 15
+  },
+  "RSV_F": {
+    "records_scanned": 1897,
+    "usable_accession": "Q84850.1",
+    "reference_length": 574,
+    "distinct_epitope_records": 569,
+    "positions_covered_pct": 100.0,
+    "positions_covered_positive_pct": 53.5,
+    "mean_density": 9.94,
+    "max_density": 12
+  },
+  "DENV2_E": {
+    "records_scanned": 12000,
+    "usable_accession": "AAS49691.2",
+    "reference_length": 495,
+    "distinct_epitope_records": 157,
+    "positions_covered_pct": 55.4,
+    "positions_covered_positive_pct": 55.2,
+    "mean_density": 2.16,
+    "max_density": 9
+  },
+  "Mumps_HN": {
+    "records_scanned": 107,
+    "usable_accession": "AUN87694.1",
+    "reference_length": 582,
+    "distinct_epitope_records": 6,
+    "positions_covered_pct": 9.5,
+    "positions_covered_positive_pct": 9.5,
+    "mean_density": 0.09,
+    "max_density": 1
+  },
+  "Rubella_E1": {
+    "records_scanned": 282,
+    "usable_accession": "BAA19893.1",
+    "reference_length": 481,
+    "distinct_epitope_records": 23,
+    "positions_covered_pct": 36.8,
+    "positions_covered_positive_pct": 36.8,
+    "mean_density": 0.8,
+    "max_density": 8
+  }
+}

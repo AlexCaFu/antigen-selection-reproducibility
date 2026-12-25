@@ -1,0 +1,222 @@
+{
+ "per_site_identity": 0.059316,
+ "p_8mer_one_site": 1.5323569003681177e-10,
+ "k": 8,
+ "n_antigens": 29,
+ "consensus_range": [
+  3.355861611806178e-08,
+  1.9338344082645647e-07
+ ],
+ "observed_range": [
+  1.0386621542075176e-05,
+  0.0017376927250174455
+ ],
+ "worst_observed": "RSV_F",
+ "decay_per_extra_residue": 0.059316,
+ "note": "Chance matches are one-sided: they add coverage and so push the observed-sequence mapping toward saturation. The probability falls by a factor of the per-site identity for each residue beyond eight.",
+ "rows": [
+  {
+   "antigen": "CHIKV_E1",
+   "n_sequences": 433,
+   "modal_length": 439,
+   "p_consensus": 6.619781809590268e-08,
+   "p_observed": 2.8663655235525864e-05
+  },
+  {
+   "antigen": "CMV_gB",
+   "n_sequences": 241,
+   "modal_length": 907,
+   "p_consensus": 1.379121210331306e-07,
+   "p_observed": 3.323682116898447e-05
+  },
+  {
+   "antigen": "DENV1_E",
+   "n_sequences": 3505,
+   "modal_length": 495,
+   "p_consensus": 7.477901673796414e-08,
+   "p_observed": 0.0002621004536665643
+  },
+  {
+   "antigen": "DENV2_E",
+   "n_sequences": 5497,
+   "modal_length": 495,
+   "p_consensus": 7.477901673796414e-08,
+   "p_observed": 0.0004110602550085889
+  },
+  {
+   "antigen": "DENV3_E",
+   "n_sequences": 1243,
+   "modal_length": 493,
+   "p_consensus": 7.447254535789052e-08,
+   "p_observed": 9.256937387985791e-05
+  },
+  {
+   "antigen": "DENV4_E",
+   "n_sequences": 1149,
+   "modal_length": 495,
+   "p_consensus": 7.477901673796414e-08,
+   "p_observed": 8.59210902319208e-05
+  },
+  {
+   "antigen": "EV71_VP1",
+   "n_sequences": 3114,
+   "modal_length": 297,
+   "p_consensus": 4.443835011067541e-08,
+   "p_observed": 0.00013838102224464325
+  },
+  {
+   "antigen": "Ebola_GP",
+   "n_sequences": 2186,
+   "modal_length": 676,
+   "p_consensus": 1.0251467663462708e-07,
+   "p_observed": 0.0002240970831232948
+  },
+  {
+   "antigen": "HBV_HBsAg",
+   "n_sequences": 1104,
+   "modal_length": 226,
+   "p_consensus": 3.355861611806178e-08,
+   "p_observed": 3.7048712194340206e-05
+  },
+  {
+   "antigen": "HPV16_L1",
+   "n_sequences": 1008,
+   "modal_length": 531,
+   "p_consensus": 8.029550157928936e-08,
+   "p_observed": 8.093786559192369e-05
+  },
+  {
+   "antigen": "InfluenzaA_H1_HA",
+   "n_sequences": 3558,
+   "modal_length": 566,
+   "p_consensus": 8.565875073057778e-08,
+   "p_observed": 0.00030477383509939577
+  },
+  {
+   "antigen": "InfluenzaA_H3_HA",
+   "n_sequences": 20000,
+   "modal_length": 566,
+   "p_consensus": 8.565875073057778e-08,
+   "p_observed": 0.0017131750146115556
+  },
+  {
+   "antigen": "InfluenzaA_H5_HA",
+   "n_sequences": 4003,
+   "modal_length": 567,
+   "p_consensus": 8.58119864206146e-08,
+   "p_observed": 0.0003435053816417202
+  },
+  {
+   "antigen": "InfluenzaA_N2_NA",
+   "n_sequences": 4519,
+   "modal_length": 469,
+   "p_consensus": 7.079488879700703e-08,
+   "p_observed": 0.0003199221024736748
+  },
+  {
+   "antigen": "InfluenzaB_HA",
+   "n_sequences": 1787,
+   "modal_length": 582,
+   "p_consensus": 8.811052177116677e-08,
+   "p_observed": 0.000157453502405075
+  },
+  {
+   "antigen": "JEV_E",
+   "n_sequences": 988,
+   "modal_length": 500,
+   "p_consensus": 7.55451951881482e-08,
+   "p_observed": 7.463865284589042e-05
+  },
+  {
+   "antigen": "Mumps_F",
+   "n_sequences": 1509,
+   "modal_length": 538,
+   "p_consensus": 8.136815140954706e-08,
+   "p_observed": 0.0001227845404770065
+  },
+  {
+   "antigen": "Mumps_HN",
+   "n_sequences": 140,
+   "modal_length": 582,
+   "p_consensus": 8.811052177116677e-08,
+   "p_observed": 1.2335473047963348e-05
+  },
+  {
+   "antigen": "Polio_VP1",
+   "n_sequences": 1414,
+   "modal_length": 302,
+   "p_consensus": 4.520452856085947e-08,
+   "p_observed": 6.39192033850553e-05
+  },
+  {
+   "antigen": "RSV_F",
+   "n_sequences": 20000,
+   "modal_length": 574,
+   "p_consensus": 8.688463625087228e-08,
+   "p_observed": 0.0017376927250174455
+  },
+  {
+   "antigen": "RSV_G",
+   "n_sequences": 898,
+   "modal_length": 321,
+   "p_consensus": 4.8116006671558896e-08,
+   "p_observed": 4.320817399105989e-05
+  },
+  {
+   "antigen": "Rabies_G",
+   "n_sequences": 2953,
+   "modal_length": 524,
+   "p_consensus": 7.922285174903168e-08,
+   "p_observed": 0.00023394508121489058
+  },
+  {
+   "antigen": "Rotavirus_VP4",
+   "n_sequences": 1017,
+   "modal_length": 775,
+   "p_consensus": 1.1768500994827144e-07,
+   "p_observed": 0.00011968565511739206
+  },
+  {
+   "antigen": "Rotavirus_VP7",
+   "n_sequences": 1958,
+   "modal_length": 326,
+   "p_consensus": 4.888218512174296e-08,
+   "p_observed": 9.57113184683727e-05
+  },
+  {
+   "antigen": "Rubella_E1",
+   "n_sequences": 143,
+   "modal_length": 481,
+   "p_consensus": 7.263371707744878e-08,
+   "p_observed": 1.0386621542075176e-05
+  },
+  {
+   "antigen": "SARSCoV2_N",
+   "n_sequences": 4404,
+   "modal_length": 416,
+   "p_consensus": 6.267339722505601e-08,
+   "p_observed": 0.0002760136413791467
+  },
+  {
+   "antigen": "SARSCoV2_S",
+   "n_sequences": 1090,
+   "modal_length": 1269,
+   "p_consensus": 1.9338344082645647e-07,
+   "p_observed": 0.00021078795050083753
+  },
+  {
+   "antigen": "VZV_gE",
+   "n_sequences": 160,
+   "modal_length": 623,
+   "p_consensus": 9.439318506267606e-08,
+   "p_observed": 1.5102909610028169e-05
+  },
+  {
+   "antigen": "WNV_E",
+   "n_sequences": 247,
+   "modal_length": 472,
+   "p_consensus": 7.125459586711747e-08,
+   "p_observed": 1.7599885179178015e-05
+  }
+ ]
+}

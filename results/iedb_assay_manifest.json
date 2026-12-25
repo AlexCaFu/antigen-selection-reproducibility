@@ -1,0 +1,122 @@
+{
+  "InfluenzaA": {
+    "organism": "Influenza A virus",
+    "n_records": 11438,
+    "n_with_positive_assay": 6979,
+    "pct_without_positive": 39.0
+  },
+  "InfluenzaB": {
+    "organism": "Influenza B virus (Influenza virus type B)",
+    "n_records": 1098,
+    "n_with_positive_assay": 1023,
+    "pct_without_positive": 6.8
+  },
+  "SARSCoV2": {
+    "organism": "SARS-CoV2",
+    "n_records": 29557,
+    "n_with_positive_assay": 18256,
+    "pct_without_positive": 38.2
+  },
+  "HBV": {
+    "organism": "Orthohepadnavirus hominoidei",
+    "n_records": 2953,
+    "n_with_positive_assay": 1774,
+    "pct_without_positive": 39.9
+  },
+  "HPV": {
+    "organism": "Alphapapillomavirus 9",
+    "n_records": 1805,
+    "n_with_positive_assay": 1134,
+    "pct_without_positive": 37.2
+  },
+  "Rabies": {
+    "organism": "Lyssavirus rabies (Rabies lyssavirus)",
+    "n_records": 140,
+    "n_with_positive_assay": 83,
+    "pct_without_positive": 40.7
+  },
+  "EnterovirusC": {
+    "organism": "Enterovirus coxsackiepol",
+    "n_records": 278,
+    "n_with_positive_assay": 187,
+    "pct_without_positive": 32.7
+  },
+  "EnterovirusA": {
+    "organism": "Enterovirus alphacoxsackie",
+    "n_records": 774,
+    "n_with_positive_assay": 283,
+    "pct_without_positive": 63.4
+  },
+  "Rotavirus": {
+    "organism": "Rotavirus alphagastroenteritidis",
+    "n_records": 234,
+    "n_with_positive_assay": 200,
+    "pct_without_positive": 14.5
+  },
+  "VZV": {
+    "organism": "Human herpesvirus 3 (Varicella-zoster virus)",
+    "n_records": 836,
+    "n_with_positive_assay": 495,
+    "pct_without_positive": 40.8
+  },
+  "CMV": {
+    "organism": "Human herpesvirus 5 (Human cytomegalovirus)",
+    "n_records": 5258,
+    "n_with_positive_assay": 2288,
+    "pct_without_positive": 56.5
+  },
+  "JEV": {
+    "organism": "Japanese encephalitis virus (Japanese encephalitis (JE) virus)",
+    "n_records": 856,
+    "n_with_positive_assay": 231,
+    "pct_without_positive": 73.0
+  },
+  "DENV": {
+    "organism": "Dengue virus",
+    "n_records": 13414,
+    "n_with_positive_assay": 11163,
+    "pct_without_positive": 16.8
+  },
+  "Mumps": {
+    "organism": "Mumps orthorubulavirus (Mumps virus)",
+    "n_records": 100,
+    "n_with_positive_assay": 95,
+    "pct_without_positive": 5.0
+  },
+  "Ebola": {
+    "organism": "Orthoebolavirus zairense (Ebola)",
+    "n_records": 2208,
+    "n_with_positive_assay": 1376,
+    "pct_without_positive": 37.7
+  },
+  "CHIKV": {
+    "organism": "Alphavirus chikungunya",
+    "n_records": 1378,
+    "n_with_positive_assay": 368,
+    "pct_without_positive": 73.3
+  },
+  "WNV": {
+    "organism": "West Nile virus",
+    "n_records": 1019,
+    "n_with_positive_assay": 613,
+    "pct_without_positive": 39.8
+  },
+  "RSV": {
+    "organism": "Human respiratory syncytial virus",
+    "n_records": 1791,
+    "n_with_positive_assay": 792,
+    "pct_without_positive": 55.8
+  },
+  "Rubella": {
+    "organism": "Rubella virus",
+    "n_records": 281,
+    "n_with_positive_assay": 198,
+    "pct_without_positive": 29.5
+  },
+  "Measles": {
+    "organism": "Measles morbillivirus (Measles virus)",
+    "n_records": 1512,
+    "n_with_positive_assay": 922,
+    "pct_without_positive": 39.0
+  }
+}

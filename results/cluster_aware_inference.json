@@ -1,0 +1,204 @@
+{
+  "design": {
+    "unit": "antigen within window width",
+    "n_antigens": 31,
+    "clusters": "virus family from NCBI Taxonomy",
+    "n_families": 14,
+    "family_sizes": {
+      "Coronaviridae": 2,
+      "Filoviridae": 1,
+      "Flaviviridae": 6,
+      "Hepadnaviridae": 1,
+      "Matonaviridae": 1,
+      "Orthoherpesviridae": 2,
+      "Orthomyxoviridae": 5,
+      "Papillomaviridae": 1,
+      "Paramyxoviridae": 4,
+      "Picornaviridae": 2,
+      "Pneumoviridae": 2,
+      "Rhabdoviridae": 1,
+      "Sedoreoviridae": 2,
+      "Togaviridae": 1
+    },
+    "bootstrap_resamples": 10000,
+    "sesoi_taub": 0.2,
+    "alpha": 0.05,
+    "multiplicity": "Holm across the 6 prespecified tests"
+  },
+  "tests": {
+    "H1_w9": {
+      "hypothesis": "distinct score fraction vs degeneracy term",
+      "width": 9,
+      "tau_b": -0.7664,
+      "ci95_cluster_bootstrap": [
+        -0.8755,
+        -0.6007
+      ],
+      "ci90_cluster_bootstrap": [
+        -0.8587,
+        -0.6351
+      ],
+      "p_raw_cluster_bootstrap": 0.0001,
+      "n_bootstrap_finite": 10000,
+      "p_holm": 0.0006000000000000001,
+      "reject_at_0.05": true,
+      "equivalent_to_negligible": false,
+      "one_per_family": {
+        "n_per_draw": 14,
+        "draws": 5000,
+        "median_tau_b": -0.7363,
+        "tau_b_pct_2_5_97_5": [
+          -0.8462,
+          -0.6044
+        ],
+        "median_p": 7.724287672204338e-05,
+        "fraction_p_below_0.05": 1.0
+      }
+    },
+    "H2_w9": {
+      "hypothesis": "distinct score fraction vs sampling term",
+      "width": 9,
+      "tau_b": 0.1011,
+      "ci95_cluster_bootstrap": [
+        -0.3005,
+        0.5104
+      ],
+      "ci90_cluster_bootstrap": [
+        -0.2338,
+        0.4555
+      ],
+      "p_raw_cluster_bootstrap": 0.593,
+      "n_bootstrap_finite": 10000,
+      "p_holm": 1.0,
+      "reject_at_0.05": false,
+      "equivalent_to_negligible": false,
+      "one_per_family": {
+        "n_per_draw": 14,
+        "draws": 5000,
+        "median_tau_b": 0.1868,
+        "tau_b_pct_2_5_97_5": [
+          0.011,
+          0.3626
+        ],
+        "median_p": 0.3879883441211566,
+        "fraction_p_below_0.05": 0.0092
+      }
+    },
+    "H3_w9": {
+      "hypothesis": "distinct score fraction vs tier Jaccard",
+      "width": 9,
+      "tau_b": 0.1742,
+      "ci95_cluster_bootstrap": [
+        -0.2861,
+        0.5272
+      ],
+      "ci90_cluster_bootstrap": [
+        -0.2125,
+        0.4805
+      ],
+      "p_raw_cluster_bootstrap": 0.4386,
+      "n_bootstrap_finite": 10000,
+      "p_holm": 1.0,
+      "reject_at_0.05": false,
+      "equivalent_to_negligible": false,
+      "one_per_family": {
+        "n_per_draw": 14,
+        "draws": 5000,
+        "median_tau_b": 0.2088,
+        "tau_b_pct_2_5_97_5": [
+          0.033,
+          0.3846
+        ],
+        "median_p": 0.3308114209974329,
+        "fraction_p_below_0.05": 0.0162
+      }
+    },
+    "H1_w15": {
+      "hypothesis": "distinct score fraction vs degeneracy term",
+      "width": 15,
+      "tau_b": -0.8151,
+      "ci95_cluster_bootstrap": [
+        -0.9185,
+        -0.6883
+      ],
+      "ci90_cluster_bootstrap": [
+        -0.9032,
+        -0.7133
+      ],
+      "p_raw_cluster_bootstrap": 0.0001,
+      "n_bootstrap_finite": 10000,
+      "p_holm": 0.0006000000000000001,
+      "reject_at_0.05": true,
+      "equivalent_to_negligible": false,
+      "one_per_family": {
+        "n_per_draw": 14,
+        "draws": 5000,
+        "median_tau_b": -0.7582,
+        "tau_b_pct_2_5_97_5": [
+          -0.8462,
+          -0.6484
+        ],
+        "median_p": 3.947712157037554e-05,
+        "fraction_p_below_0.05": 1.0
+      }
+    },
+    "H2_w15": {
+      "hypothesis": "distinct score fraction vs sampling term",
+      "width": 15,
+      "tau_b": -0.071,
+      "ci95_cluster_bootstrap": [
+        -0.4487,
+        0.3485
+      ],
+      "ci90_cluster_bootstrap": [
+        -0.3893,
+        0.2815
+      ],
+      "p_raw_cluster_bootstrap": 0.7738,
+      "n_bootstrap_finite": 10000,
+      "p_holm": 1.0,
+      "reject_at_0.05": false,
+      "equivalent_to_negligible": false,
+      "one_per_family": {
+        "n_per_draw": 14,
+        "draws": 5000,
+        "median_tau_b": -0.0769,
+        "tau_b_pct_2_5_97_5": [
+          -0.2747,
+          0.1429
+        ],
+        "median_p": 0.667174486232646,
+        "fraction_p_below_0.05": 0.0
+      }
+    },
+    "H3_w15": {
+      "hypothesis": "distinct score fraction vs tier Jaccard",
+      "width": 15,
+      "tau_b": 0.3376,
+      "ci95_cluster_bootstrap": [
+        -0.0618,
+        0.6504
+      ],
+      "ci90_cluster_bootstrap": [
+        0.0125,
+        0.6047
+      ],
+      "p_raw_cluster_bootstrap": 0.0916,
+      "n_bootstrap_finite": 10000,
+      "p_holm": 0.3664,
+      "reject_at_0.05": false,
+      "equivalent_to_negligible": false,
+      "one_per_family": {
+        "n_per_draw": 14,
+        "draws": 5000,
+        "median_tau_b": 0.4066,
+        "tau_b_pct_2_5_97_5": [
+          0.2527,
+          0.5824
+        ],
+        "median_p": 0.04717599910928284,
+        "fraction_p_below_0.05": 0.5886
+      }
+    }
+  }
+}

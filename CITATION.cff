@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software or these results, please cite the archived release."
+title: "antigen-selection-reproducibility: reproducibility of conservation-based antigen prioritization in measles H and F"
+abstract: >-
+  Analysis code, sequence provenance and result files for an assessment of
+  whether conservation-based ranking of candidate epitope windows in measles
+  virus hemagglutinin and fusion glycoproteins is reproducible under
+  resampling, subsampling, genotype stratification and preprocessing choices.
+type: software
+license: MIT
+version: "2.5.0"
+date-released: "2026-11-18"
+authors:
+  - family-names: "Serrano-Ortega"
+    given-names: "María Magdalena"
+  - family-names: "Hernández-Huerta"
+    given-names: "María Teresa"
+  - family-names: "Fuentes-Ríos"
+    given-names: "Luz del Rosario"
+  - family-names: "Nájera-Segura"
+    given-names: "Nahui Samanta"
+  - family-names: "Jarquín González"
+    given-names: "Efrén Emmanuel"
+  - family-names: "Pérez-Campos"
+    given-names: "Eduardo"
+  - family-names: "Moreno-Cabral"
+    given-names: "Sonia"
+  - family-names: "Castañeda-Hernández"
+    given-names: "Gilberto"
+  - family-names: "Cabrera-Fuentes"
+    given-names: "Héctor A."
+    orcid: "https://orcid.org/0000-0002-8502-7098"
+keywords:
+  - measles
+  - reverse vaccinology
+  - immunoinformatics
+  - reproducibility
+  - benchmark stability
+  - hemagglutinin
+  - fusion protein
+repository-code: "https://github.com/AlexCaFu/antigen-selection-reproducibility"

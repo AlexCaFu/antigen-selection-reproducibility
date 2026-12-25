@@ -1,0 +1,191 @@
+{
+ "n_included": 31,
+ "antigens": {
+  "Measles_H": {
+   "window_9": {
+    "n_score_pairs": 10,
+    "median_between_score_rbo": 0.0462,
+    "lowest_pair": "shannon|blosum",
+    "lowest_rbo": 0.0077,
+    "highest_pair": "modal|shannon",
+    "highest_rbo": 0.8882,
+    "pairs_with_disjoint_tiers": 4,
+    "rank_ascending_in_panel": 6,
+    "per_score": {
+     "modal": {
+      "distinct_score_fraction": 0.604269,
+      "tier_size": 21,
+      "rbo_self_baseline": 0.8973,
+      "rbo_bootstrap_mean": 0.6729
+     },
+     "shannon": {
+      "distinct_score_fraction": 0.878489,
+      "tier_size": 23,
+      "rbo_self_baseline": 0.923,
+      "rbo_bootstrap_mean": 0.6853
+     },
+     "relent": {
+      "distinct_score_fraction": 0.986864,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9999,
+      "rbo_bootstrap_mean": 0.9823
+     },
+     "jsd": {
+      "distinct_score_fraction": 0.986864,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9994,
+      "rbo_bootstrap_mean": 0.9687
+     },
+     "blosum": {
+      "distinct_score_fraction": 0.970443,
+      "tier_size": 20,
+      "rbo_self_baseline": 1.0,
+      "rbo_bootstrap_mean": 0.9848
+     }
+    }
+   },
+   "window_15": {
+    "n_score_pairs": 10,
+    "median_between_score_rbo": 0.0305,
+    "lowest_pair": "shannon|blosum",
+    "lowest_rbo": 0.0062,
+    "highest_pair": "modal|shannon",
+    "highest_rbo": 0.8817,
+    "pairs_with_disjoint_tiers": 6,
+    "rank_ascending_in_panel": 3,
+    "per_score": {
+     "modal": {
+      "distinct_score_fraction": 0.733002,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9112,
+      "rbo_bootstrap_mean": 0.7395
+     },
+     "shannon": {
+      "distinct_score_fraction": 0.898839,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9413,
+      "rbo_bootstrap_mean": 0.7185
+     },
+     "relent": {
+      "distinct_score_fraction": 0.99005,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.999,
+      "rbo_bootstrap_mean": 0.99
+     },
+     "jsd": {
+      "distinct_score_fraction": 0.99005,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9986,
+      "rbo_bootstrap_mean": 0.9705
+     },
+     "blosum": {
+      "distinct_score_fraction": 0.975124,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9981,
+      "rbo_bootstrap_mean": 0.9898
+     }
+    }
+   },
+   "n_records": 4185,
+   "modal_length": 617
+  },
+  "Measles_F": {
+   "window_9": {
+    "n_score_pairs": 10,
+    "median_between_score_rbo": 0.0797,
+    "lowest_pair": "shannon|blosum",
+    "lowest_rbo": 0.0105,
+    "highest_pair": "relent|jsd",
+    "highest_rbo": 0.7348,
+    "pairs_with_disjoint_tiers": 2,
+    "rank_ascending_in_panel": 13,
+    "per_score": {
+     "modal": {
+      "distinct_score_fraction": 0.269373,
+      "tier_size": 25,
+      "rbo_self_baseline": 0.5362,
+      "rbo_bootstrap_mean": 0.3335
+     },
+     "shannon": {
+      "distinct_score_fraction": 0.442804,
+      "tier_size": 25,
+      "rbo_self_baseline": 0.5375,
+      "rbo_bootstrap_mean": 0.3337
+     },
+     "relent": {
+      "distinct_score_fraction": 0.972325,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9994,
+      "rbo_bootstrap_mean": 0.991
+     },
+     "jsd": {
+      "distinct_score_fraction": 0.972325,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9993,
+      "rbo_bootstrap_mean": 0.9599
+     },
+     "blosum": {
+      "distinct_score_fraction": 0.826568,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9982,
+      "rbo_bootstrap_mean": 0.9906
+     }
+    }
+   },
+   "window_15": {
+    "n_score_pairs": 10,
+    "median_between_score_rbo": 0.0709,
+    "lowest_pair": "shannon|blosum",
+    "lowest_rbo": 0.0455,
+    "highest_pair": "modal|shannon",
+    "highest_rbo": 0.7865,
+    "pairs_with_disjoint_tiers": 0,
+    "rank_ascending_in_panel": 10,
+    "per_score": {
+     "modal": {
+      "distinct_score_fraction": 0.337687,
+      "tier_size": 32,
+      "rbo_self_baseline": 0.7865,
+      "rbo_bootstrap_mean": 0.5202
+     },
+     "shannon": {
+      "distinct_score_fraction": 0.494403,
+      "tier_size": 32,
+      "rbo_self_baseline": 0.8201,
+      "rbo_bootstrap_mean": 0.5231
+     },
+     "relent": {
+      "distinct_score_fraction": 0.966418,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9998,
+      "rbo_bootstrap_mean": 0.9867
+     },
+     "jsd": {
+      "distinct_score_fraction": 0.966418,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9997,
+      "rbo_bootstrap_mean": 0.9446
+     },
+     "blosum": {
+      "distinct_score_fraction": 0.835821,
+      "tier_size": 20,
+      "rbo_self_baseline": 0.9905,
+      "rbo_bootstrap_mean": 0.9817
+     }
+    }
+   },
+   "n_records": 3066,
+   "modal_length": 550
+  }
+ },
+ "panel": {
+  "window_9": {
+   "median_of_per_antigen_medians": 0.1046,
+   "n_antigens": 31
+  },
+  "window_15": {
+   "median_of_per_antigen_medians": 0.0998,
+   "n_antigens": 31
+  }
+ }
+}

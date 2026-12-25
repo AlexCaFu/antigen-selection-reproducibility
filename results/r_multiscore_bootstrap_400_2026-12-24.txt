@@ -1,0 +1,50 @@
+Independent base R check of the five-score analysis
+R version: R version 4.3.3 (2024-02-29) 
+
+PASS    deposited BLOSUM62 matches known entries             9 of 9 checked entries agree, matrix symmetric
+...............................
+
+PASS    five-score deterministic fields, Python against base R 2232 fields compared, 0 disagreements
+
+Bootstrap rank-biased overlap, 400 resamples, compared within Monte Carlo error
+antigen          score    w            R    python      diff    R_mcse
+Measles_H        modal    9       0.6606    0.6729   -0.0123    0.0047
+Measles_H        modal    15      0.7379    0.7395   -0.0016    0.0047
+Measles_H        shannon  9       0.6723    0.6853   -0.0130    0.0049
+Measles_H        shannon  15      0.7183    0.7185   -0.0002    0.0048
+Measles_H        relent   9       0.9834    0.9823   +0.0011    0.0010
+Measles_H        relent   15      0.9910    0.9900   +0.0010    0.0003
+Measles_H        jsd      9       0.9671    0.9687   -0.0016    0.0007
+Measles_H        jsd      15      0.9713    0.9705   +0.0008    0.0006
+Measles_H        blosum   9       0.9841    0.9848   -0.0007    0.0004
+Measles_H        blosum   15      0.9892    0.9898   -0.0006    0.0003
+Measles_F        modal    9       0.3380    0.3335   +0.0045    0.0025
+Measles_F        modal    15      0.5212    0.5202   +0.0010    0.0042
+Measles_F        shannon  9       0.3383    0.3337   +0.0046    0.0025
+Measles_F        shannon  15      0.5249    0.5231   +0.0018    0.0044
+Measles_F        relent   9       0.9908    0.9910   -0.0002    0.0002
+Measles_F        relent   15      0.9859    0.9867   -0.0008    0.0005
+Measles_F        jsd      9       0.9591    0.9599   -0.0008    0.0013
+Measles_F        jsd      15      0.9460    0.9446   +0.0014    0.0009
+Measles_F        blosum   9       0.9906    0.9906   +0.0000    0.0002
+Measles_F        blosum   15      0.9818    0.9817   +0.0001    0.0003
+VZV_gE           modal    9       0.0383    0.0383   +0.0000    0.0001
+VZV_gE           modal    15      0.0428    0.0425   +0.0003    0.0001
+VZV_gE           shannon  9       0.0383    0.0383   +0.0000    0.0001
+VZV_gE           shannon  15      0.0428    0.0425   +0.0003    0.0001
+VZV_gE           relent   9       0.9904    0.9899   +0.0005    0.0003
+VZV_gE           relent   15      0.9952    0.9952   -0.0000    0.0001
+VZV_gE           jsd      9       0.9844    0.9841   +0.0003    0.0005
+VZV_gE           jsd      15      0.9914    0.9910   +0.0004    0.0002
+VZV_gE           blosum   9       0.9127    0.9124   +0.0003    0.0002
+VZV_gE           blosum   15      0.9318    0.9311   +0.0007    0.0003
+SARSCoV2_N       modal    9       0.4872    0.4853   +0.0019    0.0034
+SARSCoV2_N       modal    15      0.6227    0.6291   -0.0064    0.0050
+SARSCoV2_N       shannon  9       0.4935    0.4910   +0.0025    0.0033
+SARSCoV2_N       shannon  15      0.6477    0.6536   -0.0059    0.0048
+SARSCoV2_N       relent   9       0.9953    0.9952   +0.0001    0.0000
+SARSCoV2_N       relent   15      0.9928    0.9934   -0.0006    0.0003
+SARSCoV2_N       jsd      9       0.9877    0.9873   +0.0004    0.0003
+SARSCoV2_N       jsd      15      0.9873    0.9874   -0.0001    0.0004
+SARSCoV2_N       blosum   9       0.9768    0.9765   +0.0003    0.0001
+SARSCoV2_N       blosum   15      0.9812    0.9796   +0.0016    0.0006

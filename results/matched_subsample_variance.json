@@ -1,0 +1,779 @@
+{
+  "CHIKV_E1": {
+    "eligible": false,
+    "reason": "L=439 n=433"
+  },
+  "CMV_gB": {
+    "eligible": false,
+    "reason": "L=907 n=241"
+  },
+  "DENV1_E": {
+    "eligible": true,
+    "n_total": 3505,
+    "L": 495,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6383,
+      "tier_jaccard_across_draws_sd": 0.0804,
+      "tier_jaccard_across_draws_ci95": [
+        0.4987,
+        0.7852
+      ],
+      "tier_jaccard_across_draws_min": 0.487,
+      "tier_jaccard_across_draws_max": 0.8519,
+      "distinct_score_fraction_mean": 0.3598,
+      "tier_size_mean": 23.67
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.5706,
+      "tier_jaccard_across_draws_sd": 0.0654,
+      "tier_jaccard_across_draws_ci95": [
+        0.4719,
+        0.6798
+      ],
+      "tier_jaccard_across_draws_min": 0.4569,
+      "tier_jaccard_across_draws_max": 0.6819,
+      "distinct_score_fraction_mean": 0.4319,
+      "tier_size_mean": 22.7
+    }
+  },
+  "DENV2_E": {
+    "eligible": true,
+    "n_total": 5463,
+    "L": 495,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.4538,
+      "tier_jaccard_across_draws_sd": 0.0652,
+      "tier_jaccard_across_draws_ci95": [
+        0.3406,
+        0.5464
+      ],
+      "tier_jaccard_across_draws_min": 0.3108,
+      "tier_jaccard_across_draws_max": 0.5729,
+      "distinct_score_fraction_mean": 0.3233,
+      "tier_size_mean": 26.53
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.4771,
+      "tier_jaccard_across_draws_sd": 0.0754,
+      "tier_jaccard_across_draws_ci95": [
+        0.3512,
+        0.6174
+      ],
+      "tier_jaccard_across_draws_min": 0.3055,
+      "tier_jaccard_across_draws_max": 0.6425,
+      "distinct_score_fraction_mean": 0.4146,
+      "tier_size_mean": 23.8
+    }
+  },
+  "DENV3_E": {
+    "eligible": true,
+    "n_total": 1243,
+    "L": 493,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.4907,
+      "tier_jaccard_across_draws_sd": 0.0509,
+      "tier_jaccard_across_draws_ci95": [
+        0.4297,
+        0.5907
+      ],
+      "tier_jaccard_across_draws_min": 0.426,
+      "tier_jaccard_across_draws_max": 0.6717,
+      "distinct_score_fraction_mean": 0.3318,
+      "tier_size_mean": 27.4
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.5021,
+      "tier_jaccard_across_draws_sd": 0.0685,
+      "tier_jaccard_across_draws_ci95": [
+        0.4102,
+        0.6598
+      ],
+      "tier_jaccard_across_draws_min": 0.4037,
+      "tier_jaccard_across_draws_max": 0.6806,
+      "distinct_score_fraction_mean": 0.4095,
+      "tier_size_mean": 24.83
+    }
+  },
+  "DENV4_E": {
+    "eligible": true,
+    "n_total": 1149,
+    "L": 495,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.4032,
+      "tier_jaccard_across_draws_sd": 0.0199,
+      "tier_jaccard_across_draws_ci95": [
+        0.3748,
+        0.4457
+      ],
+      "tier_jaccard_across_draws_min": 0.3728,
+      "tier_jaccard_across_draws_max": 0.4689,
+      "distinct_score_fraction_mean": 0.3152,
+      "tier_size_mean": 36.23
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.4091,
+      "tier_jaccard_across_draws_sd": 0.0389,
+      "tier_jaccard_across_draws_ci95": [
+        0.34,
+        0.4968
+      ],
+      "tier_jaccard_across_draws_min": 0.3371,
+      "tier_jaccard_across_draws_max": 0.5163,
+      "distinct_score_fraction_mean": 0.4158,
+      "tier_size_mean": 31.0
+    }
+  },
+  "EV71_VP1": {
+    "eligible": true,
+    "n_total": 3114,
+    "L": 297,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6011,
+      "tier_jaccard_across_draws_sd": 0.0788,
+      "tier_jaccard_across_draws_ci95": [
+        0.4645,
+        0.7293
+      ],
+      "tier_jaccard_across_draws_min": 0.4586,
+      "tier_jaccard_across_draws_max": 0.8311,
+      "distinct_score_fraction_mean": 0.337,
+      "tier_size_mean": 27.67
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.687,
+      "tier_jaccard_across_draws_sd": 0.0804,
+      "tier_jaccard_across_draws_ci95": [
+        0.5623,
+        0.8371
+      ],
+      "tier_jaccard_across_draws_min": 0.5459,
+      "tier_jaccard_across_draws_max": 0.8628,
+      "distinct_score_fraction_mean": 0.4197,
+      "tier_size_mean": 22.4
+    }
+  },
+  "Ebola_GP": {
+    "eligible": true,
+    "n_total": 2186,
+    "L": 676,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.8272,
+      "tier_jaccard_across_draws_sd": 0.0275,
+      "tier_jaccard_across_draws_ci95": [
+        0.7786,
+        0.871
+      ],
+      "tier_jaccard_across_draws_min": 0.7644,
+      "tier_jaccard_across_draws_max": 0.8761,
+      "distinct_score_fraction_mean": 0.17,
+      "tier_size_mean": 173.6
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.7429,
+      "tier_jaccard_across_draws_sd": 0.0538,
+      "tier_jaccard_across_draws_ci95": [
+        0.6672,
+        0.8444
+      ],
+      "tier_jaccard_across_draws_min": 0.6401,
+      "tier_jaccard_across_draws_max": 0.8467,
+      "distinct_score_fraction_mean": 0.2237,
+      "tier_size_mean": 92.67
+    }
+  },
+  "HAV_VP1": {
+    "eligible": false,
+    "reason": "L=110 n=314"
+  },
+  "HBV_HBsAg": {
+    "eligible": true,
+    "n_total": 1104,
+    "L": 226,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.754,
+      "tier_jaccard_across_draws_sd": 0.019,
+      "tier_jaccard_across_draws_ci95": [
+        0.7243,
+        0.7928
+      ],
+      "tier_jaccard_across_draws_min": 0.7147,
+      "tier_jaccard_across_draws_max": 0.7961,
+      "distinct_score_fraction_mean": 0.8477,
+      "tier_size_mean": 21.2
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.9876,
+      "tier_jaccard_across_draws_sd": 0.0049,
+      "tier_jaccard_across_draws_ci95": [
+        0.9774,
+        0.995
+      ],
+      "tier_jaccard_across_draws_min": 0.9753,
+      "tier_jaccard_across_draws_max": 0.9952,
+      "distinct_score_fraction_mean": 0.8821,
+      "tier_size_mean": 20.0
+    }
+  },
+  "HEV_ORF2": {
+    "eligible": false,
+    "reason": "L=137 n=2512"
+  },
+  "HIV1_gp120": {
+    "eligible": false,
+    "reason": "L=64 n=621"
+  },
+  "HPV16_L1": {
+    "eligible": true,
+    "n_total": 1008,
+    "L": 531,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6258,
+      "tier_jaccard_across_draws_sd": 0.0031,
+      "tier_jaccard_across_draws_ci95": [
+        0.6204,
+        0.6314
+      ],
+      "tier_jaccard_across_draws_min": 0.6201,
+      "tier_jaccard_across_draws_max": 0.6332,
+      "distinct_score_fraction_mean": 0.0892,
+      "tier_size_mean": 97.4
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.5009,
+      "tier_jaccard_across_draws_sd": 0.0054,
+      "tier_jaccard_across_draws_ci95": [
+        0.4921,
+        0.511
+      ],
+      "tier_jaccard_across_draws_min": 0.4911,
+      "tier_jaccard_across_draws_max": 0.5119,
+      "distinct_score_fraction_mean": 0.1046,
+      "tier_size_mean": 38.0
+    }
+  },
+  "HPV18_L1": {
+    "eligible": false,
+    "reason": "L=568 n=56"
+  },
+  "InfluenzaA_H1_HA": {
+    "eligible": true,
+    "n_total": 3558,
+    "L": 566,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.7448,
+      "tier_jaccard_across_draws_sd": 0.0363,
+      "tier_jaccard_across_draws_ci95": [
+        0.6962,
+        0.8129
+      ],
+      "tier_jaccard_across_draws_min": 0.6956,
+      "tier_jaccard_across_draws_max": 0.8418,
+      "distinct_score_fraction_mean": 0.6611,
+      "tier_size_mean": 21.3
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.8873,
+      "tier_jaccard_across_draws_sd": 0.0211,
+      "tier_jaccard_across_draws_ci95": [
+        0.8484,
+        0.9183
+      ],
+      "tier_jaccard_across_draws_min": 0.8469,
+      "tier_jaccard_across_draws_max": 0.9308,
+      "distinct_score_fraction_mean": 0.7463,
+      "tier_size_mean": 20.57
+    }
+  },
+  "InfluenzaA_H3_HA": {
+    "eligible": true,
+    "n_total": 19215,
+    "L": 566,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6776,
+      "tier_jaccard_across_draws_sd": 0.0521,
+      "tier_jaccard_across_draws_ci95": [
+        0.5939,
+        0.7598
+      ],
+      "tier_jaccard_across_draws_min": 0.5907,
+      "tier_jaccard_across_draws_max": 0.778,
+      "distinct_score_fraction_mean": 0.6157,
+      "tier_size_mean": 21.7
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.6932,
+      "tier_jaccard_across_draws_sd": 0.0593,
+      "tier_jaccard_across_draws_ci95": [
+        0.6078,
+        0.8342
+      ],
+      "tier_jaccard_across_draws_min": 0.5883,
+      "tier_jaccard_across_draws_max": 0.8415,
+      "distinct_score_fraction_mean": 0.6862,
+      "tier_size_mean": 21.2
+    }
+  },
+  "InfluenzaA_H5_HA": {
+    "eligible": true,
+    "n_total": 4003,
+    "L": 567,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.5926,
+      "tier_jaccard_across_draws_sd": 0.0993,
+      "tier_jaccard_across_draws_ci95": [
+        0.4491,
+        0.7715
+      ],
+      "tier_jaccard_across_draws_min": 0.4478,
+      "tier_jaccard_across_draws_max": 0.8087,
+      "distinct_score_fraction_mean": 0.4384,
+      "tier_size_mean": 26.07
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.5706,
+      "tier_jaccard_across_draws_sd": 0.1033,
+      "tier_jaccard_across_draws_ci95": [
+        0.4375,
+        0.7747
+      ],
+      "tier_jaccard_across_draws_min": 0.4315,
+      "tier_jaccard_across_draws_max": 0.8101,
+      "distinct_score_fraction_mean": 0.5051,
+      "tier_size_mean": 25.07
+    }
+  },
+  "InfluenzaA_N2_NA": {
+    "eligible": true,
+    "n_total": 4519,
+    "L": 469,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.9275,
+      "tier_jaccard_across_draws_sd": 0.0262,
+      "tier_jaccard_across_draws_ci95": [
+        0.8621,
+        0.9608
+      ],
+      "tier_jaccard_across_draws_min": 0.8559,
+      "tier_jaccard_across_draws_max": 0.9672,
+      "distinct_score_fraction_mean": 0.6723,
+      "tier_size_mean": 20.3
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.8746,
+      "tier_jaccard_across_draws_sd": 0.0526,
+      "tier_jaccard_across_draws_ci95": [
+        0.7918,
+        0.9656
+      ],
+      "tier_jaccard_across_draws_min": 0.7805,
+      "tier_jaccard_across_draws_max": 0.9791,
+      "distinct_score_fraction_mean": 0.7288,
+      "tier_size_mean": 20.5
+    }
+  },
+  "InfluenzaB_HA": {
+    "eligible": true,
+    "n_total": 1787,
+    "L": 582,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.715,
+      "tier_jaccard_across_draws_sd": 0.0558,
+      "tier_jaccard_across_draws_ci95": [
+        0.6093,
+        0.8275
+      ],
+      "tier_jaccard_across_draws_min": 0.6052,
+      "tier_jaccard_across_draws_max": 0.856,
+      "distinct_score_fraction_mean": 0.2199,
+      "tier_size_mean": 56.03
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.6466,
+      "tier_jaccard_across_draws_sd": 0.1211,
+      "tier_jaccard_across_draws_ci95": [
+        0.467,
+        0.8267
+      ],
+      "tier_jaccard_across_draws_min": 0.458,
+      "tier_jaccard_across_draws_max": 0.8699,
+      "distinct_score_fraction_mean": 0.2702,
+      "tier_size_mean": 39.87
+    }
+  },
+  "JEV_E": {
+    "eligible": false,
+    "reason": "L=500 n=988"
+  },
+  "Measles_N": {
+    "eligible": false,
+    "reason": "L=150 n=2880"
+  },
+  "Mumps_F": {
+    "eligible": true,
+    "n_total": 1509,
+    "L": 538,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.4801,
+      "tier_jaccard_across_draws_sd": 0.0506,
+      "tier_jaccard_across_draws_ci95": [
+        0.404,
+        0.5814
+      ],
+      "tier_jaccard_across_draws_min": 0.4014,
+      "tier_jaccard_across_draws_max": 0.6113,
+      "distinct_score_fraction_mean": 0.255,
+      "tier_size_mean": 29.1
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.4756,
+      "tier_jaccard_across_draws_sd": 0.0567,
+      "tier_jaccard_across_draws_ci95": [
+        0.3758,
+        0.5965
+      ],
+      "tier_jaccard_across_draws_min": 0.3613,
+      "tier_jaccard_across_draws_max": 0.614,
+      "distinct_score_fraction_mean": 0.3191,
+      "tier_size_mean": 25.87
+    }
+  },
+  "Mumps_HN": {
+    "eligible": false,
+    "reason": "L=582 n=138"
+  },
+  "Norovirus_VP1": {
+    "eligible": false,
+    "reason": "L=94 n=551"
+  },
+  "Polio_VP1": {
+    "eligible": true,
+    "n_total": 1414,
+    "L": 302,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.4415,
+      "tier_jaccard_across_draws_sd": 0.0304,
+      "tier_jaccard_across_draws_ci95": [
+        0.398,
+        0.5081
+      ],
+      "tier_jaccard_across_draws_min": 0.3937,
+      "tier_jaccard_across_draws_max": 0.5088,
+      "distinct_score_fraction_mean": 0.5155,
+      "tier_size_mean": 24.3
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.5848,
+      "tier_jaccard_across_draws_sd": 0.0415,
+      "tier_jaccard_across_draws_ci95": [
+        0.5159,
+        0.6572
+      ],
+      "tier_jaccard_across_draws_min": 0.5132,
+      "tier_jaccard_across_draws_max": 0.6702,
+      "distinct_score_fraction_mean": 0.653,
+      "tier_size_mean": 21.37
+    }
+  },
+  "RSV_F": {
+    "eligible": true,
+    "n_total": 18459,
+    "L": 574,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6031,
+      "tier_jaccard_across_draws_sd": 0.098,
+      "tier_jaccard_across_draws_ci95": [
+        0.4249,
+        0.7623
+      ],
+      "tier_jaccard_across_draws_min": 0.3855,
+      "tier_jaccard_across_draws_max": 0.8133,
+      "distinct_score_fraction_mean": 0.2583,
+      "tier_size_mean": 46.93
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.508,
+      "tier_jaccard_across_draws_sd": 0.0938,
+      "tier_jaccard_across_draws_ci95": [
+        0.3767,
+        0.7186
+      ],
+      "tier_jaccard_across_draws_min": 0.3753,
+      "tier_jaccard_across_draws_max": 0.7971,
+      "distinct_score_fraction_mean": 0.3121,
+      "tier_size_mean": 32.23
+    }
+  },
+  "RSV_G": {
+    "eligible": false,
+    "reason": "L=321 n=898"
+  },
+  "Rabies_G": {
+    "eligible": true,
+    "n_total": 2953,
+    "L": 524,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6949,
+      "tier_jaccard_across_draws_sd": 0.0543,
+      "tier_jaccard_across_draws_ci95": [
+        0.6058,
+        0.7685
+      ],
+      "tier_jaccard_across_draws_min": 0.5997,
+      "tier_jaccard_across_draws_max": 0.7809,
+      "distinct_score_fraction_mean": 0.6688,
+      "tier_size_mean": 21.8
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.7587,
+      "tier_jaccard_across_draws_sd": 0.0574,
+      "tier_jaccard_across_draws_ci95": [
+        0.6418,
+        0.8465
+      ],
+      "tier_jaccard_across_draws_min": 0.6304,
+      "tier_jaccard_across_draws_max": 0.8506,
+      "distinct_score_fraction_mean": 0.7394,
+      "tier_size_mean": 21.27
+    }
+  },
+  "Rotavirus_VP4": {
+    "eligible": true,
+    "n_total": 1017,
+    "L": 775,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.9828,
+      "tier_jaccard_across_draws_sd": 0.0027,
+      "tier_jaccard_across_draws_ci95": [
+        0.9759,
+        0.986
+      ],
+      "tier_jaccard_across_draws_min": 0.974,
+      "tier_jaccard_across_draws_max": 0.9862,
+      "distinct_score_fraction_mean": 0.6501,
+      "tier_size_mean": 20.0
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.6819,
+      "tier_jaccard_across_draws_sd": 0.0203,
+      "tier_jaccard_across_draws_ci95": [
+        0.6382,
+        0.7149
+      ],
+      "tier_jaccard_across_draws_min": 0.6273,
+      "tier_jaccard_across_draws_max": 0.7318,
+      "distinct_score_fraction_mean": 0.7325,
+      "tier_size_mean": 20.23
+    }
+  },
+  "Rotavirus_VP7": {
+    "eligible": true,
+    "n_total": 1958,
+    "L": 326,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.9427,
+      "tier_jaccard_across_draws_sd": 0.03,
+      "tier_jaccard_across_draws_ci95": [
+        0.8754,
+        0.9881
+      ],
+      "tier_jaccard_across_draws_min": 0.8676,
+      "tier_jaccard_across_draws_max": 0.9896,
+      "distinct_score_fraction_mean": 0.8834,
+      "tier_size_mean": 20.1
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.9175,
+      "tier_jaccard_across_draws_sd": 0.0244,
+      "tier_jaccard_across_draws_ci95": [
+        0.8795,
+        0.9587
+      ],
+      "tier_jaccard_across_draws_min": 0.8729,
+      "tier_jaccard_across_draws_max": 0.9751,
+      "distinct_score_fraction_mean": 0.9234,
+      "tier_size_mean": 20.1
+    }
+  },
+  "Rubella_E1": {
+    "eligible": false,
+    "reason": "L=481 n=141"
+  },
+  "SARSCoV2_N": {
+    "eligible": true,
+    "n_total": 4404,
+    "L": 416,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.6099,
+      "tier_jaccard_across_draws_sd": 0.0708,
+      "tier_jaccard_across_draws_ci95": [
+        0.4833,
+        0.74
+      ],
+      "tier_jaccard_across_draws_min": 0.4624,
+      "tier_jaccard_across_draws_max": 0.7448,
+      "distinct_score_fraction_mean": 0.1103,
+      "tier_size_mean": 50.8
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.5119,
+      "tier_jaccard_across_draws_sd": 0.0974,
+      "tier_jaccard_across_draws_ci95": [
+        0.3907,
+        0.7377
+      ],
+      "tier_jaccard_across_draws_min": 0.369,
+      "tier_jaccard_across_draws_max": 0.8018,
+      "distinct_score_fraction_mean": 0.1399,
+      "tier_size_mean": 37.47
+    }
+  },
+  "SARSCoV2_S": {
+    "eligible": true,
+    "n_total": 1090,
+    "L": 1269,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.7733,
+      "tier_jaccard_across_draws_sd": 0.0134,
+      "tier_jaccard_across_draws_ci95": [
+        0.7535,
+        0.8001
+      ],
+      "tier_jaccard_across_draws_min": 0.7534,
+      "tier_jaccard_across_draws_max": 0.8004,
+      "distinct_score_fraction_mean": 0.1349,
+      "tier_size_mean": 233.6
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.7623,
+      "tier_jaccard_across_draws_sd": 0.0238,
+      "tier_jaccard_across_draws_ci95": [
+        0.7366,
+        0.818
+      ],
+      "tier_jaccard_across_draws_min": 0.73,
+      "tier_jaccard_across_draws_max": 0.8501,
+      "distinct_score_fraction_mean": 0.1794,
+      "tier_size_mean": 146.63
+    }
+  },
+  "VZV_gE": {
+    "eligible": false,
+    "reason": "L=623 n=160"
+  },
+  "WNV_E": {
+    "eligible": false,
+    "reason": "L=472 n=247"
+  },
+  "YFV_E": {
+    "eligible": false,
+    "reason": "L=493 n=27"
+  },
+  "Zika_E": {
+    "eligible": false,
+    "reason": "L=251 n=30"
+  },
+  "Measles_H": {
+    "eligible": true,
+    "n_total": 4185,
+    "L": 617,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.5527,
+      "tier_jaccard_across_draws_sd": 0.0575,
+      "tier_jaccard_across_draws_ci95": [
+        0.4772,
+        0.6639
+      ],
+      "tier_jaccard_across_draws_min": 0.4746,
+      "tier_jaccard_across_draws_max": 0.6754,
+      "distinct_score_fraction_mean": 0.3921,
+      "tier_size_mean": 31.23
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.6566,
+      "tier_jaccard_across_draws_sd": 0.0811,
+      "tier_jaccard_across_draws_ci95": [
+        0.539,
+        0.8246
+      ],
+      "tier_jaccard_across_draws_min": 0.5325,
+      "tier_jaccard_across_draws_max": 0.8706,
+      "distinct_score_fraction_mean": 0.4781,
+      "tier_size_mean": 23.6
+    }
+  },
+  "Measles_F": {
+    "eligible": true,
+    "n_total": 3066,
+    "L": 550,
+    "S": 30,
+    "B": 500,
+    "window_9": {
+      "tier_jaccard_across_draws_mean": 0.7087,
+      "tier_jaccard_across_draws_sd": 0.0595,
+      "tier_jaccard_across_draws_ci95": [
+        0.6068,
+        0.7969
+      ],
+      "tier_jaccard_across_draws_min": 0.5645,
+      "tier_jaccard_across_draws_max": 0.8127,
+      "distinct_score_fraction_mean": 0.172,
+      "tier_size_mean": 99.77
+    },
+    "window_15": {
+      "tier_jaccard_across_draws_mean": 0.6287,
+      "tier_jaccard_across_draws_sd": 0.1023,
+      "tier_jaccard_across_draws_ci95": [
+        0.4367,
+        0.7788
+      ],
+      "tier_jaccard_across_draws_min": 0.4062,
+      "tier_jaccard_across_draws_max": 0.795,
+      "distinct_score_fraction_mean": 0.2116,
+      "tier_size_mean": 47.93
+    }
+  }
+}

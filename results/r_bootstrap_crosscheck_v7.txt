@@ -1,0 +1,5 @@
+antigen          w           R   python     diff    R_mcse
+Measles_H        9      0.6757   0.6785  -0.0028    0.0022
+Measles_H        15     0.8927   0.9000  -0.0073    0.0015
+Measles_F        9      0.5354   0.5312  +0.0042    0.0017
+Measles_F        15     0.4618   0.4726  -0.0108    0.0021

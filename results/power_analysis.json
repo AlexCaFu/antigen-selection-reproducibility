@@ -1,0 +1,96 @@
+{
+  "simulations": 4000,
+  "copula": "Gaussian, tau = (2/pi) arcsin(rho)",
+  "min_detectable_tau_80pct": {
+    "n14_alpha_0.05": 0.516,
+    "n14_alpha_0.0036": 0.668,
+    "n31_alpha_0.05": 0.348,
+    "n31_alpha_0.0036": 0.458
+  },
+  "curves": {
+    "n14": [
+      {
+        "tau": 0.1,
+        "power_alpha_0.05": 0.0735,
+        "power_alpha_holm_first": 0.00425
+      },
+      {
+        "tau": 0.2,
+        "power_alpha_0.05": 0.1475,
+        "power_alpha_holm_first": 0.02025
+      },
+      {
+        "tau": 0.3,
+        "power_alpha_0.05": 0.30925,
+        "power_alpha_holm_first": 0.06525
+      },
+      {
+        "tau": 0.4,
+        "power_alpha_0.05": 0.56225,
+        "power_alpha_holm_first": 0.15275
+      },
+      {
+        "tau": 0.5,
+        "power_alpha_0.05": 0.77625,
+        "power_alpha_holm_first": 0.3315
+      },
+      {
+        "tau": 0.6,
+        "power_alpha_0.05": 0.92325,
+        "power_alpha_holm_first": 0.63
+      },
+      {
+        "tau": 0.7,
+        "power_alpha_0.05": 0.98925,
+        "power_alpha_holm_first": 0.879
+      },
+      {
+        "tau": 0.8,
+        "power_alpha_0.05": 0.999,
+        "power_alpha_holm_first": 0.98425
+      }
+    ],
+    "n31": [
+      {
+        "tau": 0.1,
+        "power_alpha_0.05": 0.117,
+        "power_alpha_holm_first": 0.01225
+      },
+      {
+        "tau": 0.2,
+        "power_alpha_0.05": 0.333,
+        "power_alpha_holm_first": 0.088
+      },
+      {
+        "tau": 0.3,
+        "power_alpha_0.05": 0.69175,
+        "power_alpha_holm_first": 0.2845
+      },
+      {
+        "tau": 0.4,
+        "power_alpha_0.05": 0.916,
+        "power_alpha_holm_first": 0.64175
+      },
+      {
+        "tau": 0.5,
+        "power_alpha_0.05": 0.992,
+        "power_alpha_holm_first": 0.9125
+      },
+      {
+        "tau": 0.6,
+        "power_alpha_0.05": 1.0,
+        "power_alpha_holm_first": 0.99325
+      },
+      {
+        "tau": 0.7,
+        "power_alpha_0.05": 1.0,
+        "power_alpha_holm_first": 1.0
+      },
+      {
+        "tau": 0.8,
+        "power_alpha_0.05": 1.0,
+        "power_alpha_holm_first": 1.0
+      }
+    ]
+  }
+}

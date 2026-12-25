@@ -1,0 +1,30 @@
+
+PASS    deposited BLOSUM62 matches known entries             9 of 9 checked entries agree, matrix symmetric
+...............................
+
+PASS    five-score deterministic fields, Python against base R 2232 fields compared, 0 disagreements
+
+Bootstrap rank-biased overlap, 400 resamples, compared within Monte Carlo error
+antigen          score    w            R    python      diff    R_mcse
+Measles_H        modal    9       0.6606    0.6772   -0.0166    0.0047
+Measles_H        modal    15      0.7379    0.7368   +0.0011    0.0047
+Measles_H        shannon  9       0.6723    0.6875   -0.0152    0.0049
+Measles_H        shannon  15      0.7183    0.7149   +0.0034    0.0048
+Measles_H        relent   9       0.9834    0.9825   +0.0009    0.0010
+Measles_H        relent   15      0.9910    0.9902   +0.0008    0.0003
+Measles_H        jsd      9       0.9671    0.9687   -0.0016    0.0007
+Measles_H        jsd      15      0.9713    0.9712   +0.0001    0.0006
+Measles_H        blosum   9       0.9841    0.9849   -0.0008    0.0004
+Measles_H        blosum   15      0.9892    0.9898   -0.0006    0.0003
+Measles_F        modal    9       0.3380    0.3296   +0.0084    0.0025
+Measles_F        modal    15      0.5212    0.5135   +0.0077    0.0042
+Measles_F        shannon  9       0.3383    0.3298   +0.0085    0.0025
+Measles_F        shannon  15      0.5249    0.5167   +0.0082    0.0044
+Measles_F        relent   9       0.9908    0.9909   -0.0001    0.0002
+Measles_F        relent   15      0.9859    0.9865   -0.0006    0.0005
+Measles_F        jsd      9       0.9591    0.9608   -0.0017    0.0013
+Measles_F        jsd      15      0.9460    0.9447   +0.0013    0.0009
+Measles_F        blosum   9       0.9906    0.9908   -0.0002    0.0002
+Measles_F        blosum   15      0.9818    0.9820   -0.0002    0.0003
+
+

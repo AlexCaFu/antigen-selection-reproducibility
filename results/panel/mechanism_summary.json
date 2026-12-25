@@ -1,0 +1,71 @@
+{
+  "panel": {
+    "antigens_analysed": 31,
+    "antigens_excluded": 8,
+    "exclusion_rule": "modal length < 200 aa or n < 100 sequences",
+    "virus_families": 17,
+    "n_range": [
+      138,
+      19215
+    ],
+    "length_range": [
+      226,
+      1269
+    ]
+  },
+  "relationship": {
+    "predictor": "distinct score fraction (distinct window scores / windows)",
+    "response": "tier Jaccard under 1,000 bootstrap resamples, 9-mer windows",
+    "shape": "U-shaped",
+    "full_panel": {
+      "k": 31,
+      "R2_linear": 0.091,
+      "R2_quadratic": 0.523,
+      "F": 25.34,
+      "p": "<0.0001"
+    },
+    "matched_n1000": {
+      "k": 23,
+      "R2_linear": 0.158,
+      "R2_quadratic": 0.48,
+      "F": 12.37,
+      "p": 0.0022
+    },
+    "one_per_family_resampling": {
+      "families": 17,
+      "resamples": 2000,
+      "median_R2_quadratic": 0.38,
+      "ci95": [
+        0.129,
+        0.618
+      ],
+      "fraction_quadratic_p_lt_0.05": 0.695
+    }
+  },
+  "regimes": {
+    "degenerate_lt0.2": {
+      "k": 8,
+      "mean_tier_jaccard": 0.75,
+      "median_tier_size": 166,
+      "interpretation": "stable but not discriminating: the tier holds hundreds of indistinguishable windows"
+    },
+    "intermediate_0.3_0.7": {
+      "k": 12,
+      "mean_tier_jaccard": 0.604,
+      "median_tier_size": 24,
+      "interpretation": "a shortlist of usable size that does not reproduce"
+    },
+    "resolved_gt0.8": {
+      "k": 6,
+      "mean_tier_jaccard": 0.892,
+      "median_tier_size": 20,
+      "interpretation": "a shortlist of usable size that does reproduce"
+    }
+  },
+  "caveats": [
+    "observational across antigens, not experimental",
+    "phylogenetic non-independence limits power; quadratic term significant in 69.5% of one-per-family resamples",
+    "panel is biased toward well-studied vaccine antigens",
+    "distinct score fraction is one operationalisation of score resolution"
+  ]
+}

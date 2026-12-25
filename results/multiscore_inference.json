@@ -1,0 +1,266 @@
+{
+  "design": {
+    "unit": "antigen",
+    "clusters": "virus family",
+    "n_families": 14,
+    "n_antigens": 31,
+    "bootstrap": 10000,
+    "sesoi": 0.2
+  },
+  "tests": {
+    "Q1_w9": {
+      "question": "median within-score RBO minus median between-score RBO",
+      "width": 9,
+      "point": 0.8358,
+      "median_within": 0.9599,
+      "median_between": 0.1046,
+      "n_antigens_positive": 31,
+      "ci95": [
+        0.7908,
+        0.8597
+      ],
+      "ci90": [
+        0.7913,
+        0.8576
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q1_w15": {
+      "question": "median within-score RBO minus median between-score RBO",
+      "width": 15,
+      "point": 0.8255,
+      "median_within": 0.9615,
+      "median_between": 0.0998,
+      "n_antigens_positive": 31,
+      "ci95": [
+        0.786,
+        0.8666
+      ],
+      "ci90": [
+        0.786,
+        0.8567
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q2_w9": {
+      "question": "median RBO of within-family score pairs minus across-family pairs",
+      "width": 9,
+      "point": 0.6941,
+      "ci95": [
+        0.6425,
+        0.7253
+      ],
+      "ci90": [
+        0.6514,
+        0.723
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q2_w15": {
+      "question": "median RBO of within-family score pairs minus across-family pairs",
+      "width": 15,
+      "point": 0.7038,
+      "ci95": [
+        0.639,
+        0.7252
+      ],
+      "ci90": [
+        0.6522,
+        0.7223
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q3_modal_w9": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "modal",
+      "width": 9,
+      "tau_b": -0.7664,
+      "ci95": [
+        -0.8759,
+        -0.6015
+      ],
+      "ci90": [
+        -0.8595,
+        -0.636
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q3_modal_w15": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "modal",
+      "width": 15,
+      "tau_b": -0.8151,
+      "ci95": [
+        -0.9231,
+        -0.687
+      ],
+      "ci90": [
+        -0.9052,
+        -0.7118
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q3_shannon_w9": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "shannon",
+      "width": 9,
+      "tau_b": -0.8457,
+      "ci95": [
+        -0.9302,
+        -0.7344
+      ],
+      "ci90": [
+        -0.9174,
+        -0.7625
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q3_shannon_w15": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "shannon",
+      "width": 15,
+      "tau_b": -0.8181,
+      "ci95": [
+        -0.8993,
+        -0.6816
+      ],
+      "ci90": [
+        -0.8881,
+        -0.7209
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q3_relent_w9": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "relent",
+      "width": 9,
+      "tau_b": -0.6145,
+      "ci95": [
+        -0.7221,
+        -0.3672
+      ],
+      "ci90": [
+        -0.7067,
+        -0.4387
+      ],
+      "p_raw": 0.0034,
+      "n_finite": 10000,
+      "p_holm": 0.0112,
+      "reject": true
+    },
+    "Q3_relent_w15": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "relent",
+      "width": 15,
+      "tau_b": -0.3497,
+      "ci95": [
+        -0.5613,
+        -0.1548
+      ],
+      "ci90": [
+        -0.5316,
+        -0.195
+      ],
+      "p_raw": 0.0036003600360036,
+      "n_finite": 9999,
+      "p_holm": 0.0112,
+      "reject": true
+    },
+    "Q3_jsd_w9": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "jsd",
+      "width": 9,
+      "tau_b": -0.6174,
+      "ci95": [
+        -0.7449,
+        -0.3424
+      ],
+      "ci90": [
+        -0.7297,
+        -0.4086
+      ],
+      "p_raw": 0.0028,
+      "n_finite": 10000,
+      "p_holm": 0.0112,
+      "reject": true
+    },
+    "Q3_jsd_w15": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "jsd",
+      "width": 15,
+      "tau_b": -0.3397,
+      "ci95": [
+        -0.5708,
+        -0.133
+      ],
+      "ci90": [
+        -0.5363,
+        -0.1719
+      ],
+      "p_raw": 0.0038,
+      "n_finite": 10000,
+      "p_holm": 0.0112,
+      "reject": true
+    },
+    "Q3_blosum_w9": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "blosum",
+      "width": 9,
+      "tau_b": -0.7826,
+      "ci95": [
+        -0.8639,
+        -0.6068
+      ],
+      "ci90": [
+        -0.8533,
+        -0.6502
+      ],
+      "p_raw": 0.0001,
+      "n_finite": 10000,
+      "p_holm": 0.0014,
+      "reject": true
+    },
+    "Q3_blosum_w15": {
+      "question": "distinct score fraction vs degeneracy term",
+      "score": "blosum",
+      "width": 15,
+      "tau_b": -0.7015,
+      "ci95": [
+        -0.8486,
+        -0.5487
+      ],
+      "ci90": [
+        -0.8219,
+        -0.5858
+      ],
+      "p_raw": 0.0004,
+      "n_finite": 10000,
+      "p_holm": 0.002,
+      "reject": true
+    }
+  }
+}

@@ -1,0 +1,5 @@
+.DS_Store
+results/r_verification_local.tsv
+results/r_bootstrap_local.txt
+__pycache__/
+*.pyc

@@ -1,0 +1,19 @@
+{
+  "retrieved_utc": "2026-11-18T13:20:51.036955+00:00",
+  "queries": {
+    "H": {
+      "term": "\"Measles morbillivirus\"[Organism] AND (hemagglutinin[Title] OR haemagglutinin[Title]) AND 617[SLEN]",
+      "count_reported": 4290,
+      "uids_retrieved": 4290,
+      "fasta_sha256": "42b814e5353bcab12a52a9224c217236c8368d20bc1ed24b9b10af598d4a216d",
+      "gp_sha256": "407f3bd886f53ae97ad3f022806e88db36f5e0782d77788dc6c88e2cf7346513"
+    },
+    "F": {
+      "term": "\"Measles morbillivirus\"[Organism] AND fusion[Title] AND 550[SLEN]",
+      "count_reported": 3180,
+      "uids_retrieved": 3180,
+      "fasta_sha256": "3e316d68ce4e64685cdfdd9a921cf52916a12939f48e2a02f89d6b08b16dd191",
+      "gp_sha256": "7bdfd7ba1f036f1363763fd20aaaf9665ec1cac565cadaf2433e5f1718b33f4b"
+    }
+  }
+}

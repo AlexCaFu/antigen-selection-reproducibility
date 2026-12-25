@@ -1,0 +1,589 @@
+{
+  "retrieved": "2026-11-21",
+  "fragments": {
+    "InfluenzaA::influenza": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Influenza A virus",
+          106
+        ],
+        [
+          "Haemophilus influenzae",
+          11
+        ],
+        [
+          "Influenza B virus (Influenza virus type B)",
+          2
+        ],
+        [
+          "Respirovirus bovis (Bovine parainfluenza 3 virus)",
+          1
+        ],
+        [
+          "Respirovirus muris (Murine respirovirus)",
+          1
+        ]
+      ]
+    },
+    "InfluenzaB::influenza": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Influenza A virus",
+          106
+        ],
+        [
+          "Haemophilus influenzae",
+          11
+        ],
+        [
+          "Influenza B virus (Influenza virus type B)",
+          2
+        ],
+        [
+          "Respirovirus bovis (Bovine parainfluenza 3 virus)",
+          1
+        ],
+        [
+          "Respirovirus muris (Murine respirovirus)",
+          1
+        ]
+      ]
+    },
+    "SARSCoV2::sars": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "SARS-CoV1",
+          120
+        ],
+        [
+          "SARS-CoV2",
+          23
+        ],
+        [
+          "Betacoronavirus cameli",
+          1
+        ]
+      ]
+    },
+    "SARSCoV2::corona": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Betacoronavirus muris",
+          56
+        ],
+        [
+          "Betacoronavirus gravedinis",
+          23
+        ],
+        [
+          "Gammacoronavirus galli",
+          18
+        ],
+        [
+          "Alphacoronavirus suis",
+          16
+        ],
+        [
+          "SARS-CoV1",
+          7
+        ],
+        [
+          "SARS-CoV2",
+          5
+        ],
+        [
+          "Alphacoronavirus porci",
+          4
+        ],
+        [
+          "Alphacoronavirus chicagoense",
+          3
+        ],
+        [
+          "Betacoronavirus cameli",
+          1
+        ],
+        [
+          "Betacoronavirus hongkongense",
+          1
+        ]
+      ]
+    },
+    "HBV::hepad": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Orthohepadnavirus hominoidei",
+          105
+        ],
+        [
+          "Avihepadnavirus anatigruidae",
+          13
+        ],
+        [
+          "Orthohepadnavirus marmotae",
+          2
+        ]
+      ]
+    },
+    "HBV::hepatitis b": {
+      "n_records_sampled": 0,
+      "names": []
+    },
+    "HPV16::papilloma": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Alphapapillomavirus 9",
+          63
+        ],
+        [
+          "Alphapapillomavirus 7",
+          30
+        ],
+        [
+          "Lambdapapillomavirus 2 (Canine oral papillomavirus)",
+          17
+        ],
+        [
+          "Xipapillomavirus 1 (Bovine papillomavirus - 3)",
+          10
+        ],
+        [
+          "Alphapapillomavirus 6 (Human papillomavirus - 53)",
+          6
+        ],
+        [
+          "Alphapapillomavirus 10 (Human papillomavirus - 6)",
+          6
+        ],
+        [
+          "Deltapapillomavirus 4",
+          1
+        ],
+        [
+          "Mupapillomavirus 1 (Human papillomavirus - 1)",
+          1
+        ]
+      ]
+    },
+    "Rabies::lyssa": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Lyssavirus rabies (Rabies lyssavirus)",
+          119
+        ],
+        [
+          "Lyssavirus hamburg",
+          1
+        ]
+      ]
+    },
+    "Rabies::rabies": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Lyssavirus rabies (Rabies lyssavirus)",
+          82
+        ],
+        [
+          "Suid alphaherpesvirus 1 (Alphaherpesvirus pseudorabies virus PRV)",
+          38
+        ]
+      ]
+    },
+    "Polio::coxsackiepol": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Enterovirus coxsackiepol",
+          120
+        ],
+        [
+          "Enterovirus betacoxsackie",
+          14
+        ]
+      ]
+    },
+    "Polio::poliovirus": {
+      "n_records_sampled": 0,
+      "names": []
+    },
+    "Polio::enterovirus": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Enterovirus betacoxsackie",
+          87
+        ],
+        [
+          "Enterovirus coxsackiepol",
+          27
+        ],
+        [
+          "Enterovirus eibovi",
+          7
+        ],
+        [
+          "Enterovirus alpharhino",
+          3
+        ]
+      ]
+    },
+    "Rotavirus::rotavirus": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Rotavirus alphagastroenteritidis",
+          86
+        ],
+        [
+          "Murine rotavirus",
+          36
+        ],
+        [
+          "Rotavirus tritogastroenteritidis",
+          2
+        ]
+      ]
+    },
+    "VZV::varicell": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Human herpesvirus 3 (Varicella-zoster virus)",
+          118
+        ],
+        [
+          "Varicellovirus bovinealpha5",
+          2
+        ]
+      ]
+    },
+    "CMV::cytomegalo": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Human herpesvirus 5 (Human cytomegalovirus)",
+          91
+        ],
+        [
+          "Cytomegalovirus macacinebeta3",
+          12
+        ],
+        [
+          "Macaca mulatta cytomegalovirus",
+          9
+        ],
+        [
+          "Murid betaherpesvirus 1 (Mouse cytomegalovirus 1)",
+          8
+        ]
+      ]
+    },
+    "JEV::japanic": {
+      "n_records_sampled": 0,
+      "names": []
+    },
+    "JEV::japonic": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Cryptomeria japonica (Japanese cedar)",
+          106
+        ],
+        [
+          "Schistosoma japonicum",
+          14
+        ]
+      ]
+    },
+    "JEV::japanese": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Cryptomeria japonica (Japanese cedar)",
+          103
+        ],
+        [
+          "Japanese encephalitis virus (Japanese encephalitis (JE) virus)",
+          17
+        ],
+        [
+          "West Nile virus",
+          1
+        ],
+        [
+          "Zika virus",
+          1
+        ]
+      ]
+    },
+    "DENV::dengue": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Dengue virus",
+          120
+        ],
+        [
+          "West Nile virus",
+          1
+        ],
+        [
+          "Orthoflavivirus kyasanurense",
+          1
+        ],
+        [
+          "Tick-borne encephalitis virus (FSME virus)",
+          1
+        ],
+        [
+          "Yellow fever virus (Flavivirus febricis)",
+          1
+        ]
+      ]
+    },
+    "Mumps::rubula": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Mumps orthorubulavirus (Mumps virus)",
+          99
+        ],
+        [
+          "Orthorubulavirus laryngotracheitidis",
+          13
+        ],
+        [
+          "Orthorubulavirus suis (Porcine orthorubulavirus)",
+          3
+        ],
+        [
+          "Orthorubulavirus mammalis",
+          3
+        ],
+        [
+          "Pararubulavirus menangleense (Menangle pararubulavirus)",
+          2
+        ],
+        [
+          "Bos taurus (bovine)",
+          1
+        ],
+        [
+          "Homo sapiens (human)",
+          1
+        ]
+      ]
+    },
+    "Mumps::mumps": {
+      "n_records_sampled": 107,
+      "names": [
+        [
+          "Mumps orthorubulavirus (Mumps virus)",
+          107
+        ],
+        [
+          "Bos taurus (bovine)",
+          1
+        ],
+        [
+          "Homo sapiens (human)",
+          1
+        ]
+      ]
+    },
+    "Mumps::parotitid": {
+      "n_records_sampled": 0,
+      "names": []
+    },
+    "Ebola::ebola": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Orthoebolavirus zairense (Ebola)",
+          112
+        ],
+        [
+          "Orthoebolavirus sudanense",
+          22
+        ],
+        [
+          "Orthoebolavirus restonense",
+          13
+        ],
+        [
+          "Orthomarburgvirus marburgense (Lake Victoria marburgvirus)",
+          10
+        ],
+        [
+          "Orthoebolavirus taiense",
+          2
+        ]
+      ]
+    },
+    "CHIKV::chikungunya": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Alphavirus chikungunya",
+          120
+        ]
+      ]
+    },
+    "WNV::nilense": {
+      "n_records_sampled": 0,
+      "names": []
+    },
+    "WNV::west nile": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "West Nile virus",
+          120
+        ],
+        [
+          "Japanese encephalitis virus (Japanese encephalitis (JE) virus)",
+          3
+        ],
+        [
+          "Dengue virus",
+          2
+        ],
+        [
+          "Zika virus",
+          1
+        ]
+      ]
+    },
+    "WNV::nile": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "West Nile virus",
+          120
+        ],
+        [
+          "Japanese encephalitis virus (Japanese encephalitis (JE) virus)",
+          3
+        ],
+        [
+          "Dengue virus",
+          2
+        ],
+        [
+          "Zika virus",
+          1
+        ]
+      ]
+    },
+    "EV71::enterovirus": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Enterovirus betacoxsackie",
+          87
+        ],
+        [
+          "Enterovirus coxsackiepol",
+          27
+        ],
+        [
+          "Enterovirus eibovi",
+          7
+        ],
+        [
+          "Enterovirus alpharhino",
+          3
+        ]
+      ]
+    },
+    "RSV::pneumovirus": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Orthopneumovirus bovis",
+          70
+        ],
+        [
+          "Orthopneumovirus muris",
+          36
+        ],
+        [
+          "Human metapneumovirus",
+          14
+        ],
+        [
+          "Human respiratory syncytial virus",
+          1
+        ]
+      ]
+    },
+    "RSV::syncytial": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Human respiratory syncytial virus",
+          119
+        ],
+        [
+          "Ovine respiratory syncytial virus (ovine respiratory syncytial virus ORSV)",
+          1
+        ]
+      ]
+    },
+    "Rubella::rubivirus": {
+      "n_records_sampled": 0,
+      "names": []
+    },
+    "Rubella::rubell": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Rubella virus",
+          120
+        ]
+      ]
+    },
+    "Measles::morbilli": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Measles morbillivirus (Measles virus)",
+          101
+        ],
+        [
+          "Rinderpest morbillivirus (Rinderpest virus)",
+          14
+        ],
+        [
+          "Morbillivirus caprinae (Pseudorinderpest virus)",
+          3
+        ],
+        [
+          "Morbillivirus canis (Canine morbillivirus)",
+          2
+        ],
+        [
+          "Phocine morbillivirus (Phocine distemper virus)",
+          2
+        ]
+      ]
+    },
+    "Measles::measles": {
+      "n_records_sampled": 120,
+      "names": [
+        [
+          "Measles morbillivirus (Measles virus)",
+          120
+        ]
+      ]
+    }
+  }
+}

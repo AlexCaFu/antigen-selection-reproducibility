@@ -1,0 +1,281 @@
+{
+  "CHIKV_E1": {
+    "n": 433,
+    "n_windows": 431,
+    "observed_distinct": 61,
+    "attainable": 431,
+    "grid_values": 3700,
+    "saturation": 0.1415,
+    "baseline_rbo": 0.1793
+  },
+  "CMV_gB": {
+    "n": 241,
+    "n_windows": 899,
+    "observed_distinct": 106,
+    "attainable": 899,
+    "grid_values": 2053,
+    "saturation": 0.1179,
+    "baseline_rbo": 0.087
+  },
+  "DENV1_E": {
+    "n": 3505,
+    "n_windows": 487,
+    "observed_distinct": 285,
+    "attainable": 487,
+    "grid_values": 29962,
+    "saturation": 0.5852,
+    "baseline_rbo": 0.99
+  },
+  "DENV2_E": {
+    "n": 5463,
+    "n_windows": 487,
+    "observed_distinct": 298,
+    "attainable": 487,
+    "grid_values": 46702,
+    "saturation": 0.6119,
+    "baseline_rbo": 0.9149
+  },
+  "DENV3_E": {
+    "n": 1243,
+    "n_windows": 485,
+    "observed_distinct": 175,
+    "attainable": 485,
+    "grid_values": 10621,
+    "saturation": 0.3608,
+    "baseline_rbo": 0.7998
+  },
+  "DENV4_E": {
+    "n": 1149,
+    "n_windows": 487,
+    "observed_distinct": 163,
+    "attainable": 487,
+    "grid_values": 9820,
+    "saturation": 0.3347,
+    "baseline_rbo": 0.7446
+  },
+  "EV71_VP1": {
+    "n": 3114,
+    "n_windows": 289,
+    "observed_distinct": 149,
+    "attainable": 289,
+    "grid_values": 26623,
+    "saturation": 0.5156,
+    "baseline_rbo": 0.8556
+  },
+  "Ebola_GP": {
+    "n": 2186,
+    "n_windows": 668,
+    "observed_distinct": 161,
+    "attainable": 668,
+    "grid_values": 18685,
+    "saturation": 0.241,
+    "baseline_rbo": 0.1809
+  },
+  "HBV_HBsAg": {
+    "n": 1104,
+    "n_windows": 218,
+    "observed_distinct": 189,
+    "attainable": 218,
+    "grid_values": 9433,
+    "saturation": 0.867,
+    "baseline_rbo": 0.9863
+  },
+  "HPV16_L1": {
+    "n": 1008,
+    "n_windows": 523,
+    "observed_distinct": 47,
+    "attainable": 523,
+    "grid_values": 8614,
+    "saturation": 0.0899,
+    "baseline_rbo": 0.204
+  },
+  "InfluenzaA_H1_HA": {
+    "n": 3558,
+    "n_windows": 558,
+    "observed_distinct": 472,
+    "attainable": 558,
+    "grid_values": 30421,
+    "saturation": 0.8459,
+    "baseline_rbo": 0.9897
+  },
+  "InfluenzaA_H3_HA": {
+    "n": 19215,
+    "n_windows": 558,
+    "observed_distinct": 529,
+    "attainable": 558,
+    "grid_values": 164287,
+    "saturation": 0.948,
+    "baseline_rbo": 0.9981
+  },
+  "InfluenzaA_H5_HA": {
+    "n": 4003,
+    "n_windows": 559,
+    "observed_distinct": 376,
+    "attainable": 559,
+    "grid_values": 34219,
+    "saturation": 0.6726,
+    "baseline_rbo": 0.9429
+  },
+  "InfluenzaA_N2_NA": {
+    "n": 4519,
+    "n_windows": 461,
+    "observed_distinct": 406,
+    "attainable": 461,
+    "grid_values": 38638,
+    "saturation": 0.8807,
+    "baseline_rbo": 0.9831
+  },
+  "InfluenzaB_HA": {
+    "n": 1787,
+    "n_windows": 574,
+    "observed_distinct": 161,
+    "attainable": 574,
+    "grid_values": 15274,
+    "saturation": 0.2805,
+    "baseline_rbo": 0.474
+  },
+  "JEV_E": {
+    "n": 988,
+    "n_windows": 492,
+    "observed_distinct": 139,
+    "attainable": 492,
+    "grid_values": 8443,
+    "saturation": 0.2825,
+    "baseline_rbo": 0.9183
+  },
+  "Mumps_F": {
+    "n": 1509,
+    "n_windows": 530,
+    "observed_distinct": 161,
+    "attainable": 530,
+    "grid_values": 12898,
+    "saturation": 0.3038,
+    "baseline_rbo": 0.8353
+  },
+  "Mumps_HN": {
+    "n": 138,
+    "n_windows": 574,
+    "observed_distinct": 81,
+    "attainable": 574,
+    "grid_values": 1180,
+    "saturation": 0.1411,
+    "baseline_rbo": 0.3396
+  },
+  "Polio_VP1": {
+    "n": 1414,
+    "n_windows": 294,
+    "observed_distinct": 172,
+    "attainable": 294,
+    "grid_values": 12088,
+    "saturation": 0.585,
+    "baseline_rbo": 0.9498
+  },
+  "RSV_F": {
+    "n": 18459,
+    "n_windows": 566,
+    "observed_distinct": 357,
+    "attainable": 566,
+    "grid_values": 157825,
+    "saturation": 0.6307,
+    "baseline_rbo": 0.9071
+  },
+  "RSV_G": {
+    "n": 898,
+    "n_windows": 313,
+    "observed_distinct": 204,
+    "attainable": 313,
+    "grid_values": 7678,
+    "saturation": 0.6518,
+    "baseline_rbo": 0.8342
+  },
+  "Rabies_G": {
+    "n": 2953,
+    "n_windows": 516,
+    "observed_distinct": 424,
+    "attainable": 516,
+    "grid_values": 25246,
+    "saturation": 0.8217,
+    "baseline_rbo": 0.9438
+  },
+  "Rotavirus_VP4": {
+    "n": 1017,
+    "n_windows": 767,
+    "observed_distinct": 508,
+    "attainable": 767,
+    "grid_values": 8695,
+    "saturation": 0.6623,
+    "baseline_rbo": 0.9412
+  },
+  "Rotavirus_VP7": {
+    "n": 1958,
+    "n_windows": 318,
+    "observed_distinct": 300,
+    "attainable": 318,
+    "grid_values": 16741,
+    "saturation": 0.9434,
+    "baseline_rbo": 0.9847
+  },
+  "Rubella_E1": {
+    "n": 141,
+    "n_windows": 473,
+    "observed_distinct": 41,
+    "attainable": 473,
+    "grid_values": 1198,
+    "saturation": 0.0867,
+    "baseline_rbo": 0.3367
+  },
+  "SARSCoV2_N": {
+    "n": 4404,
+    "n_windows": 408,
+    "observed_distinct": 103,
+    "attainable": 408,
+    "grid_values": 37648,
+    "saturation": 0.2525,
+    "baseline_rbo": 0.7768
+  },
+  "SARSCoV2_S": {
+    "n": 1090,
+    "n_windows": 1261,
+    "observed_distinct": 177,
+    "attainable": 1261,
+    "grid_values": 9316,
+    "saturation": 0.1404,
+    "baseline_rbo": 0.0909
+  },
+  "VZV_gE": {
+    "n": 160,
+    "n_windows": 615,
+    "observed_distinct": 8,
+    "attainable": 615,
+    "grid_values": 1369,
+    "saturation": 0.013,
+    "baseline_rbo": 0.0407
+  },
+  "WNV_E": {
+    "n": 247,
+    "n_windows": 464,
+    "observed_distinct": 11,
+    "attainable": 464,
+    "grid_values": 2107,
+    "saturation": 0.0237,
+    "baseline_rbo": 0.087
+  },
+  "Measles_H": {
+    "n": 4185,
+    "n_windows": 609,
+    "observed_distinct": 368,
+    "attainable": 609,
+    "grid_values": 35776,
+    "saturation": 0.6043,
+    "baseline_rbo": 0.8973
+  },
+  "Measles_F": {
+    "n": 3066,
+    "n_windows": 542,
+    "observed_distinct": 146,
+    "attainable": 542,
+    "grid_values": 26209,
+    "saturation": 0.2694,
+    "baseline_rbo": 0.5362
+  }
+}

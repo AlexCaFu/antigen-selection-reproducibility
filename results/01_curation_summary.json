@@ -1,0 +1,73 @@
+{
+  "H": {
+    "length": 617,
+    "retrieved": 4290,
+    "dropped_wrong_length": 0,
+    "dropped_ambiguous_residues": 105,
+    "analysed": 4185,
+    "unique_sequences": 1023,
+    "genotypes_assigned": 3632,
+    "genotype_counts": {
+      "D8": 2234,
+      "B3": 617,
+      "unassigned": 553,
+      "H1": 398,
+      "D4": 286,
+      "D5": 18,
+      "A": 12,
+      "C2": 11,
+      "D7": 10,
+      "D2": 9,
+      "D6": 8,
+      "D9": 7,
+      "D3": 4,
+      "H2": 4,
+      "B2": 3,
+      "C1": 2,
+      "D11": 2,
+      "G2": 2,
+      "G3": 2,
+      "D10": 2,
+      "E": 1
+    },
+    "n_countries": 188,
+    "year_range": [
+      1905,
+      2026
+    ],
+    "n_with_year": 3567
+  },
+  "F": {
+    "length": 550,
+    "retrieved": 3180,
+    "dropped_wrong_length": 0,
+    "dropped_ambiguous_residues": 114,
+    "analysed": 3066,
+    "unique_sequences": 287,
+    "genotypes_assigned": 3031,
+    "genotype_counts": {
+      "D8": 2225,
+      "B3": 439,
+      "H1": 223,
+      "D4": 119,
+      "unassigned": 35,
+      "A": 7,
+      "C1": 3,
+      "C2": 3,
+      "D7": 3,
+      "D9": 2,
+      "D5": 2,
+      "D11": 1,
+      "G2": 1,
+      "G3": 1,
+      "D3": 1,
+      "D6": 1
+    },
+    "n_countries": 135,
+    "year_range": [
+      1983,
+      2026
+    ],
+    "n_with_year": 2999
+  }
+}

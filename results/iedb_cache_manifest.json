@@ -1,0 +1,122 @@
+{
+  "CHIKV": {
+    "organism": "Alphavirus chikungunya",
+    "records": 1378,
+    "retrieved": "2026-11-21",
+    "sha256": "c5e7752f1e9af16d6f73679118c476725daa52d508925efecd3c88dfb85b5305"
+  },
+  "CMV": {
+    "organism": "Human herpesvirus 5 (Human cytomegalovirus)",
+    "records": 5258,
+    "retrieved": "2026-11-21",
+    "sha256": "239cbeaeed2949b4179f3e9e23a333a9441787295e56b874b9daa14ec47985e6"
+  },
+  "DENV": {
+    "organism": "Dengue virus",
+    "records": 13414,
+    "retrieved": "2026-11-21",
+    "sha256": "0b3b7f751ff91e24f2ee78d3c8eab2ba9b9c628b191fa57e52d56f4b39757da8"
+  },
+  "Ebola": {
+    "organism": "Orthoebolavirus zairense (Ebola)",
+    "records": 2208,
+    "retrieved": "2026-11-21",
+    "sha256": "4b5292c9f2cb9dc2f1067dba9a9f9ca86d496e743b2f6e87978804bb2df73fce"
+  },
+  "EnterovirusA": {
+    "organism": "Enterovirus alphacoxsackie",
+    "records": 774,
+    "retrieved": "2026-11-21",
+    "sha256": "8819c563739edaa6c2ccea836f46dc435d3717b8412c9ce7659d93e522ad3b40"
+  },
+  "EnterovirusC": {
+    "organism": "Enterovirus coxsackiepol",
+    "records": 278,
+    "retrieved": "2026-11-21",
+    "sha256": "bd1337065d5b20df4d455823b9b927d21e8a3fb9d7628efc7c2dccf4b69a0377"
+  },
+  "HBV": {
+    "organism": "Orthohepadnavirus hominoidei",
+    "records": 2953,
+    "retrieved": "2026-11-21",
+    "sha256": "5a6372bcfb228f106a8bc201df0b60f10cb07dab2bde2a1ccf79048968c3c30d"
+  },
+  "HPV": {
+    "organism": "Alphapapillomavirus 9",
+    "records": 1805,
+    "retrieved": "2026-11-21",
+    "sha256": "e50310f26e3ca74a43f05a0836dcf3824214ad30b3bdf2504e0cf142f31be798"
+  },
+  "InfluenzaA": {
+    "organism": "Influenza A virus",
+    "records": 11438,
+    "retrieved": "2026-11-21",
+    "sha256": "e4b1835e2ff9c2d2f6cd6b952609bec0536b139b0fd9b06b0a441cd03557f5ff"
+  },
+  "InfluenzaB": {
+    "organism": "Influenza B virus (Influenza virus type B)",
+    "records": 1097,
+    "retrieved": "2026-11-21",
+    "sha256": "ac1eb023525373403b966594ccd784842ff324dac66f6c66b29bd708b6d4db2f"
+  },
+  "JEV": {
+    "organism": "Japanese encephalitis virus (Japanese encephalitis (JE) virus)",
+    "records": 856,
+    "retrieved": "2026-11-21",
+    "sha256": "d51fd0facda6b737fa36cac33bced1bf4488ec7a844971deb121abf49e331f99"
+  },
+  "Measles": {
+    "organism": "Measles morbillivirus (Measles virus)",
+    "records": 1512,
+    "retrieved": "2026-11-21",
+    "sha256": "c7a4955f613c2520d26b9b8702113b46925d3ae548d6620a21e2ec921567522e"
+  },
+  "Mumps": {
+    "organism": "Mumps orthorubulavirus (Mumps virus)",
+    "records": 100,
+    "retrieved": "2026-11-21",
+    "sha256": "dd91237814e84c88a6e34347bdfb5b6dcb03752df0997066e50ac1ea9655cca3"
+  },
+  "RSV": {
+    "organism": "Human respiratory syncytial virus",
+    "records": 1791,
+    "retrieved": "2026-11-21",
+    "sha256": "128d72f26fd8686da58648c6d493f37b32db341c370601575296d7c4b927c9ae"
+  },
+  "Rabies": {
+    "organism": "Lyssavirus rabies (Rabies lyssavirus)",
+    "records": 139,
+    "retrieved": "2026-11-21",
+    "sha256": "a827f0e14a9a5e1de8353d2d141c88cd2ea3d1f0f6953e44c389dca62113ac47"
+  },
+  "Rotavirus": {
+    "organism": "Rotavirus alphagastroenteritidis",
+    "records": 234,
+    "retrieved": "2026-11-21",
+    "sha256": "f42c7dd3fbd2a88b4b407baa51e89d9ed567fe7ce7e8a8590d7b1a15bb855891"
+  },
+  "Rubella": {
+    "organism": "Rubella virus",
+    "records": 281,
+    "retrieved": "2026-11-21",
+    "sha256": "89c8a675a21efee1da99bc73e01c4d664f6034632820b63b9c4abaf4b718526a"
+  },
+  "SARSCoV2": {
+    "organism": "SARS-CoV2",
+    "records": 29557,
+    "retrieved": "2026-11-21",
+    "sha256": "9c54a0bb0c65ab4e757119bfe05e45540abb45290b1d542b60fe1a50d5aecb8f"
+  },
+  "VZV": {
+    "organism": "Human herpesvirus 3 (Varicella-zoster virus)",
+    "records": 836,
+    "retrieved": "2026-11-21",
+    "sha256": "1c3a257f057a00ae1b19264bbfdaca2c74d07794531dabb69cd4db42a86bb614"
+  },
+  "WNV": {
+    "organism": "West Nile virus",
+    "records": 1019,
+    "retrieved": "2026-11-21",
+    "sha256": "31cdc0e35cb34b3e7340e9cfbd9cb5e20572a7bb6c5b1c2b60682c1e4865f164"
+  }
+}

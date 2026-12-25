@@ -1,0 +1,47 @@
+{
+  "retrieved_utc": "2026-11-18T19:45:17.549156+00:00",
+  "cap": 20000,
+  "seed": 42,
+  "targets": {
+    "InfluenzaA_H3_HA": {
+      "term": "\"Influenza A virus\"[Organism] AND hemagglutinin[Title] AND H3N2[All Fields] AND 566[SLEN]",
+      "expected_length": 566,
+      "total_in_ncbi": 82444,
+      "retrieved": 20000,
+      "capped_at": 20000,
+      "fasta_sha256": "5abf53735cf82d327eb872d642a8ee38878c5dcc2b8bebbba96d51b1fafda181"
+    },
+    "RSV_F": {
+      "term": "\"Human orthopneumovirus\"[Organism] AND fusion[Title] AND 574[SLEN]",
+      "expected_length": 574,
+      "total_in_ncbi": 27295,
+      "retrieved": 20000,
+      "capped_at": 20000,
+      "fasta_sha256": "b01193c3d0fd2ae4ca24d59b0243cfb8463759ea35760bdff39fc7130589d13d"
+    },
+    "DENV2_E": {
+      "term": "\"Dengue virus 2\"[Organism] AND (envelope[Title] OR polyprotein[Title]) AND 495[SLEN]",
+      "expected_length": 495,
+      "total_in_ncbi": 5497,
+      "retrieved": 5497,
+      "capped_at": null,
+      "fasta_sha256": "b57b5496b4aaa4f70e5d06a1196f9336b2c4dbaf06ef689d6018099cb63f5343"
+    },
+    "Mumps_HN": {
+      "term": "\"Mumps orthorubulavirus\"[Organism] AND (hemagglutinin[Title] OR HN[Title]) AND 582[SLEN]",
+      "expected_length": 582,
+      "total_in_ncbi": 140,
+      "retrieved": 140,
+      "capped_at": null,
+      "fasta_sha256": "e136b41f8509db65f808fbbb29b7f9197bb37585838436debadbe06e5f2978a8"
+    },
+    "Rubella_E1": {
+      "term": "\"Rubella virus\"[Organism] AND E1[Title] AND 481[SLEN]",
+      "expected_length": 481,
+      "total_in_ncbi": 143,
+      "retrieved": 143,
+      "capped_at": null,
+      "fasta_sha256": "81ceb07097ef2cc9fc2167a60eddd98b8d14f6fd31d5d0425632264d2d171438"
+    }
+  }
+}

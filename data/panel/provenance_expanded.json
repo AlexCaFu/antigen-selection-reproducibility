@@ -1,0 +1,290 @@
+{
+  "InfluenzaA_H1_HA": {
+    "term": "\"Influenza A virus\"[Organism] AND hemagglutinin[Title] AND H1N1[All Fields]",
+    "total_in_ncbi": 81132,
+    "retrieved": 5000,
+    "modal_length": 566,
+    "n_at_modal_length": 3558,
+    "sha256": "32ff7e0e649823bc752ecf2a0de3c538067b54c669db54789176f42654723a76",
+    "retrieved_utc": "2026-11-18T20:30:39.558229+00:00"
+  },
+  "InfluenzaA_H5_HA": {
+    "term": "\"Influenza A virus\"[Organism] AND hemagglutinin[Title] AND H5N1[All Fields]",
+    "total_in_ncbi": 32358,
+    "retrieved": 5000,
+    "modal_length": 567,
+    "n_at_modal_length": 4003,
+    "sha256": "06b45040567b93beb079f384692a8038dfbcd40c2a0291cf0aa9e3edcbec7bfb",
+    "retrieved_utc": "2026-11-18T20:31:19.524064+00:00"
+  },
+  "InfluenzaB_HA": {
+    "term": "\"Influenza B virus\"[Organism] AND hemagglutinin[Title]",
+    "total_in_ncbi": 39557,
+    "retrieved": 5000,
+    "modal_length": 582,
+    "n_at_modal_length": 1787,
+    "sha256": "bd1fda7838c3e8669dfe86696642b1b3c8fd6c2cef2d1db874c7e28d2c9c240f",
+    "retrieved_utc": "2026-11-18T20:31:59.344006+00:00"
+  },
+  "InfluenzaA_N2_NA": {
+    "term": "\"Influenza A virus\"[Organism] AND neuraminidase[Title] AND H3N2[All Fields]",
+    "total_in_ncbi": 80283,
+    "retrieved": 5000,
+    "modal_length": 469,
+    "n_at_modal_length": 4519,
+    "sha256": "7194f405145a919af1ff64c0f8326e80b85791c2b215f4c15b2f06a9e6b9ee04",
+    "retrieved_utc": "2026-11-18T20:32:35.436522+00:00"
+  },
+  "SARSCoV2_S": {
+    "term": "\"Severe acute respiratory syndrome coronavirus 2\"[Organism] AND surface glycoprotein[Title]",
+    "total_in_ncbi": 4178701,
+    "retrieved": 5000,
+    "modal_length": 1269,
+    "n_at_modal_length": 1090,
+    "sha256": "a55c66d834f1124f6d02cf4100c356b27caa0310e478ef1da9c1480c106100b4",
+    "retrieved_utc": "2026-11-18T20:33:21.613033+00:00"
+  },
+  "SARSCoV2_N": {
+    "term": "\"Severe acute respiratory syndrome coronavirus 2\"[Organism] AND nucleocapsid[Title]",
+    "total_in_ncbi": 4158494,
+    "retrieved": 5000,
+    "modal_length": 416,
+    "n_at_modal_length": 4404,
+    "sha256": "a83c1b5a3ba6da3504b4f8faf61e19e19e6f4d472778d609c80b0fc17731e4b7",
+    "retrieved_utc": "2026-11-18T20:34:07.453841+00:00"
+  },
+  "HBV_HBsAg": {
+    "term": "\"Hepatitis B virus\"[Organism] AND (surface antigen[Title] OR \"S protein\"[Title])",
+    "total_in_ncbi": 80893,
+    "retrieved": 5000,
+    "modal_length": 226,
+    "n_at_modal_length": 1104,
+    "sha256": "e46896a7b3c9ac1c994096e6e7ab9d50f9198b8a6697914d037acd2466d32cfd",
+    "retrieved_utc": "2026-11-18T20:34:51.127289+00:00"
+  },
+  "HPV16_L1": {
+    "term": "\"Human papillomavirus type 16\"[Organism] AND L1[Title]",
+    "total_in_ncbi": 2614,
+    "retrieved": 2614,
+    "modal_length": 531,
+    "n_at_modal_length": 1008,
+    "sha256": "314ef3cc87348aedfd374efd49301db31e4c4fbe96a3ad8c516dadb7a9a68a69",
+    "retrieved_utc": "2026-11-18T20:35:08.327735+00:00"
+  },
+  "HPV18_L1": {
+    "term": "\"Alphapapillomavirus 7\"[Organism] AND L1[Title] AND \"type 18\"[All Fields]",
+    "total_in_ncbi": 112,
+    "retrieved": 112,
+    "modal_length": 568,
+    "n_at_modal_length": 56,
+    "sha256": "e5bc40931bb93ebe290d50407660e9a5d1776bd67f95235e208c414c3c903b39",
+    "retrieved_utc": "2026-11-18T20:35:10.302104+00:00"
+  },
+  "Rabies_G": {
+    "term": "\"Rabies lyssavirus\"[Organism] AND glycoprotein[Title]",
+    "total_in_ncbi": 13556,
+    "retrieved": 5000,
+    "modal_length": 524,
+    "n_at_modal_length": 2953,
+    "sha256": "4d2e42ceed3b36c709817b857086dfdde7fc4ea608477739e357873b97643e2d",
+    "retrieved_utc": "2026-11-18T20:35:47.470700+00:00"
+  },
+  "Polio_VP1": {
+    "term": "\"Enterovirus C\"[Organism] AND VP1[Title] AND poliovirus[All Fields]",
+    "total_in_ncbi": 4242,
+    "retrieved": 4242,
+    "modal_length": 302,
+    "n_at_modal_length": 1414,
+    "sha256": "8de50911d348222bc4d4152c287d87fbbde9ff44a3f0c4a61b3f9d0390d46fc5",
+    "retrieved_utc": "2026-11-18T20:36:14.301745+00:00"
+  },
+  "Rotavirus_VP7": {
+    "term": "\"Rotavirus A\"[Organism] AND VP7[Title]",
+    "total_in_ncbi": 25366,
+    "retrieved": 5000,
+    "modal_length": 326,
+    "n_at_modal_length": 1958,
+    "sha256": "d3447dd961b981c928ea7e55cf6bbc0a0a300df7dfb2bfdee3499d59ed89845d",
+    "retrieved_utc": "2026-11-18T20:36:52.070914+00:00"
+  },
+  "Rotavirus_VP4": {
+    "term": "\"Rotavirus A\"[Organism] AND VP4[Title]",
+    "total_in_ncbi": 21738,
+    "retrieved": 5000,
+    "modal_length": 775,
+    "n_at_modal_length": 1017,
+    "sha256": "220c0972ee96db6b70a9a13c755db07990a26f80d420faf02de880e7967f9cbb",
+    "retrieved_utc": "2026-11-18T20:37:29.177118+00:00"
+  },
+  "VZV_gE": {
+    "term": "\"Human alphaherpesvirus 3\"[Organism] AND (glycoprotein E[Title] OR gE[Title])",
+    "total_in_ncbi": 196,
+    "retrieved": 196,
+    "modal_length": 623,
+    "n_at_modal_length": 160,
+    "sha256": "d6bbfdc9116a232ac2f90d9403b8e4b487eeea0bf83c752d684dbead6178dee7",
+    "retrieved_utc": "2026-11-18T20:37:31.545156+00:00"
+  },
+  "HIV1_gp120": {
+    "term": "\"Human immunodeficiency virus 1\"[Organism] AND envelope glycoprotein[Title]",
+    "total_in_ncbi": 361509,
+    "retrieved": 5000,
+    "modal_length": 64,
+    "n_at_modal_length": 621,
+    "sha256": "1a10d5f0f140dedd1f1175eab9cdfecc4ce2ba9e77f3c357239b4eabdec01e97",
+    "retrieved_utc": "2026-11-18T20:38:18.649395+00:00"
+  },
+  "HAV_VP1": {
+    "term": "\"Hepatovirus A\"[Organism] AND VP1[Title]",
+    "total_in_ncbi": 823,
+    "retrieved": 823,
+    "modal_length": 110,
+    "n_at_modal_length": 314,
+    "sha256": "f4c554c79a3852bfed318af48f250699a132c883bde52606eba7996160fa0d43",
+    "retrieved_utc": "2026-11-18T20:38:33.206343+00:00"
+  },
+  "JEV_E": {
+    "term": "\"Japanese encephalitis virus\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 1210,
+    "retrieved": 1210,
+    "modal_length": 500,
+    "n_at_modal_length": 988,
+    "sha256": "81a9effc2b951400111363a37348d674414c7cce5e2a05c446385c768b593208",
+    "retrieved_utc": "2026-11-18T20:38:43.525904+00:00"
+  },
+  "YFV_E": {
+    "term": "\"Yellow fever virus\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 129,
+    "retrieved": 129,
+    "modal_length": 493,
+    "n_at_modal_length": 27,
+    "sha256": "2010a592acaebc977569710bfb0b9b3334509df71c7e830e36a2d7399619dcf1",
+    "retrieved_utc": "2026-11-18T20:38:45.370135+00:00"
+  },
+  "Zika_E": {
+    "term": "\"Zika virus\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 176,
+    "retrieved": 176,
+    "modal_length": 251,
+    "n_at_modal_length": 30,
+    "sha256": "9d5a84e4ba8314b407292d87b5d2e96ba2ca2df4b3a97b13e6bdc728790cb531",
+    "retrieved_utc": "2026-11-18T20:38:47.173497+00:00"
+  },
+  "DENV1_E": {
+    "term": "\"Dengue virus 1\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 5326,
+    "retrieved": 5000,
+    "modal_length": 495,
+    "n_at_modal_length": 3505,
+    "sha256": "e71b5ff0c959d315730a837f2aca75f03783a6df305731088e2688927fadba81",
+    "retrieved_utc": "2026-11-18T20:39:19.526276+00:00"
+  },
+  "DENV3_E": {
+    "term": "\"Dengue virus 3\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 1788,
+    "retrieved": 1788,
+    "modal_length": 493,
+    "n_at_modal_length": 1243,
+    "sha256": "5e56803998d614bfd70b9e5a478ef1894f2f5953109bbac0ddc0629c54dec833",
+    "retrieved_utc": "2026-11-18T20:39:31.870304+00:00"
+  },
+  "DENV4_E": {
+    "term": "\"Dengue virus 4\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 1370,
+    "retrieved": 1370,
+    "modal_length": 495,
+    "n_at_modal_length": 1149,
+    "sha256": "8e950da501bbe8f374a18f027d5a5b587fced7cd985a4bf4b6e70d7985dbb208",
+    "retrieved_utc": "2026-11-18T20:39:40.893282+00:00"
+  },
+  "Mumps_F": {
+    "term": "\"Mumps orthorubulavirus\"[Organism] AND fusion[Title]",
+    "total_in_ncbi": 2356,
+    "retrieved": 2356,
+    "modal_length": 538,
+    "n_at_modal_length": 1509,
+    "sha256": "940a87102f33833349b60682deda09e65cea2d9e12570cc6e2473c342ac8dc46",
+    "retrieved_utc": "2026-11-18T20:40:02.201647+00:00"
+  },
+  "Measles_N": {
+    "term": "\"Measles morbillivirus\"[Organism] AND nucleoprotein[Title]",
+    "total_in_ncbi": 20185,
+    "retrieved": 5000,
+    "modal_length": 150,
+    "n_at_modal_length": 2880,
+    "sha256": "ec20549fb32efb8f8546dea992fadc8b4dbb83345b862d3f99f4742440ff9e5a",
+    "retrieved_utc": "2026-11-18T20:40:36.858747+00:00"
+  },
+  "Ebola_GP": {
+    "term": "\"Zaire ebolavirus\"[Organism] AND glycoprotein[Title]",
+    "total_in_ncbi": 2848,
+    "retrieved": 2848,
+    "modal_length": 676,
+    "n_at_modal_length": 2186,
+    "sha256": "0842b5d14d07fceea62c76ab01d47d2732ab15741791b99fe5e57181ffaf730d",
+    "retrieved_utc": "2026-11-18T20:40:59.398243+00:00"
+  },
+  "CMV_gB": {
+    "term": "\"Human betaherpesvirus 5\"[Organism] AND (glycoprotein B[Title] OR gB[Title])",
+    "total_in_ncbi": 1777,
+    "retrieved": 1777,
+    "modal_length": 907,
+    "n_at_modal_length": 241,
+    "sha256": "2c1882484f3d15cb9ffa511ca4da7ab2517819df9238b7ddeafa1100988500c5",
+    "retrieved_utc": "2026-11-18T20:41:15.286949+00:00"
+  },
+  "Norovirus_VP1": {
+    "term": "\"Norwalk virus\"[Organism] AND (VP1[Title] OR capsid[Title])",
+    "total_in_ncbi": 60134,
+    "retrieved": 5000,
+    "modal_length": 94,
+    "n_at_modal_length": 551,
+    "sha256": "38235610274b71ee7b4e4da618d9f33502a3331615517715415e59be85a25312",
+    "retrieved_utc": "2026-11-18T20:41:52.786471+00:00"
+  },
+  "CHIKV_E1": {
+    "term": "\"Chikungunya virus\"[Organism] AND E1[Title]",
+    "total_in_ncbi": 2104,
+    "retrieved": 2104,
+    "modal_length": 439,
+    "n_at_modal_length": 433,
+    "sha256": "d0a79f2bd26aee4ceb2cec45383af7d37a8c4f6ce1209461b1eaf8172358cbe3",
+    "retrieved_utc": "2026-11-18T20:42:08.162549+00:00"
+  },
+  "WNV_E": {
+    "term": "\"West Nile virus\"[Organism] AND envelope[Title]",
+    "total_in_ncbi": 891,
+    "retrieved": 891,
+    "modal_length": 472,
+    "n_at_modal_length": 247,
+    "sha256": "4fdbfab71e07fecdaec0095175ebb2e9ab8ea800afffe5cd6fe352b32ff97fff",
+    "retrieved_utc": "2026-11-18T20:42:15.054523+00:00"
+  },
+  "EV71_VP1": {
+    "term": "\"Enterovirus A71\"[Organism] AND VP1[Title]",
+    "total_in_ncbi": 8755,
+    "retrieved": 5000,
+    "modal_length": 297,
+    "n_at_modal_length": 3114,
+    "sha256": "8e05d7b4500b373fb7d5a241d9ac79c7a450eb6171f9b1af8bc4bad5df960708",
+    "retrieved_utc": "2026-11-18T20:42:48.598609+00:00"
+  },
+  "RSV_G": {
+    "term": "\"Human orthopneumovirus\"[Organism] AND (attachment[Title] OR \"G protein\"[Title] OR glycoprotein G[Title])",
+    "total_in_ncbi": 48283,
+    "retrieved": 5000,
+    "modal_length": 321,
+    "n_at_modal_length": 898,
+    "sha256": "048c943093ccaf659322bb4afbeef3b7e7cf513ae3eb3141918273041c330191",
+    "retrieved_utc": "2026-11-18T20:43:31.537377+00:00"
+  },
+  "HEV_ORF2": {
+    "term": "\"Orthohepevirus A\"[Organism] AND (ORF2[Title] OR capsid[Title])",
+    "total_in_ncbi": 8344,
+    "retrieved": 5000,
+    "modal_length": 137,
+    "n_at_modal_length": 2512,
+    "sha256": "79df89bceb0b448c7bc8318ab05bef3ab4f3d3adb1084cb3f50cd840a79f5642",
+    "retrieved_utc": "2026-11-18T20:44:09.295161+00:00"
+  }
+}

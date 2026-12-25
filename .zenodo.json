@@ -1,0 +1,56 @@
+{
+  "title": "Conservation-based antigen selection depends more on the choice of score than on the sequence data: analysis code and results for five scores across 31 viral targets",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "2.5.0",
+  "creators": [
+    {
+      "name": "Serrano-Ortega, María Magdalena",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
+    },
+    {
+      "name": "Hernández-Huerta, María Teresa",
+      "affiliation": "SECIHTI, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico"
+    },
+    {
+      "name": "Fuentes-Ríos, Luz del Rosario",
+      "affiliation": "Centro de Investigación Facultad de Medicina UNAM-UABJO, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico"
+    },
+    {
+      "name": "Nájera-Segura, Nahui Samanta",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
+    },
+    {
+      "name": "Jarquín González, Efrén Emmanuel",
+      "affiliation": "Dirección General de los Servicios de Salud de Oaxaca, Secretaria de Salud, Servicios de Salud de Oaxaca, Oaxaca, Mexico"
+    },
+    {
+      "name": "Pérez-Campos, Eduardo",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México / Instituto Tecnológico de Oaxaca, Oaxaca, Mexico"
+    },
+    {
+      "name": "Moreno-Cabral, Sonia",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
+    },
+    {
+      "name": "Castañeda-Hernández, Gilberto",
+      "affiliation": "Centro de Investigación Facultad de Medicina UNAM-UABJO, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico"
+    },
+    {
+      "name": "Cabrera-Fuentes, Héctor A.",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico",
+      "orcid": "0000-0002-8502-7098"
+    }
+  ],
+  "keywords": [
+    "reproducibility",
+    "rank-biased overlap",
+    "tie-aware metrics",
+    "sequence conservation",
+    "score degeneracy",
+    "cluster bootstrap",
+    "antigen prioritization",
+    "research software"
+  ],
+  "description": "Analysis code, curated sequence data with checksums, result files, figure scripts, two independent base R reimplementations and the full defect register for a study of whether conservation-based antigen selection reproduces across 31 viral antigens and five conservation scores. The study concerns selection procedures and methodology. It identifies no vaccine candidate and makes no claim that any peptide is immunogenic, protective or safe."
+}

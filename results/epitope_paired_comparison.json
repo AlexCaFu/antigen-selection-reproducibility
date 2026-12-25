@@ -1,0 +1,76 @@
+{
+ "n_consensus_testable": 13,
+ "n_observed_testable": 6,
+ "n_common": 6,
+ "common": [
+  "InfluenzaB_HA",
+  "Mumps_F",
+  "Mumps_HN",
+  "RSV_G",
+  "Rabies_G",
+  "Rotavirus_VP4"
+ ],
+ "dropped_under_observed_mapping": [
+  {
+   "antigen": "Measles_H",
+   "consensus_modal_z": 3.5019
+  },
+  {
+   "antigen": "InfluenzaA_H1_HA",
+   "consensus_modal_z": 3.0176
+  },
+  {
+   "antigen": "SARSCoV2_S",
+   "consensus_modal_z": 2.5832
+  },
+  {
+   "antigen": "InfluenzaA_H3_HA",
+   "consensus_modal_z": 2.5135
+  },
+  {
+   "antigen": "Rotavirus_VP7",
+   "consensus_modal_z": 2.2785
+  },
+  {
+   "antigen": "InfluenzaA_H5_HA",
+   "consensus_modal_z": 2.2046
+  },
+  {
+   "antigen": "Polio_VP1",
+   "consensus_modal_z": 1.9524
+  }
+ ],
+ "paired": {
+  "modal": {
+   "consensus_median_common": 1.4561,
+   "observed_median_common": 0.9941,
+   "median_paired_change": -0.5223,
+   "consensus_median_all_testable": 1.9524
+  },
+  "shannon": {
+   "consensus_median_common": 1.4886,
+   "observed_median_common": 0.9412,
+   "median_paired_change": -0.5656,
+   "consensus_median_all_testable": 2.0184
+  },
+  "relent": {
+   "consensus_median_common": 0.7296,
+   "observed_median_common": 0.1128,
+   "median_paired_change": -0.2662,
+   "consensus_median_all_testable": 1.6496
+  },
+  "jsd": {
+   "consensus_median_common": 1.2639,
+   "observed_median_common": 0.3496,
+   "median_paired_change": -0.3738,
+   "consensus_median_all_testable": 1.9776
+  },
+  "blosum": {
+   "consensus_median_common": 0.5009,
+   "observed_median_common": 0.4269,
+   "median_paired_change": 0.0329,
+   "consensus_median_all_testable": 1.5168
+  }
+ },
+ "note": "The dropped antigens are the highest-scoring under consensus mapping, so the unpaired contrast is largely composition. Compare consensus_median_common with consensus_median_all_testable to see the size of that effect."
+}

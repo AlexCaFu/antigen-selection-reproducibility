@@ -1,0 +1,11 @@
+PASS   field count unchanged (251)
+PASS   every citation still resolves to the same DOI (251 fields)
+PASS   the set of 28 cited works is unchanged
+PASS   no duplicated work
+PASS   each entry numbered by position
+PASS   first mention order is 1..28
+PASS   no square-bracket citations remain
+PASS   every doi has a space after the colon
+PASS   no entry left in NLM year form
+
+ALL VERIFIED

@@ -1,0 +1,292 @@
+{
+  "inclusion_rule": {
+    "min_modal_length": 200,
+    "min_retained_sequences": 100,
+    "n_targets": 39,
+    "n_excluded": 8,
+    "targets": [
+      {
+        "target": "CHIKV_E1",
+        "modal_length": 439,
+        "retained": 433,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "CMV_gB",
+        "modal_length": 907,
+        "retained": 241,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "DENV1_E",
+        "modal_length": 495,
+        "retained": 3505,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "DENV2_E",
+        "modal_length": 495,
+        "retained": 5463,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "DENV3_E",
+        "modal_length": 493,
+        "retained": 1243,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "DENV4_E",
+        "modal_length": 495,
+        "retained": 1149,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "EV71_VP1",
+        "modal_length": 297,
+        "retained": 3114,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Ebola_GP",
+        "modal_length": 676,
+        "retained": 2186,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "HAV_VP1",
+        "modal_length": 110,
+        "retained": 314,
+        "excluded": true,
+        "failing": "Modal length"
+      },
+      {
+        "target": "HBV_HBsAg",
+        "modal_length": 226,
+        "retained": 1104,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "HEV_ORF2",
+        "modal_length": 137,
+        "retained": 2512,
+        "excluded": true,
+        "failing": "Modal length"
+      },
+      {
+        "target": "HIV1_gp120",
+        "modal_length": 64,
+        "retained": 621,
+        "excluded": true,
+        "failing": "Modal length"
+      },
+      {
+        "target": "HPV16_L1",
+        "modal_length": 531,
+        "retained": 1008,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "HPV18_L1",
+        "modal_length": 568,
+        "retained": 56,
+        "excluded": true,
+        "failing": "Sequence count"
+      },
+      {
+        "target": "InfluenzaA_H1_HA",
+        "modal_length": 566,
+        "retained": 3558,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "InfluenzaA_H3_HA",
+        "modal_length": 566,
+        "retained": 19215,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "InfluenzaA_H5_HA",
+        "modal_length": 567,
+        "retained": 4003,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "InfluenzaA_N2_NA",
+        "modal_length": 469,
+        "retained": 4519,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "InfluenzaB_HA",
+        "modal_length": 582,
+        "retained": 1787,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "JEV_E",
+        "modal_length": 500,
+        "retained": 988,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Measles_N",
+        "modal_length": 150,
+        "retained": 2880,
+        "excluded": true,
+        "failing": "Modal length"
+      },
+      {
+        "target": "Mumps_F",
+        "modal_length": 538,
+        "retained": 1509,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Mumps_HN",
+        "modal_length": 582,
+        "retained": 138,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Norovirus_VP1",
+        "modal_length": 94,
+        "retained": 551,
+        "excluded": true,
+        "failing": "Modal length"
+      },
+      {
+        "target": "Polio_VP1",
+        "modal_length": 302,
+        "retained": 1414,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "RSV_F",
+        "modal_length": 574,
+        "retained": 18459,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "RSV_G",
+        "modal_length": 321,
+        "retained": 898,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Rabies_G",
+        "modal_length": 524,
+        "retained": 2953,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Rotavirus_VP4",
+        "modal_length": 775,
+        "retained": 1017,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Rotavirus_VP7",
+        "modal_length": 326,
+        "retained": 1958,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Rubella_E1",
+        "modal_length": 481,
+        "retained": 141,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "SARSCoV2_N",
+        "modal_length": 416,
+        "retained": 4404,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "SARSCoV2_S",
+        "modal_length": 1269,
+        "retained": 1090,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "VZV_gE",
+        "modal_length": 623,
+        "retained": 160,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "WNV_E",
+        "modal_length": 472,
+        "retained": 247,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "YFV_E",
+        "modal_length": 493,
+        "retained": 27,
+        "excluded": true,
+        "failing": "Sequence count"
+      },
+      {
+        "target": "Zika_E",
+        "modal_length": 251,
+        "retained": 30,
+        "excluded": true,
+        "failing": "Sequence count"
+      },
+      {
+        "target": "Measles_H",
+        "modal_length": 617,
+        "retained": 4185,
+        "excluded": false,
+        "failing": null
+      },
+      {
+        "target": "Measles_F",
+        "modal_length": 550,
+        "retained": 3066,
+        "excluded": false,
+        "failing": null
+      }
+    ]
+  },
+  "iedb_peptides": {
+    "rows_retrieved": 76930,
+    "records_total": 76874,
+    "rows_repeating_a_structure_id": 56,
+    "records_shorter_than_8": 1145,
+    "distinct_sequences": 76291,
+    "distinct_sequences_shorter_than_8": 1142,
+    "note": "The record is the unit of retrieval and of the mapping ledger. A sequence retrieved under two organisms is two records and is mapped separately for each antigen, so the record count exceeds the distinct sequence count."
+  }
+}

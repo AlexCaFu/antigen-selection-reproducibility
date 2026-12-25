@@ -1,0 +1,65 @@
+[
+  {
+    "antigen": "Measles_F",
+    "score": "shannon",
+    "structural_pairs": 16,
+    "tolerance_pairs": 1979,
+    "all_captured": true
+  },
+  {
+    "antigen": "Measles_F",
+    "score": "relent",
+    "structural_pairs": 16,
+    "tolerance_pairs": 16,
+    "all_captured": true
+  },
+  {
+    "antigen": "Measles_F",
+    "score": "jsd",
+    "structural_pairs": 16,
+    "tolerance_pairs": 16,
+    "all_captured": true
+  },
+  {
+    "antigen": "VZV_gE",
+    "score": "shannon",
+    "structural_pairs": 32,
+    "tolerance_pairs": 123382,
+    "all_captured": true
+  },
+  {
+    "antigen": "VZV_gE",
+    "score": "relent",
+    "structural_pairs": 32,
+    "tolerance_pairs": 32,
+    "all_captured": true
+  },
+  {
+    "antigen": "VZV_gE",
+    "score": "jsd",
+    "structural_pairs": 32,
+    "tolerance_pairs": 32,
+    "all_captured": true
+  },
+  {
+    "antigen": "Rubella_E1",
+    "score": "shannon",
+    "structural_pairs": 31,
+    "tolerance_pairs": 10041,
+    "all_captured": true
+  },
+  {
+    "antigen": "Rubella_E1",
+    "score": "relent",
+    "structural_pairs": 31,
+    "tolerance_pairs": 31,
+    "all_captured": true
+  },
+  {
+    "antigen": "Rubella_E1",
+    "score": "jsd",
+    "structural_pairs": 31,
+    "tolerance_pairs": 31,
+    "all_captured": true
+  }
+]

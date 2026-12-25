@@ -1,0 +1,1275 @@
+{
+  "width": 9,
+  "persistences": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "tier_depth_matched_by_p": 0.95,
+  "n_combinations": 155,
+  "summary": {
+    "p0.90": {
+      "expected_depth": 10.0,
+      "baseline_median": 0.997,
+      "baseline_min": 0.0204,
+      "threshold": 0.55,
+      "n_below_threshold": 30
+    },
+    "p0.95": {
+      "expected_depth": 20.0,
+      "baseline_median": 0.9974,
+      "baseline_min": 0.0407,
+      "threshold": 0.33,
+      "n_below_threshold": 23
+    },
+    "p0.98": {
+      "expected_depth": 50.0,
+      "baseline_median": 0.9982,
+      "baseline_min": 0.1018,
+      "threshold": 0.25,
+      "n_below_threshold": 17
+    }
+  },
+  "rows": [
+    {
+      "antigen": "CHIKV_E1",
+      "score": "modal",
+      "distinct_score_fraction": 0.141531,
+      "baseline_p0.90": 0.0901,
+      "baseline_p0.95": 0.1793,
+      "baseline_p0.98": 0.3963
+    },
+    {
+      "antigen": "CHIKV_E1",
+      "score": "shannon",
+      "distinct_score_fraction": 0.183295,
+      "baseline_p0.90": 0.0901,
+      "baseline_p0.95": 0.1793,
+      "baseline_p0.98": 0.3966
+    },
+    {
+      "antigen": "CHIKV_E1",
+      "score": "relent",
+      "distinct_score_fraction": 0.941995,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 0.9998,
+      "baseline_p0.98": 0.9997
+    },
+    {
+      "antigen": "CHIKV_E1",
+      "score": "jsd",
+      "distinct_score_fraction": 0.941995,
+      "baseline_p0.90": 0.9999,
+      "baseline_p0.95": 0.9997,
+      "baseline_p0.98": 0.9996
+    },
+    {
+      "antigen": "CHIKV_E1",
+      "score": "blosum",
+      "distinct_score_fraction": 0.614849,
+      "baseline_p0.90": 0.9941,
+      "baseline_p0.95": 0.9895,
+      "baseline_p0.98": 0.9882
+    },
+    {
+      "antigen": "CMV_gB",
+      "score": "modal",
+      "distinct_score_fraction": 0.117909,
+      "baseline_p0.90": 0.0435,
+      "baseline_p0.95": 0.087,
+      "baseline_p0.98": 0.215
+    },
+    {
+      "antigen": "CMV_gB",
+      "score": "shannon",
+      "distinct_score_fraction": 0.228031,
+      "baseline_p0.90": 0.0435,
+      "baseline_p0.95": 0.087,
+      "baseline_p0.98": 0.215
+    },
+    {
+      "antigen": "CMV_gB",
+      "score": "relent",
+      "distinct_score_fraction": 0.965517,
+      "baseline_p0.90": 0.9961,
+      "baseline_p0.95": 0.997,
+      "baseline_p0.98": 0.9983
+    },
+    {
+      "antigen": "CMV_gB",
+      "score": "jsd",
+      "distinct_score_fraction": 0.965517,
+      "baseline_p0.90": 0.9947,
+      "baseline_p0.95": 0.9961,
+      "baseline_p0.98": 0.9978
+    },
+    {
+      "antigen": "CMV_gB",
+      "score": "blosum",
+      "distinct_score_fraction": 0.680756,
+      "baseline_p0.90": 0.9412,
+      "baseline_p0.95": 0.9547,
+      "baseline_p0.98": 0.9667
+    },
+    {
+      "antigen": "DENV1_E",
+      "score": "modal",
+      "distinct_score_fraction": 0.585216,
+      "baseline_p0.90": 0.9926,
+      "baseline_p0.95": 0.99,
+      "baseline_p0.98": 0.9898
+    },
+    {
+      "antigen": "DENV1_E",
+      "score": "shannon",
+      "distinct_score_fraction": 0.930185,
+      "baseline_p0.90": 0.9984,
+      "baseline_p0.95": 0.9978,
+      "baseline_p0.98": 0.9983
+    },
+    {
+      "antigen": "DENV1_E",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV1_E",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV1_E",
+      "score": "blosum",
+      "distinct_score_fraction": 0.997947,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV2_E",
+      "score": "modal",
+      "distinct_score_fraction": 0.61191,
+      "baseline_p0.90": 0.8678,
+      "baseline_p0.95": 0.9149,
+      "baseline_p0.98": 0.9548
+    },
+    {
+      "antigen": "DENV2_E",
+      "score": "shannon",
+      "distinct_score_fraction": 0.952772,
+      "baseline_p0.90": 0.9972,
+      "baseline_p0.95": 0.9969,
+      "baseline_p0.98": 0.9978
+    },
+    {
+      "antigen": "DENV2_E",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV2_E",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV2_E",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV3_E",
+      "score": "modal",
+      "distinct_score_fraction": 0.360825,
+      "baseline_p0.90": 0.7175,
+      "baseline_p0.95": 0.7998,
+      "baseline_p0.98": 0.8838
+    },
+    {
+      "antigen": "DENV3_E",
+      "score": "shannon",
+      "distinct_score_fraction": 0.709278,
+      "baseline_p0.90": 0.7769,
+      "baseline_p0.95": 0.8543,
+      "baseline_p0.98": 0.927
+    },
+    {
+      "antigen": "DENV3_E",
+      "score": "relent",
+      "distinct_score_fraction": 0.987629,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 0.9999
+    },
+    {
+      "antigen": "DENV3_E",
+      "score": "jsd",
+      "distinct_score_fraction": 0.987629,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "DENV3_E",
+      "score": "blosum",
+      "distinct_score_fraction": 0.927835,
+      "baseline_p0.90": 0.9998,
+      "baseline_p0.95": 0.9996,
+      "baseline_p0.98": 0.9995
+    },
+    {
+      "antigen": "DENV4_E",
+      "score": "modal",
+      "distinct_score_fraction": 0.334702,
+      "baseline_p0.90": 0.6498,
+      "baseline_p0.95": 0.7446,
+      "baseline_p0.98": 0.8381
+    },
+    {
+      "antigen": "DENV4_E",
+      "score": "shannon",
+      "distinct_score_fraction": 0.589322,
+      "baseline_p0.90": 0.6545,
+      "baseline_p0.95": 0.7608,
+      "baseline_p0.98": 0.8665
+    },
+    {
+      "antigen": "DENV4_E",
+      "score": "relent",
+      "distinct_score_fraction": 0.985626,
+      "baseline_p0.90": 0.9998,
+      "baseline_p0.95": 0.9996,
+      "baseline_p0.98": 0.9996
+    },
+    {
+      "antigen": "DENV4_E",
+      "score": "jsd",
+      "distinct_score_fraction": 0.985626,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 0.9998,
+      "baseline_p0.98": 0.9998
+    },
+    {
+      "antigen": "DENV4_E",
+      "score": "blosum",
+      "distinct_score_fraction": 0.915811,
+      "baseline_p0.90": 0.9934,
+      "baseline_p0.95": 0.9957,
+      "baseline_p0.98": 0.9978
+    },
+    {
+      "antigen": "EV71_VP1",
+      "score": "modal",
+      "distinct_score_fraction": 0.515571,
+      "baseline_p0.90": 0.755,
+      "baseline_p0.95": 0.8556,
+      "baseline_p0.98": 0.9295
+    },
+    {
+      "antigen": "EV71_VP1",
+      "score": "shannon",
+      "distinct_score_fraction": 0.854671,
+      "baseline_p0.90": 0.7608,
+      "baseline_p0.95": 0.8657,
+      "baseline_p0.98": 0.9411
+    },
+    {
+      "antigen": "EV71_VP1",
+      "score": "relent",
+      "distinct_score_fraction": 0.99308,
+      "baseline_p0.90": 0.9997,
+      "baseline_p0.95": 0.9996,
+      "baseline_p0.98": 0.9997
+    },
+    {
+      "antigen": "EV71_VP1",
+      "score": "jsd",
+      "distinct_score_fraction": 0.99308,
+      "baseline_p0.90": 0.9984,
+      "baseline_p0.95": 0.9986,
+      "baseline_p0.98": 0.9993
+    },
+    {
+      "antigen": "EV71_VP1",
+      "score": "blosum",
+      "distinct_score_fraction": 0.979239,
+      "baseline_p0.90": 0.9998,
+      "baseline_p0.95": 0.9997,
+      "baseline_p0.98": 0.9997
+    },
+    {
+      "antigen": "Ebola_GP",
+      "score": "modal",
+      "distinct_score_fraction": 0.241018,
+      "baseline_p0.90": 0.0909,
+      "baseline_p0.95": 0.1809,
+      "baseline_p0.98": 0.398
+    },
+    {
+      "antigen": "Ebola_GP",
+      "score": "shannon",
+      "distinct_score_fraction": 0.362275,
+      "baseline_p0.90": 0.0909,
+      "baseline_p0.95": 0.1809,
+      "baseline_p0.98": 0.3983
+    },
+    {
+      "antigen": "Ebola_GP",
+      "score": "relent",
+      "distinct_score_fraction": 0.968563,
+      "baseline_p0.90": 0.9999,
+      "baseline_p0.95": 0.9996,
+      "baseline_p0.98": 0.9994
+    },
+    {
+      "antigen": "Ebola_GP",
+      "score": "jsd",
+      "distinct_score_fraction": 0.968563,
+      "baseline_p0.90": 0.9998,
+      "baseline_p0.95": 0.9994,
+      "baseline_p0.98": 0.9993
+    },
+    {
+      "antigen": "Ebola_GP",
+      "score": "blosum",
+      "distinct_score_fraction": 0.727545,
+      "baseline_p0.90": 0.9881,
+      "baseline_p0.95": 0.9863,
+      "baseline_p0.98": 0.9888
+    },
+    {
+      "antigen": "HBV_HBsAg",
+      "score": "modal",
+      "distinct_score_fraction": 0.866972,
+      "baseline_p0.90": 0.9828,
+      "baseline_p0.95": 0.9863,
+      "baseline_p0.98": 0.9917
+    },
+    {
+      "antigen": "HBV_HBsAg",
+      "score": "shannon",
+      "distinct_score_fraction": 0.995413,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "HBV_HBsAg",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "HBV_HBsAg",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "HBV_HBsAg",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "HPV16_L1",
+      "score": "modal",
+      "distinct_score_fraction": 0.089866,
+      "baseline_p0.90": 0.1031,
+      "baseline_p0.95": 0.204,
+      "baseline_p0.98": 0.4259
+    },
+    {
+      "antigen": "HPV16_L1",
+      "score": "shannon",
+      "distinct_score_fraction": 0.189293,
+      "baseline_p0.90": 0.1031,
+      "baseline_p0.95": 0.204,
+      "baseline_p0.98": 0.4264
+    },
+    {
+      "antigen": "HPV16_L1",
+      "score": "relent",
+      "distinct_score_fraction": 0.969407,
+      "baseline_p0.90": 0.9962,
+      "baseline_p0.95": 0.9974,
+      "baseline_p0.98": 0.9987
+    },
+    {
+      "antigen": "HPV16_L1",
+      "score": "jsd",
+      "distinct_score_fraction": 0.969407,
+      "baseline_p0.90": 0.9775,
+      "baseline_p0.95": 0.9881,
+      "baseline_p0.98": 0.9951
+    },
+    {
+      "antigen": "HPV16_L1",
+      "score": "blosum",
+      "distinct_score_fraction": 0.636711,
+      "baseline_p0.90": 0.9715,
+      "baseline_p0.95": 0.982,
+      "baseline_p0.98": 0.9894
+    },
+    {
+      "antigen": "InfluenzaA_H1_HA",
+      "score": "modal",
+      "distinct_score_fraction": 0.845878,
+      "baseline_p0.90": 0.9891,
+      "baseline_p0.95": 0.9897,
+      "baseline_p0.98": 0.993
+    },
+    {
+      "antigen": "InfluenzaA_H1_HA",
+      "score": "shannon",
+      "distinct_score_fraction": 0.964158,
+      "baseline_p0.90": 0.9944,
+      "baseline_p0.95": 0.9955,
+      "baseline_p0.98": 0.9975
+    },
+    {
+      "antigen": "InfluenzaA_H1_HA",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H1_HA",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H1_HA",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H3_HA",
+      "score": "modal",
+      "distinct_score_fraction": 0.948029,
+      "baseline_p0.90": 0.9985,
+      "baseline_p0.95": 0.9981,
+      "baseline_p0.98": 0.9984
+    },
+    {
+      "antigen": "InfluenzaA_H3_HA",
+      "score": "shannon",
+      "distinct_score_fraction": 0.996416,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H3_HA",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H3_HA",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H3_HA",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H5_HA",
+      "score": "modal",
+      "distinct_score_fraction": 0.67263,
+      "baseline_p0.90": 0.9138,
+      "baseline_p0.95": 0.9429,
+      "baseline_p0.98": 0.9679
+    },
+    {
+      "antigen": "InfluenzaA_H5_HA",
+      "score": "shannon",
+      "distinct_score_fraction": 0.881932,
+      "baseline_p0.90": 0.9269,
+      "baseline_p0.95": 0.9556,
+      "baseline_p0.98": 0.9782
+    },
+    {
+      "antigen": "InfluenzaA_H5_HA",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H5_HA",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_H5_HA",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_N2_NA",
+      "score": "modal",
+      "distinct_score_fraction": 0.880694,
+      "baseline_p0.90": 0.9756,
+      "baseline_p0.95": 0.9831,
+      "baseline_p0.98": 0.9912
+    },
+    {
+      "antigen": "InfluenzaA_N2_NA",
+      "score": "shannon",
+      "distinct_score_fraction": 0.952278,
+      "baseline_p0.90": 0.9813,
+      "baseline_p0.95": 0.9881,
+      "baseline_p0.98": 0.9943
+    },
+    {
+      "antigen": "InfluenzaA_N2_NA",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_N2_NA",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaA_N2_NA",
+      "score": "blosum",
+      "distinct_score_fraction": 0.995662,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaB_HA",
+      "score": "modal",
+      "distinct_score_fraction": 0.280488,
+      "baseline_p0.90": 0.2901,
+      "baseline_p0.95": 0.474,
+      "baseline_p0.98": 0.6955
+    },
+    {
+      "antigen": "InfluenzaB_HA",
+      "score": "shannon",
+      "distinct_score_fraction": 0.547038,
+      "baseline_p0.90": 0.2901,
+      "baseline_p0.95": 0.4743,
+      "baseline_p0.98": 0.698
+    },
+    {
+      "antigen": "InfluenzaB_HA",
+      "score": "relent",
+      "distinct_score_fraction": 0.980836,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaB_HA",
+      "score": "jsd",
+      "distinct_score_fraction": 0.980836,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "InfluenzaB_HA",
+      "score": "blosum",
+      "distinct_score_fraction": 0.881533,
+      "baseline_p0.90": 0.9943,
+      "baseline_p0.95": 0.9954,
+      "baseline_p0.98": 0.9972
+    },
+    {
+      "antigen": "JEV_E",
+      "score": "modal",
+      "distinct_score_fraction": 0.28252,
+      "baseline_p0.90": 0.8871,
+      "baseline_p0.95": 0.9183,
+      "baseline_p0.98": 0.9497
+    },
+    {
+      "antigen": "JEV_E",
+      "score": "shannon",
+      "distinct_score_fraction": 0.906504,
+      "baseline_p0.90": 0.9643,
+      "baseline_p0.95": 0.9788,
+      "baseline_p0.98": 0.9901
+    },
+    {
+      "antigen": "JEV_E",
+      "score": "relent",
+      "distinct_score_fraction": 0.997967,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "JEV_E",
+      "score": "jsd",
+      "distinct_score_fraction": 0.997967,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "JEV_E",
+      "score": "blosum",
+      "distinct_score_fraction": 0.993902,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Measles_F",
+      "score": "modal",
+      "distinct_score_fraction": 0.269373,
+      "baseline_p0.90": 0.3603,
+      "baseline_p0.95": 0.5362,
+      "baseline_p0.98": 0.7238
+    },
+    {
+      "antigen": "Measles_F",
+      "score": "shannon",
+      "distinct_score_fraction": 0.442804,
+      "baseline_p0.90": 0.3604,
+      "baseline_p0.95": 0.5375,
+      "baseline_p0.98": 0.7329
+    },
+    {
+      "antigen": "Measles_F",
+      "score": "relent",
+      "distinct_score_fraction": 0.972325,
+      "baseline_p0.90": 0.9995,
+      "baseline_p0.95": 0.9994,
+      "baseline_p0.98": 0.9996
+    },
+    {
+      "antigen": "Measles_F",
+      "score": "jsd",
+      "distinct_score_fraction": 0.972325,
+      "baseline_p0.90": 0.9994,
+      "baseline_p0.95": 0.9993,
+      "baseline_p0.98": 0.9995
+    },
+    {
+      "antigen": "Measles_F",
+      "score": "blosum",
+      "distinct_score_fraction": 0.826568,
+      "baseline_p0.90": 0.9983,
+      "baseline_p0.95": 0.9982,
+      "baseline_p0.98": 0.9985
+    },
+    {
+      "antigen": "Measles_H",
+      "score": "modal",
+      "distinct_score_fraction": 0.604269,
+      "baseline_p0.90": 0.8415,
+      "baseline_p0.95": 0.8973,
+      "baseline_p0.98": 0.9447
+    },
+    {
+      "antigen": "Measles_H",
+      "score": "shannon",
+      "distinct_score_fraction": 0.878489,
+      "baseline_p0.90": 0.8651,
+      "baseline_p0.95": 0.923,
+      "baseline_p0.98": 0.965
+    },
+    {
+      "antigen": "Measles_H",
+      "score": "relent",
+      "distinct_score_fraction": 0.986864,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 0.9999,
+      "baseline_p0.98": 0.9998
+    },
+    {
+      "antigen": "Measles_H",
+      "score": "jsd",
+      "distinct_score_fraction": 0.986864,
+      "baseline_p0.90": 0.9995,
+      "baseline_p0.95": 0.9994,
+      "baseline_p0.98": 0.9996
+    },
+    {
+      "antigen": "Measles_H",
+      "score": "blosum",
+      "distinct_score_fraction": 0.970443,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 0.9999
+    },
+    {
+      "antigen": "Mumps_F",
+      "score": "modal",
+      "distinct_score_fraction": 0.303774,
+      "baseline_p0.90": 0.7839,
+      "baseline_p0.95": 0.8353,
+      "baseline_p0.98": 0.8939
+    },
+    {
+      "antigen": "Mumps_F",
+      "score": "shannon",
+      "distinct_score_fraction": 0.611321,
+      "baseline_p0.90": 0.803,
+      "baseline_p0.95": 0.8714,
+      "baseline_p0.98": 0.9348
+    },
+    {
+      "antigen": "Mumps_F",
+      "score": "relent",
+      "distinct_score_fraction": 0.983019,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 0.9999
+    },
+    {
+      "antigen": "Mumps_F",
+      "score": "jsd",
+      "distinct_score_fraction": 0.983019,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Mumps_F",
+      "score": "blosum",
+      "distinct_score_fraction": 0.911321,
+      "baseline_p0.90": 0.9992,
+      "baseline_p0.95": 0.9991,
+      "baseline_p0.98": 0.9993
+    },
+    {
+      "antigen": "Mumps_HN",
+      "score": "modal",
+      "distinct_score_fraction": 0.141115,
+      "baseline_p0.90": 0.1842,
+      "baseline_p0.95": 0.3396,
+      "baseline_p0.98": 0.5795
+    },
+    {
+      "antigen": "Mumps_HN",
+      "score": "shannon",
+      "distinct_score_fraction": 0.325784,
+      "baseline_p0.90": 0.1842,
+      "baseline_p0.95": 0.3397,
+      "baseline_p0.98": 0.5823
+    },
+    {
+      "antigen": "Mumps_HN",
+      "score": "relent",
+      "distinct_score_fraction": 0.961672,
+      "baseline_p0.90": 0.998,
+      "baseline_p0.95": 0.9983,
+      "baseline_p0.98": 0.999
+    },
+    {
+      "antigen": "Mumps_HN",
+      "score": "jsd",
+      "distinct_score_fraction": 0.961672,
+      "baseline_p0.90": 0.998,
+      "baseline_p0.95": 0.9983,
+      "baseline_p0.98": 0.9989
+    },
+    {
+      "antigen": "Mumps_HN",
+      "score": "blosum",
+      "distinct_score_fraction": 0.770035,
+      "baseline_p0.90": 0.9409,
+      "baseline_p0.95": 0.9677,
+      "baseline_p0.98": 0.9855
+    },
+    {
+      "antigen": "Polio_VP1",
+      "score": "modal",
+      "distinct_score_fraction": 0.585034,
+      "baseline_p0.90": 0.9487,
+      "baseline_p0.95": 0.9498,
+      "baseline_p0.98": 0.9649
+    },
+    {
+      "antigen": "Polio_VP1",
+      "score": "shannon",
+      "distinct_score_fraction": 0.931973,
+      "baseline_p0.90": 0.998,
+      "baseline_p0.95": 0.9977,
+      "baseline_p0.98": 0.9982
+    },
+    {
+      "antigen": "Polio_VP1",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Polio_VP1",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Polio_VP1",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "RSV_F",
+      "score": "modal",
+      "distinct_score_fraction": 0.630742,
+      "baseline_p0.90": 0.8568,
+      "baseline_p0.95": 0.9071,
+      "baseline_p0.98": 0.9504
+    },
+    {
+      "antigen": "RSV_F",
+      "score": "shannon",
+      "distinct_score_fraction": 0.897527,
+      "baseline_p0.90": 0.9655,
+      "baseline_p0.95": 0.9796,
+      "baseline_p0.98": 0.9903
+    },
+    {
+      "antigen": "RSV_F",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "RSV_F",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "RSV_F",
+      "score": "blosum",
+      "distinct_score_fraction": 0.989399,
+      "baseline_p0.90": 0.9769,
+      "baseline_p0.95": 0.9873,
+      "baseline_p0.98": 0.9945
+    },
+    {
+      "antigen": "RSV_G",
+      "score": "modal",
+      "distinct_score_fraction": 0.651757,
+      "baseline_p0.90": 0.7215,
+      "baseline_p0.95": 0.8342,
+      "baseline_p0.98": 0.9207
+    },
+    {
+      "antigen": "RSV_G",
+      "score": "shannon",
+      "distinct_score_fraction": 0.875399,
+      "baseline_p0.90": 0.7367,
+      "baseline_p0.95": 0.8526,
+      "baseline_p0.98": 0.9352
+    },
+    {
+      "antigen": "RSV_G",
+      "score": "relent",
+      "distinct_score_fraction": 0.980831,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 0.9999
+    },
+    {
+      "antigen": "RSV_G",
+      "score": "jsd",
+      "distinct_score_fraction": 0.980831,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 0.9999,
+      "baseline_p0.98": 0.9998
+    },
+    {
+      "antigen": "RSV_G",
+      "score": "blosum",
+      "distinct_score_fraction": 0.964856,
+      "baseline_p0.90": 0.9998,
+      "baseline_p0.95": 0.9996,
+      "baseline_p0.98": 0.9994
+    },
+    {
+      "antigen": "Rabies_G",
+      "score": "modal",
+      "distinct_score_fraction": 0.821705,
+      "baseline_p0.90": 0.9055,
+      "baseline_p0.95": 0.9438,
+      "baseline_p0.98": 0.9725
+    },
+    {
+      "antigen": "Rabies_G",
+      "score": "shannon",
+      "distinct_score_fraction": 0.930233,
+      "baseline_p0.90": 0.9299,
+      "baseline_p0.95": 0.9621,
+      "baseline_p0.98": 0.9836
+    },
+    {
+      "antigen": "Rabies_G",
+      "score": "relent",
+      "distinct_score_fraction": 0.994186,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rabies_G",
+      "score": "jsd",
+      "distinct_score_fraction": 0.994186,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 0.9999
+    },
+    {
+      "antigen": "Rabies_G",
+      "score": "blosum",
+      "distinct_score_fraction": 0.99031,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rotavirus_VP4",
+      "score": "modal",
+      "distinct_score_fraction": 0.662321,
+      "baseline_p0.90": 0.9063,
+      "baseline_p0.95": 0.9412,
+      "baseline_p0.98": 0.9686
+    },
+    {
+      "antigen": "Rotavirus_VP4",
+      "score": "shannon",
+      "distinct_score_fraction": 0.94133,
+      "baseline_p0.90": 0.9598,
+      "baseline_p0.95": 0.9754,
+      "baseline_p0.98": 0.9882
+    },
+    {
+      "antigen": "Rotavirus_VP4",
+      "score": "relent",
+      "distinct_score_fraction": 0.997392,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rotavirus_VP4",
+      "score": "jsd",
+      "distinct_score_fraction": 0.997392,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rotavirus_VP4",
+      "score": "blosum",
+      "distinct_score_fraction": 0.997392,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rotavirus_VP7",
+      "score": "modal",
+      "distinct_score_fraction": 0.943396,
+      "baseline_p0.90": 0.9738,
+      "baseline_p0.95": 0.9847,
+      "baseline_p0.98": 0.9928
+    },
+    {
+      "antigen": "Rotavirus_VP7",
+      "score": "shannon",
+      "distinct_score_fraction": 0.981132,
+      "baseline_p0.90": 0.997,
+      "baseline_p0.95": 0.9977,
+      "baseline_p0.98": 0.9987
+    },
+    {
+      "antigen": "Rotavirus_VP7",
+      "score": "relent",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rotavirus_VP7",
+      "score": "jsd",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rotavirus_VP7",
+      "score": "blosum",
+      "distinct_score_fraction": 1.0,
+      "baseline_p0.90": 1.0,
+      "baseline_p0.95": 1.0,
+      "baseline_p0.98": 1.0
+    },
+    {
+      "antigen": "Rubella_E1",
+      "score": "modal",
+      "distinct_score_fraction": 0.086681,
+      "baseline_p0.90": 0.1842,
+      "baseline_p0.95": 0.3367,
+      "baseline_p0.98": 0.5548
+    },
+    {
+      "antigen": "Rubella_E1",
+      "score": "shannon",
+      "distinct_score_fraction": 0.147992,
+      "baseline_p0.90": 0.1842,
+      "baseline_p0.95": 0.3367,
+      "baseline_p0.98": 0.5557
+    },
+    {
+      "antigen": "Rubella_E1",
+      "score": "relent",
+      "distinct_score_fraction": 0.936575,
+      "baseline_p0.90": 0.9998,
+      "baseline_p0.95": 0.9996,
+      "baseline_p0.98": 0.9996
+    },
+    {
+      "antigen": "Rubella_E1",
+      "score": "jsd",
+      "distinct_score_fraction": 0.936575,
+      "baseline_p0.90": 0.9999,
+      "baseline_p0.95": 0.9998,
+      "baseline_p0.98": 0.9997
+    },
+    {
+      "antigen": "Rubella_E1",
+      "score": "blosum",
+      "distinct_score_fraction": 0.659619,
+      "baseline_p0.90": 0.9391,
+      "baseline_p0.95": 0.9664,
+      "baseline_p0.98": 0.9837
+    },
+    {
+      "antigen": "SARSCoV2_N",
+      "score": "modal",
+      "distinct_score_fraction": 0.252451,
+      "baseline_p0.90": 0.7115,
+      "baseline_p0.95": 0.7768,
+      "baseline_p0.98": 0.8631
+    },
+    {
+      "antigen": "SARSCoV2_N",
+      "score": "shannon",
+      "distinct_score_fraction": 0.585784,
+      "baseline_p0.90": 0.7313,
+      "baseline_p0.95": 0.8127,
+      "baseline_p0.98": 0.9019
+    },
+    {
+      "antigen": "SARSCoV2_N",
+      "score": "relent",
+      "distinct_score_fraction": 0.980392,
+      "baseline_p0.90": 0.9951,
+      "baseline_p0.95": 0.9968,
+      "baseline_p0.98": 0.9984
+    },
+    {
+      "antigen": "SARSCoV2_N",
+      "score": "jsd",
+      "distinct_score_fraction": 0.980392,
+      "baseline_p0.90": 0.9976,
+      "baseline_p0.95": 0.9981,
+      "baseline_p0.98": 0.9989
+    },
+    {
+      "antigen": "SARSCoV2_N",
+      "score": "blosum",
+      "distinct_score_fraction": 0.906863,
+      "baseline_p0.90": 0.9694,
+      "baseline_p0.95": 0.9823,
+      "baseline_p0.98": 0.9918
+    },
+    {
+      "antigen": "SARSCoV2_S",
+      "score": "modal",
+      "distinct_score_fraction": 0.140365,
+      "baseline_p0.90": 0.0455,
+      "baseline_p0.95": 0.0909,
+      "baseline_p0.98": 0.2237
+    },
+    {
+      "antigen": "SARSCoV2_S",
+      "score": "shannon",
+      "distinct_score_fraction": 0.249802,
+      "baseline_p0.90": 0.0455,
+      "baseline_p0.95": 0.0909,
+      "baseline_p0.98": 0.2237
+    },
+    {
+      "antigen": "SARSCoV2_S",
+      "score": "relent",
+      "distinct_score_fraction": 0.976209,
+      "baseline_p0.90": 0.9865,
+      "baseline_p0.95": 0.9923,
+      "baseline_p0.98": 0.9966
+    },
+    {
+      "antigen": "SARSCoV2_S",
+      "score": "jsd",
+      "distinct_score_fraction": 0.976209,
+      "baseline_p0.90": 0.9909,
+      "baseline_p0.95": 0.9946,
+      "baseline_p0.98": 0.9975
+    },
+    {
+      "antigen": "SARSCoV2_S",
+      "score": "blosum",
+      "distinct_score_fraction": 0.690722,
+      "baseline_p0.90": 0.9956,
+      "baseline_p0.95": 0.9943,
+      "baseline_p0.98": 0.9941
+    },
+    {
+      "antigen": "VZV_gE",
+      "score": "modal",
+      "distinct_score_fraction": 0.013008,
+      "baseline_p0.90": 0.0204,
+      "baseline_p0.95": 0.0407,
+      "baseline_p0.98": 0.1018
+    },
+    {
+      "antigen": "VZV_gE",
+      "score": "shannon",
+      "distinct_score_fraction": 0.01626,
+      "baseline_p0.90": 0.0204,
+      "baseline_p0.95": 0.0407,
+      "baseline_p0.98": 0.1018
+    },
+    {
+      "antigen": "VZV_gE",
+      "score": "relent",
+      "distinct_score_fraction": 0.952846,
+      "baseline_p0.90": 0.9977,
+      "baseline_p0.95": 0.9974,
+      "baseline_p0.98": 0.9981
+    },
+    {
+      "antigen": "VZV_gE",
+      "score": "jsd",
+      "distinct_score_fraction": 0.952846,
+      "baseline_p0.90": 0.9978,
+      "baseline_p0.95": 0.9975,
+      "baseline_p0.98": 0.9982
+    },
+    {
+      "antigen": "VZV_gE",
+      "score": "blosum",
+      "distinct_score_fraction": 0.15122,
+      "baseline_p0.90": 0.8923,
+      "baseline_p0.95": 0.9177,
+      "baseline_p0.98": 0.9409
+    },
+    {
+      "antigen": "WNV_E",
+      "score": "modal",
+      "distinct_score_fraction": 0.023707,
+      "baseline_p0.90": 0.0435,
+      "baseline_p0.95": 0.087,
+      "baseline_p0.98": 0.2147
+    },
+    {
+      "antigen": "WNV_E",
+      "score": "shannon",
+      "distinct_score_fraction": 0.036638,
+      "baseline_p0.90": 0.0435,
+      "baseline_p0.95": 0.087,
+      "baseline_p0.98": 0.2147
+    },
+    {
+      "antigen": "WNV_E",
+      "score": "relent",
+      "distinct_score_fraction": 0.948276,
+      "baseline_p0.90": 0.9934,
+      "baseline_p0.95": 0.9959,
+      "baseline_p0.98": 0.998
+    },
+    {
+      "antigen": "WNV_E",
+      "score": "jsd",
+      "distinct_score_fraction": 0.948276,
+      "baseline_p0.90": 0.9909,
+      "baseline_p0.95": 0.9946,
+      "baseline_p0.98": 0.9975
+    },
+    {
+      "antigen": "WNV_E",
+      "score": "blosum",
+      "distinct_score_fraction": 0.349138,
+      "baseline_p0.90": 0.8992,
+      "baseline_p0.95": 0.9271,
+      "baseline_p0.98": 0.9524
+    }
+  ]
+}

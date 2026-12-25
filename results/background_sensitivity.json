@@ -1,0 +1,762 @@
+{
+  "backgrounds_compared": [
+    "panel composition (used throughout)",
+    "antigen's own composition"
+  ],
+  "uniform_background": "not an independent choice: relative entropy against a uniform background is an affine decreasing function of the position entropy and reproduces the Shannon ordering; verified at correlation 1.0000000000 on every antigen",
+  "tier_depth": 20,
+  "n_combinations": 124,
+  "n_antigens_identity_verified": 31,
+  "own_tier_jaccard_median": 0.3793,
+  "own_tier_jaccard_min": 0.0526,
+  "own_tier_jaccard_max": 0.9048,
+  "own_rbo_median": 0.549,
+  "own_rbo_min": 0.0619,
+  "own_rbo_max": 0.8429,
+  "per_combination": {
+    "CHIKV_E1|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.436
+      }
+    },
+    "CHIKV_E1|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.427
+      }
+    },
+    "CHIKV_E1|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2121,
+        "rbo": 0.3871
+      }
+    },
+    "CHIKV_E1|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.3696
+      }
+    },
+    "CMV_gB|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.4307
+      }
+    },
+    "CMV_gB|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.3494
+      }
+    },
+    "CMV_gB|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.5358
+      }
+    },
+    "CMV_gB|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.2909
+      }
+    },
+    "DENV1_E|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.3921
+      }
+    },
+    "DENV1_E|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.6054
+      }
+    },
+    "DENV1_E|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.4611
+      }
+    },
+    "DENV1_E|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.6488
+      }
+    },
+    "DENV2_E|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.6484
+      }
+    },
+    "DENV2_E|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.6921
+      }
+    },
+    "DENV2_E|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.6123
+      }
+    },
+    "DENV2_E|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.5985
+      }
+    },
+    "DENV3_E|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.7094
+      }
+    },
+    "DENV3_E|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.6667,
+        "rbo": 0.8373
+      }
+    },
+    "DENV3_E|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.6667,
+        "rbo": 0.7536
+      }
+    },
+    "DENV3_E|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.9048,
+        "rbo": 0.8429
+      }
+    },
+    "DENV4_E|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.3316
+      }
+    },
+    "DENV4_E|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.2863
+      }
+    },
+    "DENV4_E|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.6346
+      }
+    },
+    "DENV4_E|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.4977
+      }
+    },
+    "EV71_VP1|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.4895
+      }
+    },
+    "EV71_VP1|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.3477
+      }
+    },
+    "EV71_VP1|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2121,
+        "rbo": 0.3296
+      }
+    },
+    "EV71_VP1|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.1765,
+        "rbo": 0.3224
+      }
+    },
+    "Ebola_GP|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.3995
+      }
+    },
+    "Ebola_GP|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.3582
+      }
+    },
+    "Ebola_GP|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.5347
+      }
+    },
+    "Ebola_GP|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.4582
+      }
+    },
+    "HBV_HBsAg|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.1429,
+        "rbo": 0.3001
+      }
+    },
+    "HBV_HBsAg|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.3605
+      }
+    },
+    "HBV_HBsAg|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.5381
+      }
+    },
+    "HBV_HBsAg|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.5507
+      }
+    },
+    "HPV16_L1|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.5992
+      }
+    },
+    "HPV16_L1|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.5125
+      }
+    },
+    "HPV16_L1|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.4923
+      }
+    },
+    "HPV16_L1|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.4872
+      }
+    },
+    "InfluenzaA_H1_HA|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6919
+      }
+    },
+    "InfluenzaA_H1_HA|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.6562
+      }
+    },
+    "InfluenzaA_H1_HA|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.738
+      }
+    },
+    "InfluenzaA_H1_HA|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.61
+      }
+    },
+    "InfluenzaA_H3_HA|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.6575
+      }
+    },
+    "InfluenzaA_H3_HA|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.7284
+      }
+    },
+    "InfluenzaA_H3_HA|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.6587
+      }
+    },
+    "InfluenzaA_H3_HA|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.7772
+      }
+    },
+    "InfluenzaA_H5_HA|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.6229
+      }
+    },
+    "InfluenzaA_H5_HA|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.6667,
+        "rbo": 0.7892
+      }
+    },
+    "InfluenzaA_H5_HA|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.6543
+      }
+    },
+    "InfluenzaA_H5_HA|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.7564
+      }
+    },
+    "InfluenzaA_N2_NA|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.3564
+      }
+    },
+    "InfluenzaA_N2_NA|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.3686
+      }
+    },
+    "InfluenzaA_N2_NA|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.4497
+      }
+    },
+    "InfluenzaA_N2_NA|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.4355
+      }
+    },
+    "InfluenzaB_HA|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.6068
+      }
+    },
+    "InfluenzaB_HA|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.4239
+      }
+    },
+    "InfluenzaB_HA|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2121,
+        "rbo": 0.4398
+      }
+    },
+    "InfluenzaB_HA|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.2121,
+        "rbo": 0.2577
+      }
+    },
+    "JEV_E|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.596
+      }
+    },
+    "JEV_E|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.461
+      }
+    },
+    "JEV_E|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.5945
+      }
+    },
+    "JEV_E|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.3972
+      }
+    },
+    "Measles_F|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.3845
+      }
+    },
+    "Measles_F|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.3477
+      }
+    },
+    "Measles_F|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.3927
+      }
+    },
+    "Measles_F|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.4961
+      }
+    },
+    "Measles_H|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.5843
+      }
+    },
+    "Measles_H|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6994
+      }
+    },
+    "Measles_H|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.5626
+      }
+    },
+    "Measles_H|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.5881
+      }
+    },
+    "Mumps_F|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6225
+      }
+    },
+    "Mumps_F|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.599
+      }
+    },
+    "Mumps_F|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.5561
+      }
+    },
+    "Mumps_F|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.7346
+      }
+    },
+    "Mumps_HN|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.63
+      }
+    },
+    "Mumps_HN|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.6285
+      }
+    },
+    "Mumps_HN|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.6123
+      }
+    },
+    "Mumps_HN|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6031
+      }
+    },
+    "Polio_VP1|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.5472
+      }
+    },
+    "Polio_VP1|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.4819
+      }
+    },
+    "Polio_VP1|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.4343
+      }
+    },
+    "Polio_VP1|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.4104
+      }
+    },
+    "RSV_F|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.7391,
+        "rbo": 0.8035
+      }
+    },
+    "RSV_F|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.7391,
+        "rbo": 0.7726
+      }
+    },
+    "RSV_F|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.7813
+      }
+    },
+    "RSV_F|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.6667,
+        "rbo": 0.7282
+      }
+    },
+    "RSV_G|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.8182,
+        "rbo": 0.7254
+      }
+    },
+    "RSV_G|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.7845
+      }
+    },
+    "RSV_G|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.6667,
+        "rbo": 0.7565
+      }
+    },
+    "RSV_G|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.7112
+      }
+    },
+    "Rabies_G|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.4722
+      }
+    },
+    "Rabies_G|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.1429,
+        "rbo": 0.2549
+      }
+    },
+    "Rabies_G|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.5457
+      }
+    },
+    "Rabies_G|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.3395
+      }
+    },
+    "Rotavirus_VP4|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.2121,
+        "rbo": 0.2996
+      }
+    },
+    "Rotavirus_VP4|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.3463
+      }
+    },
+    "Rotavirus_VP4|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.4594
+      }
+    },
+    "Rotavirus_VP4|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.6,
+        "rbo": 0.5204
+      }
+    },
+    "Rotavirus_VP7|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.7331
+      }
+    },
+    "Rotavirus_VP7|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6898
+      }
+    },
+    "Rotavirus_VP7|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6774
+      }
+    },
+    "Rotavirus_VP7|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6554
+      }
+    },
+    "Rubella_E1|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.1111,
+        "rbo": 0.1229
+      }
+    },
+    "Rubella_E1|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.0526,
+        "rbo": 0.0922
+      }
+    },
+    "Rubella_E1|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.0526,
+        "rbo": 0.0804
+      }
+    },
+    "Rubella_E1|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.0526,
+        "rbo": 0.0619
+      }
+    },
+    "SARSCoV2_N|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.3793,
+        "rbo": 0.3986
+      }
+    },
+    "SARSCoV2_N|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.1765,
+        "rbo": 0.2257
+      }
+    },
+    "SARSCoV2_N|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.3382
+      }
+    },
+    "SARSCoV2_N|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.1765,
+        "rbo": 0.1985
+      }
+    },
+    "SARSCoV2_S|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.8182,
+        "rbo": 0.7552
+      }
+    },
+    "SARSCoV2_S|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.7096
+      }
+    },
+    "SARSCoV2_S|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.8182,
+        "rbo": 0.6405
+      }
+    },
+    "SARSCoV2_S|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.3333,
+        "rbo": 0.5722
+      }
+    },
+    "VZV_gE|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.6063
+      }
+    },
+    "VZV_gE|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.25,
+        "rbo": 0.4823
+      }
+    },
+    "VZV_gE|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.2903,
+        "rbo": 0.5902
+      }
+    },
+    "VZV_gE|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.2121,
+        "rbo": 0.4757
+      }
+    },
+    "WNV_E|relent|w9": {
+      "own": {
+        "tier_jaccard": 0.4815,
+        "rbo": 0.7133
+      }
+    },
+    "WNV_E|relent|w15": {
+      "own": {
+        "tier_jaccard": 0.5385,
+        "rbo": 0.6317
+      }
+    },
+    "WNV_E|jsd|w9": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.6647
+      }
+    },
+    "WNV_E|jsd|w15": {
+      "own": {
+        "tier_jaccard": 0.4286,
+        "rbo": 0.5927
+      }
+    }
+  }
+}

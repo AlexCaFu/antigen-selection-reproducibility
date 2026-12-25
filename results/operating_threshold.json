@@ -1,0 +1,31 @@
+{
+  "width": 9,
+  "baseline_high": 0.8,
+  "baseline_low": 0.5,
+  "confidence": 0.95,
+  "n_at_or_above_rule1": 132,
+  "proportion_meeting_high_baseline_at_threshold": 0.9545,
+  "grid_step_below_rule1": 0.325,
+  "proportion_one_grid_step_below": 0.9474,
+  "n_combinations": 155,
+  "rule1_threshold": 0.33,
+  "rule1_ci95": [
+    0.19,
+    0.365
+  ],
+  "rule2_threshold": 0.15,
+  "rule2_ci95": [
+    0.15,
+    0.28
+  ],
+  "bootstrap": 10000,
+  "n_families": 14,
+  "n_below_rule1": 23,
+  "per_score_below_rule1": {
+    "modal": 14,
+    "shannon": 8,
+    "relent": 0,
+    "jsd": 0,
+    "blosum": 1
+  }
+}

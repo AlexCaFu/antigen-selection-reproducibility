@@ -1,0 +1,1421 @@
+=== scripts/02_curate.py data results ===
+H: analysed 4185, unique 1023, genotype assigned 3632 (86.8%), countries 188, years [1905, 2026]
+   top genotypes: {'D8': 2234, 'B3': 617, 'unassigned': 553, 'H1': 398, 'D4': 286, 'D5': 18, 'A': 12, 'C2': 11}
+F: analysed 3066, unique 287, genotype assigned 3031 (98.9%), countries 135, years [1983, 2026]
+   top genotypes: {'D8': 2225, 'B3': 439, 'H1': 223, 'D4': 119, 'unassigned': 35, 'A': 7, 'C1': 3, 'C2': 3}
+    elapsed 0s
+=== scripts/21_full_panel_analysis.py data/panel results results 1800 ===
+CHIKV_E1           n=   433 L= 439 inv=84.28% distFrac=0.141 tied= 111 J=0.797
+CMV_gB             n=   241 L= 907 inv=46.42% distFrac=0.121 tied= 230 J=0.896
+DENV1_E            n=  3505 L= 495 inv= 1.62% distFrac=0.587 tied=   1 J=0.733  [matched]
+DENV2_E            n=  5463 L= 495 inv= 0.61% distFrac=0.614 tied=   3 J=0.510  [matched]
+DENV3_E            n=  1243 L= 493 inv=42.19% distFrac=0.361 tied=   4 J=0.498  [matched]
+DENV4_E            n=  1149 L= 495 inv=48.08% distFrac=0.335 tied=   7 J=0.382  [matched]
+EV71_VP1           n=  3114 L= 297 inv=19.19% distFrac=0.516 tied=   6 J=0.674  [matched]
+Ebola_GP           n=  2186 L= 676 inv=67.31% distFrac=0.244 tied= 110 J=0.768  [matched]
+HAV_VP1            EXCLUDED (len=110 n=314)
+HBV_HBsAg          n=  1104 L= 226 inv= 0.00% distFrac=0.867 tied=   1 J=0.770  [matched]
+HEV_ORF2           EXCLUDED (len=137 n=2512)
+HIV1_gp120         EXCLUDED (len=64 n=621)
+HPV16_L1           n=  1008 L= 531 inv=78.34% distFrac=0.090 tied=  97 J=0.629  [matched]
+HPV18_L1           EXCLUDED (len=568 n=56)
+InfluenzaA_H1_HA   n=  3558 L= 566 inv= 1.41% distFrac=0.848 tied=   1 J=0.866  [matched]
+InfluenzaA_H3_HA   n= 19215 L= 566 inv= 0.53% distFrac=0.950 tied=   1 J=0.959  [matched]
+InfluenzaA_H5_HA   n=  4003 L= 567 inv= 1.94% distFrac=0.673 tied=   2 J=0.648  [matched]
+InfluenzaA_N2_NA   n=  4519 L= 469 inv= 8.53% distFrac=0.881 tied=   1 J=0.976  [matched]
+InfluenzaB_HA      n=  1787 L= 582 inv=43.99% distFrac=0.281 tied=  33 J=0.663  [matched]
+JEV_E              n=   988 L= 500 inv=20.00% distFrac=0.285 tied=   1 J=0.584
+Measles_N          EXCLUDED (len=150 n=2880)
+Mumps_F            n=  1509 L= 538 inv=50.93% distFrac=0.304 tied=   1 J=0.488  [matched]
+Mumps_HN           n=   138 L= 582 inv=70.79% distFrac=0.141 tied=  54 J=0.635
+Norovirus_VP1      EXCLUDED (len=94 n=551)
+Polio_VP1          n=  1414 L= 302 inv= 0.00% distFrac=0.588 tied=   1 J=0.442  [matched]
+RSV_F              n= 18459 L= 574 inv=21.95% distFrac=0.636 tied=   3 J=0.546  [matched]
+RSV_G              n=   898 L= 321 inv=20.87% distFrac=0.655 tied=   7 J=0.679
+Rabies_G           n=  2953 L= 524 inv=11.07% distFrac=0.824 tied=   2 J=0.800  [matched]
+Rotavirus_VP4      n=  1017 L= 775 inv= 4.00% distFrac=0.662 tied=   1 J=0.983  [matched]
+Rotavirus_VP7      n=  1958 L= 326 inv= 6.75% distFrac=0.943 tied=   1 J=0.983  [matched]
+Rubella_E1         n=   141 L= 481 inv=81.29% distFrac=0.087 tied=  54 J=0.514
+SARSCoV2_N         n=  4404 L= 416 inv=53.12% distFrac=0.253 tied=   1 J=0.516  [matched]
+SARSCoV2_S         n=  1090 L=1269 inv=53.43% distFrac=0.140 tied= 220 J=0.764  [matched]
+VZV_gE             n=   160 L= 623 inv=97.27% distFrac=0.013 tied= 491 J=0.941
+WNV_E              n=   247 L= 472 inv=91.95% distFrac=0.024 tied= 230 J=0.821
+YFV_E              EXCLUDED (len=493 n=27)
+Zika_E             EXCLUDED (len=251 n=30)
+Measles_H          n=  4185 L= 617 inv=24.96% distFrac=0.604 tied=   3 J=0.666  [matched]
+Measles_F          n=  3066 L= 550 inv=63.82% distFrac=0.269 tied=  25 J=0.531  [matched]
+
+analysed 31, excluded 8, total stored 39
+    elapsed 44s
+=== scripts/25_exact_panel_analysis.py data/panel results results 5400 ===
+CHIKV_E1           n=   433 L= 439 inv=84.28% distFrac=0.1415 tied= 111 J=0.797
+CMV_gB             n=   241 L= 907 inv=46.42% distFrac=0.1179 tied= 230 J=0.896
+DENV1_E            n=  3505 L= 495 inv= 1.62% distFrac=0.5852 tied=   1 J=0.732  matchedJ=0.642 sd=0.076
+DENV2_E            n=  5463 L= 495 inv= 0.61% distFrac=0.6119 tied=   3 J=0.514  matchedJ=0.465 sd=0.067
+DENV3_E            n=  1243 L= 493 inv=42.19% distFrac=0.3608 tied=   4 J=0.521  matchedJ=0.493 sd=0.050
+DENV4_E            n=  1149 L= 495 inv=48.08% distFrac=0.3347 tied=   7 J=0.376  matchedJ=0.403 sd=0.019
+EV71_VP1           n=  3114 L= 297 inv=19.19% distFrac=0.5156 tied=   6 J=0.674  matchedJ=0.604 sd=0.077
+Ebola_GP           n=  2186 L= 676 inv=67.31% distFrac=0.2410 tied= 110 J=0.768  matchedJ=0.827 sd=0.028
+HAV_VP1            EXCLUDED (len=110 n=314)
+HBV_HBsAg          n=  1104 L= 226 inv= 0.00% distFrac=0.8670 tied=   1 J=0.768  matchedJ=0.757 sd=0.019
+HEV_ORF2           EXCLUDED (len=137 n=2512)
+HIV1_gp120         EXCLUDED (len=64 n=621)
+HPV16_L1           n=  1008 L= 531 inv=78.34% distFrac=0.0899 tied=  97 J=0.629  matchedJ=0.627 sd=0.004
+HPV18_L1           EXCLUDED (len=568 n=56)
+InfluenzaA_H1_HA   n=  3558 L= 566 inv= 1.41% distFrac=0.8459 tied=   1 J=0.868  matchedJ=0.747 sd=0.038
+InfluenzaA_H3_HA   n= 19215 L= 566 inv= 0.53% distFrac=0.9480 tied=   1 J=0.959  matchedJ=0.684 sd=0.048
+InfluenzaA_H5_HA   n=  4003 L= 567 inv= 1.94% distFrac=0.6726 tied=   2 J=0.650  matchedJ=0.598 sd=0.099
+InfluenzaA_N2_NA   n=  4519 L= 469 inv= 8.53% distFrac=0.8807 tied=   1 J=0.976  matchedJ=0.928 sd=0.026
+InfluenzaB_HA      n=  1787 L= 582 inv=43.99% distFrac=0.2805 tied=  33 J=0.663  matchedJ=0.716 sd=0.057
+JEV_E              n=   988 L= 500 inv=20.00% distFrac=0.2825 tied=   1 J=0.584
+Measles_N          EXCLUDED (len=150 n=2880)
+Mumps_F            n=  1509 L= 538 inv=50.93% distFrac=0.3038 tied=   1 J=0.488  matchedJ=0.481 sd=0.052
+Mumps_HN           n=   138 L= 582 inv=70.79% distFrac=0.1411 tied=  54 J=0.635
+Norovirus_VP1      EXCLUDED (len=94 n=551)
+Polio_VP1          n=  1414 L= 302 inv= 0.00% distFrac=0.5850 tied=   1 J=0.449  matchedJ=0.451 sd=0.029
+RSV_F              n= 18459 L= 574 inv=21.95% distFrac=0.6307 tied=   3 J=0.549  matchedJ=0.603 sd=0.098
+RSV_G              n=   898 L= 321 inv=20.87% distFrac=0.6518 tied=   7 J=0.686
+Rabies_G           n=  2953 L= 524 inv=11.07% distFrac=0.8217 tied=   2 J=0.804  matchedJ=0.700 sd=0.054
+Rotavirus_VP4      n=  1017 L= 775 inv= 4.00% distFrac=0.6623 tied=   1 J=0.983  matchedJ=0.984 sd=0.003
+Rotavirus_VP7      n=  1958 L= 326 inv= 6.75% distFrac=0.9434 tied=   1 J=0.983  matchedJ=0.942 sd=0.031
+Rubella_E1         n=   141 L= 481 inv=81.29% distFrac=0.0867 tied=  54 J=0.514
+SARSCoV2_N         n=  4404 L= 416 inv=53.12% distFrac=0.2525 tied=   1 J=0.515  matchedJ=0.610 sd=0.070
+SARSCoV2_S         n=  1090 L=1269 inv=53.43% distFrac=0.1404 tied= 220 J=0.764  matchedJ=0.773 sd=0.013
+VZV_gE             n=   160 L= 623 inv=97.27% distFrac=0.0130 tied= 491 J=0.941
+WNV_E              n=   247 L= 472 inv=91.95% distFrac=0.0237 tied= 230 J=0.821
+YFV_E              EXCLUDED (len=493 n=27)
+Zika_E             EXCLUDED (len=251 n=30)
+Measles_H          n=  4185 L= 617 inv=24.96% distFrac=0.6043 tied=   3 J=0.678  matchedJ=0.552 sd=0.060
+Measles_F          n=  3066 L= 550 inv=63.82% distFrac=0.2694 tied=  25 J=0.531  matchedJ=0.709 sd=0.060
+
+analysed 31, excluded 8, total 39
+    elapsed 432s
+=== scripts/24_matched_subsample_variance.py data/panel results results 30 500 5400 ===
+DENV1_E            n=  3505  J9=0.638 sd=0.080 [0.499,0.785] range=0.365
+DENV2_E            n=  5463  J9=0.454 sd=0.065 [0.341,0.546] range=0.262
+DENV3_E            n=  1243  J9=0.491 sd=0.051 [0.430,0.591] range=0.246
+DENV4_E            n=  1149  J9=0.403 sd=0.020 [0.375,0.446] range=0.096
+EV71_VP1           n=  3114  J9=0.601 sd=0.079 [0.465,0.729] range=0.372
+Ebola_GP           n=  2186  J9=0.827 sd=0.028 [0.779,0.871] range=0.112
+HBV_HBsAg          n=  1104  J9=0.754 sd=0.019 [0.724,0.793] range=0.081
+HPV16_L1           n=  1008  J9=0.626 sd=0.003 [0.620,0.631] range=0.013
+InfluenzaA_H1_HA   n=  3558  J9=0.745 sd=0.036 [0.696,0.813] range=0.146
+InfluenzaA_H3_HA   n= 19215  J9=0.678 sd=0.052 [0.594,0.760] range=0.187
+InfluenzaA_H5_HA   n=  4003  J9=0.593 sd=0.099 [0.449,0.771] range=0.361
+InfluenzaA_N2_NA   n=  4519  J9=0.927 sd=0.026 [0.862,0.961] range=0.111
+InfluenzaB_HA      n=  1787  J9=0.715 sd=0.056 [0.609,0.828] range=0.251
+Mumps_F            n=  1509  J9=0.480 sd=0.051 [0.404,0.581] range=0.210
+Polio_VP1          n=  1414  J9=0.442 sd=0.030 [0.398,0.508] range=0.115
+RSV_F              n= 18459  J9=0.603 sd=0.098 [0.425,0.762] range=0.428
+Rabies_G           n=  2953  J9=0.695 sd=0.054 [0.606,0.768] range=0.181
+Rotavirus_VP4      n=  1017  J9=0.983 sd=0.003 [0.976,0.986] range=0.012
+Rotavirus_VP7      n=  1958  J9=0.943 sd=0.030 [0.875,0.988] range=0.122
+SARSCoV2_N         n=  4404  J9=0.610 sd=0.071 [0.483,0.740] range=0.282
+SARSCoV2_S         n=  1090  J9=0.773 sd=0.013 [0.753,0.800] range=0.047
+Measles_H          n=  4185  J9=0.553 sd=0.058 [0.477,0.664] range=0.201
+Measles_F          n=  3066  J9=0.709 sd=0.059 [0.607,0.797] range=0.248
+
+stored 39
+    elapsed 195s
+=== scripts/26_redundancy_sensitivity.py data/panel results results 500 3600 ===
+antigen                 n  uniq maxdup  J_records J_distinct J_capped
+CHIKV_E1              433    59    142     0.7980     0.7394   0.7368
+CMV_gB                241    63     74     0.8966     0.8850   0.8839
+DENV1_E              3505  1017    451     0.7381     0.6204   0.6242
+DENV2_E              5463  1379   1028     0.5265     0.4501   0.4327
+DENV3_E              1243   472     85     0.5262     0.4830   0.4721
+DENV4_E              1149   333    344     0.3753     0.3580   0.3557
+EV71_VP1             3114   768    749     0.6755     0.6307   0.6265
+Ebola_GP             2186   196    871     0.7664     0.7200   0.7147
+HBV_HBsAg            1104   670     57     0.7656     0.7540   0.7578
+HPV16_L1             1008   125    601     0.6307     0.6139   0.6122
+InfluenzaA_H1_HA     3558  2009    182     0.8632     0.8506   0.8484
+InfluenzaA_H3_HA    19215  7633    646     0.9586     0.8424   0.8468
+InfluenzaA_H5_HA     4003  1342    306     0.6547     0.6954   0.6994
+InfluenzaA_N2_NA     4519  2062    254     0.9717     0.9800   0.9785
+InfluenzaB_HA        1787   490    192     0.6611     0.6530   0.6572
+JEV_E                 988   419    205     0.5703     0.5443   0.5362
+Mumps_F              1509   316    721     0.4922     0.4268   0.4224
+Mumps_HN              138    90     10     0.6407     0.6239   0.6200
+Polio_VP1            1414   584     97     0.4565     0.4455   0.4384
+RSV_F               18459  3210   2657     0.5526     0.5296   0.5387
+RSV_G                 898   636     16     0.6900     0.6294   0.6397
+Rabies_G             2953  1534     49     0.8069     0.7160   0.7125
+Rotavirus_VP4        1017   750     20     0.9806     0.9868   0.9909
+Rotavirus_VP7        1958  1190     50     0.9811     0.9643   0.9660
+Rubella_E1            141    70     28     0.5155     0.4942   0.4804
+SARSCoV2_N           4404   439   1274     0.5258     0.4734   0.4628
+SARSCoV2_S           1090   422    177     0.7666     0.7509   0.7531
+VZV_gE                160    17    107     0.9402     0.9314   0.9314
+WNV_E                 247    35    198     0.8173     0.8095   0.8099
+Measles_H            4185  1023   1209     0.6785     0.5625   0.5515
+Measles_F            3066   287    690     0.5345     0.4512   0.4614
+
+stored 39
+    elapsed 244s
+=== scripts/27_audit_class_tests.py ===
+TEST A. Silent coercion and missing data ledger.
+Every retrieved sequence is attributed to a named rule.
+antigen              retrieved  offLen  nonStd    kept  recon
+F                         3180       0     114    3066     ok
+H                         4290       0     105    4185     ok
+Measles_H                 4185       0       0    4185     ok
+Measles_F                 3066       0       0    3066     ok
+ledger reconciles for all: True
+
+TEST B. Filter order and interaction.
+Three filters: modal-length match, standard-residue only, minimum n.
+The modal length is taken from the FIRST record, so it is not order free.
+antigens where filter order or modal-length definition changes the set: 0
+antigens where the FIRST record's length is not the modal length: 0
+
+TEST C. Counting. Is any sequence record counted more than once?
+  F                    n=  3066  distinct sequences=   287  largest identical group=690
+  H                    n=  4185  distinct sequences=  1023  largest identical group=1209
+  Measles_H            n=  4185  distinct sequences=  1023  largest identical group=1209
+  Measles_H            n=  4185  distinct sequences=  1023  largest identical group=1209
+  Measles_F            n=  3066  distinct sequences=   287  largest identical group=690
+  note: identical sequences are retained by design; they are separate database
+  records, and the bootstrap resamples records. Non-independence of records is
+  a separate matter, addressed by the one-per-family resampling.
+
+TEST D. Aggregation over unequal groups. Group sizes next to the aggregate.
+  antigens=31  n ranges 138 (Mumps_HN) to 19215 (InfluenzaA_H3_HA)
+  ratio largest to smallest = 139.2x
+  antigens with n<1000, excluded from the matched-n analysis: 8 -> ['Mumps_HN', 'Rubella_E1', 'VZV_gE', 'CMV_gB', 'WNV_E', 'CHIKV_E1', 'RSV_G', 'JEV_E']
+    elapsed 0s
+=== scripts/28_rbo_tieaware.py data/panel results results 500 3600 ===
+antigen             w   RBO.95              ci95   RBO.90
+CHIKV_E1            9   0.1429  [0.118,0.170]   0.0716
+CHIKV_E1           15   0.2498  [0.184,0.305]   0.1292
+CMV_gB              9   0.0782  [0.072,0.085]   0.0391
+CMV_gB             15   0.1140  [0.097,0.132]   0.0570
+DENV1_E             9   0.8629  [0.761,0.933]   0.8489
+DENV1_E            15   0.7666  [0.610,0.875]   0.7318
+DENV2_E             9   0.5714  [0.370,0.748]   0.4579
+DENV2_E            15   0.7503  [0.469,0.890]   0.6984
+DENV3_E             9   0.4883  [0.326,0.645]   0.3680
+DENV3_E            15   0.5951  [0.287,0.791]   0.5406
+DENV4_E             9   0.3936  [0.203,0.581]   0.2899
+DENV4_E            15   0.4172  [0.194,0.620]   0.2984
+EV71_VP1            9   0.7308  [0.620,0.792]   0.6392
+EV71_VP1           15   0.8440  [0.742,0.894]   0.7945
+Ebola_GP            9   0.1388  [0.116,0.162]   0.0696
+Ebola_GP           15   0.2602  [0.188,0.328]   0.1371
+HBV_HBsAg           9   0.8630  [0.688,0.942]   0.8267
+HBV_HBsAg          15   0.8996  [0.719,0.972]   0.8527
+HPV16_L1            9   0.1292  [0.099,0.167]   0.0649
+HPV16_L1           15   0.2351  [0.152,0.372]   0.1298
+InfluenzaA_H1_HA    9   0.9201  [0.850,0.961]   0.9120
+InfluenzaA_H1_HA   15   0.8895  [0.785,0.970]   0.8323
+InfluenzaA_H3_HA    9   0.9616  [0.927,0.981]   0.9664
+InfluenzaA_H3_HA   15   0.9502  [0.900,0.979]   0.9471
+InfluenzaA_H5_HA    9   0.7505  [0.226,0.895]   0.6853
+InfluenzaA_H5_HA   15   0.6201  [0.445,0.820]   0.4952
+InfluenzaA_N2_NA    9   0.9386  [0.893,0.970]   0.9237
+InfluenzaA_N2_NA   15   0.9695  [0.929,0.988]   0.9698
+InfluenzaB_HA       9   0.3416  [0.266,0.432]   0.1954
+InfluenzaB_HA      15   0.4916  [0.362,0.656]   0.3609
+JEV_E               9   0.6491  [0.454,0.789]   0.5989
+JEV_E              15   0.6297  [0.398,0.787]   0.5607
+Mumps_F             9   0.5353  [0.369,0.667]   0.4492
+Mumps_F            15   0.4893  [0.251,0.715]   0.3600
+Mumps_HN            9   0.2275  [0.173,0.293]   0.1190
+Mumps_HN           15   0.4170  [0.270,0.569]   0.2803
+Polio_VP1           9   0.5702  [0.417,0.730]   0.4974
+Polio_VP1          15   0.6654  [0.351,0.863]   0.5903
+RSV_F               9   0.6839  [0.501,0.784]   0.6172
+RSV_F              15   0.7736  [0.624,0.897]   0.7111
+RSV_G               9   0.7194  [0.599,0.791]   0.6066
+RSV_G              15   0.8447  [0.712,0.925]   0.8163
+Rabies_G            9   0.8067  [0.688,0.890]   0.7416
+Rabies_G           15   0.8749  [0.759,0.944]   0.8388
+Rotavirus_VP4       9   0.8307  [0.730,0.903]   0.7752
+Rotavirus_VP4      15   0.8636  [0.791,0.923]   0.8547
+Rotavirus_VP7       9   0.9290  [0.886,0.973]   0.8862
+Rotavirus_VP7      15   0.9651  [0.948,0.979]   0.9550
+Rubella_E1          9   0.1824  [0.121,0.271]   0.0953
+Rubella_E1         15   0.3045  [0.170,0.467]   0.2139
+SARSCoV2_N          9   0.4887  [0.364,0.608]   0.3834
+SARSCoV2_N         15   0.6301  [0.438,0.765]   0.5676
+SARSCoV2_S          9   0.0694  [0.061,0.078]   0.0347
+SARSCoV2_S         15   0.1098  [0.091,0.133]   0.0549
+VZV_gE              9   0.0383  [0.036,0.040]   0.0191
+VZV_gE             15   0.0426  [0.039,0.046]   0.0213
+WNV_E               9   0.0712  [0.061,0.082]   0.0356
+WNV_E              15   0.0974  [0.074,0.121]   0.0487
+Measles_H           9   0.6661  [0.500,0.819]   0.5513
+Measles_H          15   0.7356  [0.513,0.851]   0.6154
+Measles_F           9   0.3332  [0.248,0.439]   0.1999
+Measles_F          15   0.5202  [0.341,0.665]   0.4395
+
+stored 39
+    elapsed 370s
+=== scripts/29_rbo_selfbaseline.py ===
+antigen             w baseline.95 bootstrap.95  distFrac tiedBest
+CHIKV_E1            9      0.1793       0.1429    0.1415      111
+CHIKV_E1           15      0.3062       0.2498    0.1624       62
+CMV_gB              9      0.0870       0.0782    0.1179      230
+CMV_gB             15      0.1360       0.1140    0.1534      147
+DENV1_E             9      0.9900       0.8629    0.5852        1
+DENV1_E            15      0.9416       0.7666    0.6674        2
+DENV2_E             9      0.9149       0.5714    0.6119        3
+DENV2_E            15      0.9879       0.7503    0.7297        1
+DENV3_E             9      0.7998       0.4883    0.3608        4
+DENV3_E            15      0.9077       0.5951    0.4301        2
+DENV4_E             9      0.7446       0.3936    0.3347        7
+DENV4_E            15      0.7943       0.4172    0.4449        4
+EV71_VP1            9      0.8556       0.7308    0.5156        6
+EV71_VP1           15      0.9300       0.8440    0.6254        3
+Ebola_GP            9      0.1809       0.1388    0.2410      110
+Ebola_GP           15      0.3471       0.2602    0.2915       53
+HBV_HBsAg           9      0.9863       0.8630    0.8670        1
+HBV_HBsAg          15      0.9945       0.8996    0.8962        1
+HPV16_L1            9      0.2040       0.1292    0.0899       97
+HPV16_L1           15      0.4290       0.2351    0.1044       38
+InfluenzaA_H1_HA    9      0.9897       0.9201    0.8459        1
+InfluenzaA_H1_HA   15      0.9904       0.8895    0.8877        1
+InfluenzaA_H3_HA    9      0.9981       0.9616    0.9480        1
+InfluenzaA_H3_HA   15      0.9999       0.9502    0.9529        1
+InfluenzaA_H5_HA    9      0.9429       0.7505    0.6726        2
+InfluenzaA_H5_HA   15      0.8813       0.6201    0.7107        4
+InfluenzaA_N2_NA    9      0.9831       0.9386    0.8807        1
+InfluenzaA_N2_NA   15      0.9970       0.9695    0.9011        1
+InfluenzaB_HA       9      0.4740       0.3416    0.2805       33
+InfluenzaB_HA      15      0.7047       0.4916    0.3433        7
+JEV_E               9      0.9183       0.6491    0.2825        1
+JEV_E              15      0.9516       0.6297    0.3519        1
+Mumps_F             9      0.8353       0.5353    0.3038        1
+Mumps_F            15      0.8214       0.4893    0.3721        6
+Mumps_HN            9      0.3396       0.2275    0.1411       54
+Mumps_HN           15      0.6304       0.4170    0.1585       17
+Polio_VP1           9      0.9498       0.5702    0.5850        1
+Polio_VP1          15      0.9549       0.6654    0.7153        1
+RSV_F               9      0.9071       0.6839    0.6307        3
+RSV_F              15      0.9711       0.7736    0.7589        1
+RSV_G               9      0.8342       0.7194    0.6518        7
+RSV_G              15      0.9607       0.8447    0.7264        1
+Rabies_G            9      0.9438       0.8067    0.8217        2
+Rabies_G           15      0.9768       0.8749    0.8765        1
+Rotavirus_VP4       9      0.9412       0.8307    0.6623        1
+Rotavirus_VP4      15      0.9599       0.8636    0.7162        2
+Rotavirus_VP7       9      0.9847       0.9290    0.9434        1
+Rotavirus_VP7      15      0.9852       0.9651    0.9519        1
+Rubella_E1          9      0.3367       0.1824    0.0867       54
+Rubella_E1         15      0.6322       0.3045    0.1028        8
+SARSCoV2_N          9      0.7768       0.4887    0.2525        1
+SARSCoV2_N         15      0.8570       0.6301    0.3333        5
+SARSCoV2_S          9      0.0909       0.0694    0.1404      220
+SARSCoV2_S         15      0.1447       0.1098    0.1865      138
+VZV_gE              9      0.0407       0.0383    0.0130      491
+VZV_gE             15      0.0469       0.0426    0.0148      426
+WNV_E               9      0.0870       0.0712    0.0237      230
+WNV_E              15      0.1290       0.0974    0.0284      155
+Measles_H           9      0.8973       0.6661    0.6043        3
+Measles_H          15      0.9112       0.7356    0.7330        2
+Measles_F           9      0.5362       0.3332    0.2694       25
+Measles_F          15      0.7865       0.5202    0.3377        6
+
+stored 31
+    elapsed 3s
+=== scripts/31_sample_size_curves.py ===
+degeneracy curves (closed form, no bootstrap)
+antigen                 n  baseline RBO at n =     50    100    200    500   1000   2000   5000  10000
+CHIKV_E1              433   0.089  0.106  0.127  0.179
+CMV_gB                241   0.066  0.072  0.083  0.087
+DENV1_E              3505   0.399  0.458  0.585  0.850  0.926  0.960  0.990
+DENV2_E              5463   0.117  0.189  0.352  0.675  0.827  0.886  0.931  0.915
+DENV3_E              1243   0.112  0.166  0.303  0.629  0.785  0.800
+DENV4_E              1149   0.097  0.147  0.264  0.558  0.698  0.745
+EV71_VP1             3114   0.166  0.225  0.344  0.608  0.736  0.836  0.856
+Ebola_GP             2186   0.047  0.053  0.066  0.087  0.118  0.171  0.181
+HBV_HBsAg            1104   0.794  0.882  0.927  0.962  0.981  0.986
+HPV16_L1             1008   0.050  0.056  0.067  0.109  0.204  0.204
+InfluenzaA_H1_HA     3558   0.514  0.671  0.805  0.895  0.948  0.977  0.990
+InfluenzaA_H3_HA    19215   0.509  0.752  0.897  0.942  0.972  0.985  0.995  0.997  0.998
+InfluenzaA_H5_HA     4003   0.173  0.276  0.429  0.647  0.793  0.874  0.943
+InfluenzaA_N2_NA     4519   0.635  0.771  0.885  0.946  0.968  0.979  0.983
+InfluenzaB_HA        1787   0.061  0.085  0.118  0.209  0.339  0.474
+JEV_E                 988   0.284  0.577  0.768  0.895  0.918
+Mumps_F              1509   0.090  0.137  0.238  0.536  0.747  0.835
+Mumps_HN              138   0.149  0.268  0.340
+Polio_VP1            1414   0.416  0.662  0.748  0.886  0.927  0.950
+RSV_F               18459   0.085  0.096  0.127  0.225  0.401  0.657  0.819  0.887  0.907
+RSV_G                 898   0.393  0.528  0.670  0.824  0.834
+Rabies_G             2953   0.362  0.528  0.705  0.837  0.902  0.936  0.944
+Rotavirus_VP4        1017   0.541  0.692  0.814  0.908  0.941  0.941
+Rotavirus_VP7        1958   0.898  0.931  0.947  0.972  0.983  0.985
+Rubella_E1            141   0.112  0.213  0.337
+SARSCoV2_N           4404   0.069  0.083  0.107  0.195  0.338  0.579  0.777
+SARSCoV2_S           1090   0.033  0.037  0.043  0.061  0.086  0.091
+VZV_gE                160   0.036  0.038  0.041
+WNV_E                 247   0.053  0.060  0.079  0.087
+Measles_H            4185   0.112  0.171  0.288  0.589  0.744  0.825  0.897
+Measles_F            3066   0.062  0.068  0.082  0.126  0.208  0.373  0.536
+
+sampling curves (bootstrap) for six representative antigens
+  VZV_gE             n=   100  RBO=0.037  sampling gap=0.002
+  VZV_gE             n=   160  RBO=0.038  sampling gap=0.002
+  SARSCoV2_S         n=   100  RBO=0.034  sampling gap=0.002
+  SARSCoV2_S         n=   500  RBO=0.050  sampling gap=0.010
+  SARSCoV2_S         n=  1090  RBO=0.070  sampling gap=0.020
+  Measles_F          n=   100  RBO=0.062  sampling gap=0.004
+  Measles_F          n=   500  RBO=0.100  sampling gap=0.025
+  Measles_F          n=  2000  RBO=0.250  sampling gap=0.169
+  Measles_F          n=  3066  RBO=0.334  sampling gap=0.202
+  RSV_F              n=   100  RBO=0.086  sampling gap=0.008
+  RSV_F              n=   500  RBO=0.167  sampling gap=0.062
+  RSV_F              n=  2000  RBO=0.413  sampling gap=0.241
+  RSV_F              n= 18459  RBO=0.696  sampling gap=0.211
+  Measles_H          n=   100  RBO=0.121  sampling gap=0.040
+  Measles_H          n=   500  RBO=0.402  sampling gap=0.192
+  Measles_H          n=  2000  RBO=0.596  sampling gap=0.220
+  Measles_H          n=  4185  RBO=0.674  sampling gap=0.223
+  InfluenzaA_H3_HA   n=   100  RBO=0.455  sampling gap=0.211
+  InfluenzaA_H3_HA   n=   500  RBO=0.727  sampling gap=0.200
+  InfluenzaA_H3_HA   n=  2000  RBO=0.862  sampling gap=0.126
+  InfluenzaA_H3_HA   n= 19215  RBO=0.963  sampling gap=0.035
+
+elapsed 131s; stored 31
+    elapsed 131s
+=== scripts/33_cluster_aware_inference.py ===
+Cluster bootstrap over 14 virus families, 10000 resamples
+
+test width hypothesis                                      tau_b   95% CI (cluster)      p_raw
+H1   9     distinct score fraction vs degeneracy term     -0.766  [-0.876,-0.601]     0.0001
+H2   9     distinct score fraction vs sampling term        0.101  [-0.301, 0.510]       0.59
+H3   9     distinct score fraction vs tier Jaccard         0.174  [-0.286, 0.527]       0.44
+H1   15    distinct score fraction vs degeneracy term     -0.815  [-0.919,-0.688]     0.0001
+H2   15    distinct score fraction vs sampling term       -0.071  [-0.449, 0.349]       0.77
+H3   15    distinct score fraction vs tier Jaccard         0.338  [-0.062, 0.650]      0.092
+
+Holm correction across 6 prespecified tests
+test            p_raw     p_holm   decision
+H1_w9          0.0001     0.0006     reject
+H1_w15         0.0001     0.0006     reject
+H3_w15          0.092       0.37 not rejected
+H3_w9            0.44          1 not rejected
+H2_w9            0.59          1 not rejected
+H2_w15           0.77          1 not rejected
+
+Equivalence testing against a smallest effect size of interest of 0.20 on tau_b
+test         90% CI (cluster)      verdict
+H1_w9       [-0.859,-0.635] not equivalent
+H2_w9       [-0.234, 0.456] not equivalent
+H3_w9       [-0.212, 0.480] not equivalent
+H1_w15      [-0.903,-0.713] not equivalent
+H2_w15      [-0.389, 0.281] not equivalent
+H3_w15      [ 0.013, 0.605] not equivalent
+
+One antigen per family, 14 independent observations per draw, 5000 draws
+test       median tau       2.5-97.5 pct     median p  frac p<0.05
+H1_w9          -0.736  [-0.846,-0.604]      7.7e-05        1.000
+H2_w9           0.187  [ 0.011, 0.363]         0.39        0.009
+H3_w9           0.209  [ 0.033, 0.385]         0.33        0.016
+H1_w15         -0.758  [-0.846,-0.648]      3.9e-05        1.000
+H2_w15         -0.077  [-0.275, 0.143]         0.67        0.000
+H3_w15          0.407  [ 0.253, 0.582]        0.047        0.589
+
+written results/cluster_aware_inference.json
+    elapsed 18s
+=== scripts/34_power_analysis.py ===
+
+one antigen per family, n = 14
+     tau power a=0.05   power a=0.0083
+     0.1        0.073            0.004
+     0.2        0.147            0.020
+     0.3        0.309            0.065
+     0.4        0.562            0.153
+     0.5        0.776            0.332
+     0.6        0.923            0.630
+     0.7        0.989            0.879
+     0.8        0.999            0.984
+  minimum detectable tau at 80% power, alpha 0.05: 0.52
+  minimum detectable tau at 80% power, alpha 0.0036: 0.67
+
+all antigens, ignoring clustering, n = 31
+     tau power a=0.05   power a=0.0083
+     0.1        0.117            0.012
+     0.2        0.333            0.088
+     0.3        0.692            0.284
+     0.4        0.916            0.642
+     0.5        0.992            0.912
+     0.6        1.000            0.993
+     0.7        1.000            1.000
+     0.8        1.000            1.000
+  minimum detectable tau at 80% power, alpha 0.05: 0.35
+  minimum detectable tau at 80% power, alpha 0.0036: 0.46
+
+written results/power_analysis.json
+    elapsed 36s
+=== scripts/35_multiscore.py data/panel results results 400 7200 ===
+background composition written; min 0.01459 max 0.08715
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+CHIKV_E1           modal      9    0.1415     111    0.179    0.145    0.806
+CHIKV_E1           shannon    9    0.1833     111    0.179    0.145    0.806
+CHIKV_E1           relent     9    0.9420       1    1.000    0.984    0.968
+CHIKV_E1           jsd        9    0.9420       1    1.000    0.976    1.000
+CHIKV_E1           blosum     9    0.6148       1    0.990    0.977    0.966
+CMV_gB             modal      9    0.1179     230    0.087    0.078    0.901
+CMV_gB             shannon    9    0.2280     230    0.087    0.078    0.901
+CMV_gB             relent     9    0.9655       1    0.997    0.959    0.906
+CMV_gB             jsd        9    0.9655       1    0.996    0.970    0.979
+CMV_gB             blosum     9    0.6808       1    0.955    0.924    0.994
+DENV1_E            modal      9    0.5852       1    0.990    0.863    0.731
+DENV1_E            shannon    9    0.9302       1    0.998    0.853    0.753
+DENV1_E            relent     9    1.0000       1    1.000    0.988    0.945
+DENV1_E            jsd        9    1.0000       1    1.000    0.963    0.921
+DENV1_E            blosum     9    0.9979       1    1.000    0.995    0.995
+DENV2_E            modal      9    0.6119       3    0.915    0.566    0.508
+DENV2_E            shannon    9    0.9528       1    0.997    0.566    0.475
+DENV2_E            relent     9    1.0000       1    1.000    0.990    0.998
+DENV2_E            jsd        9    1.0000       1    1.000    0.953    0.901
+DENV2_E            blosum     9    1.0000       1    1.000    0.988    0.970
+DENV3_E            modal      9    0.3608       4    0.800    0.498    0.523
+DENV3_E            shannon    9    0.7093       4    0.854    0.506    0.506
+DENV3_E            relent     9    0.9876       1    1.000    0.993    0.987
+DENV3_E            jsd        9    0.9876       1    1.000    0.973    0.890
+DENV3_E            blosum     9    0.9278       1    1.000    0.985    0.941
+DENV4_E            modal      9    0.3347       7    0.745    0.398    0.373
+DENV4_E            shannon    9    0.5893       7    0.761    0.404    0.379
+DENV4_E            relent     9    0.9856       1    1.000    0.964    0.969
+DENV4_E            jsd        9    0.9856       1    1.000    0.946    0.928
+DENV4_E            blosum     9    0.9158       1    0.996    0.965    0.970
+EV71_VP1           modal      9    0.5156       6    0.856    0.727    0.674
+EV71_VP1           shannon    9    0.8547       6    0.866    0.733    0.675
+EV71_VP1           relent     9    0.9931       1    1.000    0.990    0.895
+EV71_VP1           jsd        9    0.9931       1    0.999    0.973    0.936
+EV71_VP1           blosum     9    0.9792       1    1.000    0.993    1.000
+Ebola_GP           modal      9    0.2410     110    0.181    0.139    0.766
+Ebola_GP           shannon    9    0.3623     110    0.181    0.139    0.766
+Ebola_GP           relent     9    0.9686       1    1.000    0.998    1.000
+Ebola_GP           jsd        9    0.9686       1    0.999    0.995    0.997
+Ebola_GP           blosum     9    0.7275       1    0.986    0.984    0.966
+HBV_HBsAg          modal      9    0.8670       1    0.986    0.865    0.769
+HBV_HBsAg          shannon    9    0.9954       1    1.000    0.887    0.751
+HBV_HBsAg          relent     9    1.0000       1    1.000    0.990    0.970
+HBV_HBsAg          jsd        9    1.0000       1    1.000    0.955    0.910
+HBV_HBsAg          blosum     9    1.0000       1    1.000    0.986    0.961
+HPV16_L1           modal      9    0.0899      97    0.204    0.131    0.636
+HPV16_L1           shannon    9    0.1893      97    0.204    0.131    0.636
+HPV16_L1           relent     9    0.9694       1    0.997    0.979    0.972
+HPV16_L1           jsd        9    0.9694       1    0.988    0.952    0.928
+HPV16_L1           blosum     9    0.6367       1    0.982    0.939    0.906
+InfluenzaA_H1_HA   modal      9    0.8459       1    0.990    0.918    0.864
+InfluenzaA_H1_HA   shannon    9    0.9642       1    0.996    0.917    0.882
+InfluenzaA_H1_HA   relent     9    1.0000       1    1.000    0.990    1.000
+InfluenzaA_H1_HA   jsd        9    1.0000       1    1.000    0.975    0.853
+InfluenzaA_H1_HA   blosum     9    1.0000       1    1.000    0.994    0.991
+InfluenzaA_H3_HA   modal      9    0.9480       1    0.998    0.962    0.955
+InfluenzaA_H3_HA   shannon    9    0.9964       1    1.000    0.960    0.948
+InfluenzaA_H3_HA   relent     9    1.0000       1    1.000    0.994    1.000
+InfluenzaA_H3_HA   jsd        9    1.0000       1    1.000    0.988    0.970
+InfluenzaA_H3_HA   blosum     9    1.0000       1    1.000    0.979    0.945
+InfluenzaA_H5_HA   modal      9    0.6726       2    0.943    0.755    0.660
+InfluenzaA_H5_HA   shannon    9    0.8819       2    0.956    0.755    0.665
+InfluenzaA_H5_HA   relent     9    1.0000       1    1.000    0.990    0.973
+InfluenzaA_H5_HA   jsd        9    1.0000       1    1.000    0.943    0.957
+InfluenzaA_H5_HA   blosum     9    1.0000       1    1.000    0.981    0.985
+InfluenzaA_N2_NA   modal      9    0.8807       1    0.983    0.939    0.970
+InfluenzaA_N2_NA   shannon    9    0.9523       1    0.988    0.941    0.980
+InfluenzaA_N2_NA   relent     9    1.0000       1    1.000    0.988    0.996
+InfluenzaA_N2_NA   jsd        9    1.0000       1    1.000    0.965    0.905
+InfluenzaA_N2_NA   blosum     9    0.9957       1    1.000    0.987    0.937
+InfluenzaB_HA      modal      9    0.2805      33    0.474    0.343    0.664
+InfluenzaB_HA      shannon    9    0.5470      33    0.474    0.343    0.664
+InfluenzaB_HA      relent     9    0.9808       1    1.000    0.986    0.991
+InfluenzaB_HA      jsd        9    0.9808       1    1.000    0.936    0.927
+InfluenzaB_HA      blosum     9    0.8815       1    0.995    0.986    0.970
+JEV_E              modal      9    0.2825       1    0.918    0.647    0.568
+JEV_E              shannon    9    0.9065       1    0.979    0.656    0.574
+JEV_E              relent     9    0.9980       1    1.000    0.985    0.981
+JEV_E              jsd        9    0.9980       1    1.000    0.913    0.928
+JEV_E              blosum     9    0.9939       1    1.000    0.966    0.996
+Mumps_F            modal      9    0.3038       1    0.835    0.540    0.492
+Mumps_F            shannon    9    0.6113       1    0.871    0.545    0.464
+Mumps_F            relent     9    0.9830       1    1.000    0.990    1.000
+Mumps_F            jsd        9    0.9830       1    1.000    0.982    0.914
+Mumps_F            blosum     9    0.9113       1    0.999    0.992    0.952
+Mumps_HN           modal      9    0.1411      54    0.340    0.225    0.636
+Mumps_HN           shannon    9    0.3258      54    0.340    0.225    0.636
+Mumps_HN           relent     9    0.9617       1    0.998    0.979    0.971
+Mumps_HN           jsd        9    0.9617       1    0.998    0.934    0.833
+Mumps_HN           blosum     9    0.7700       2    0.968    0.951    0.901
+Polio_VP1          modal      9    0.5850       1    0.950    0.566    0.451
+Polio_VP1          shannon    9    0.9320       1    0.998    0.558    0.422
+Polio_VP1          relent     9    1.0000       1    1.000    0.986    0.954
+Polio_VP1          jsd        9    1.0000       1    1.000    0.957    0.921
+Polio_VP1          blosum     9    1.0000       1    1.000    0.937    1.000
+RSV_F              modal      9    0.6307       3    0.907    0.681    0.555
+RSV_F              shannon    9    0.8975       1    0.980    0.693    0.537
+RSV_F              relent     9    1.0000       1    1.000    0.996    1.000
+RSV_F              jsd        9    1.0000       1    1.000    0.995    1.000
+RSV_F              blosum     9    0.9894       1    0.987    0.978    1.000
+RSV_G              modal      9    0.6518       7    0.834    0.722    0.696
+RSV_G              shannon    9    0.8754       7    0.853    0.727    0.693
+RSV_G              relent     9    0.9808       1    1.000    0.983    0.960
+RSV_G              jsd        9    0.9808       1    1.000    0.965    0.998
+RSV_G              blosum     9    0.9649       1    1.000    0.982    0.977
+Rabies_G           modal      9    0.8217       2    0.944    0.808    0.805
+Rabies_G           shannon    9    0.9302       2    0.962    0.806    0.823
+Rabies_G           relent     9    0.9942       1    1.000    0.985    0.957
+Rabies_G           jsd        9    0.9942       1    1.000    0.975    0.959
+Rabies_G           blosum     9    0.9903       1    1.000    0.993    1.000
+Rotavirus_VP4      modal      9    0.6623       1    0.941    0.829    0.984
+Rotavirus_VP4      shannon    9    0.9413       1    0.975    0.842    0.981
+Rotavirus_VP4      relent     9    0.9974       1    1.000    0.932    0.897
+Rotavirus_VP4      jsd        9    0.9974       1    1.000    0.815    0.758
+Rotavirus_VP4      blosum     9    0.9974       1    1.000    0.931    0.946
+Rotavirus_VP7      modal      9    0.9434       1    0.985    0.929    0.984
+Rotavirus_VP7      shannon    9    0.9811       1    0.998    0.926    0.903
+Rotavirus_VP7      relent     9    1.0000       1    1.000    0.986    1.000
+Rotavirus_VP7      jsd        9    1.0000       1    1.000    0.964    0.952
+Rotavirus_VP7      blosum     9    1.0000       1    1.000    0.995    0.955
+Rubella_E1         modal      9    0.0867      54    0.337    0.180    0.507
+Rubella_E1         shannon    9    0.1480      54    0.337    0.180    0.507
+Rubella_E1         relent     9    0.9366       1    1.000    0.965    0.940
+Rubella_E1         jsd        9    0.9366       1    1.000    0.916    0.841
+Rubella_E1         blosum     9    0.6596       2    0.966    0.940    0.958
+SARSCoV2_N         modal      9    0.2525       1    0.777    0.485    0.514
+SARSCoV2_N         shannon    9    0.5858       1    0.813    0.491    0.452
+SARSCoV2_N         relent     9    0.9804       1    0.997    0.995    1.000
+SARSCoV2_N         jsd        9    0.9804       1    0.998    0.987    0.978
+SARSCoV2_N         blosum     9    0.9069       1    0.982    0.977    0.967
+SARSCoV2_S         modal      9    0.1404     220    0.091    0.070    0.765
+SARSCoV2_S         shannon    9    0.2498     220    0.091    0.070    0.765
+SARSCoV2_S         relent     9    0.9762       1    0.992    0.989    0.954
+SARSCoV2_S         jsd        9    0.9762       1    0.995    0.980    0.921
+SARSCoV2_S         blosum     9    0.6907       1    0.994    0.960    1.000
+VZV_gE             modal      9    0.0130     491    0.041    0.038    0.939
+VZV_gE             shannon    9    0.0163     491    0.041    0.038    0.939
+VZV_gE             relent     9    0.9528       1    0.997    0.990    1.000
+VZV_gE             jsd        9    0.9528       1    0.998    0.984    0.944
+VZV_gE             blosum     9    0.1512       1    0.918    0.912    0.936
+WNV_E              modal      9    0.0237     230    0.087    0.072    0.826
+WNV_E              shannon    9    0.0366     230    0.087    0.072    0.826
+WNV_E              relent     9    0.9483       1    0.996    0.991    0.957
+WNV_E              jsd        9    0.9483       1    0.995    0.975    0.915
+WNV_E              blosum     9    0.3491       1    0.927    0.910    0.989
+Measles_H          modal      9    0.6043       3    0.897    0.673    0.679
+Measles_H          shannon    9    0.8785       3    0.923    0.685    0.658
+Measles_H          relent     9    0.9869       1    1.000    0.982    0.989
+Measles_H          jsd        9    0.9869       1    0.999    0.969    0.913
+Measles_H          blosum     9    0.9704       1    1.000    0.985    1.000
+Measles_F          modal      9    0.2694      25    0.536    0.334    0.526
+Measles_F          shannon    9    0.4428      25    0.537    0.334    0.526
+Measles_F          relent     9    0.9723       1    0.999    0.991    1.000
+Measles_F          jsd        9    0.9723       1    0.999    0.960    0.957
+Measles_F          blosum     9    0.8266       1    0.998    0.991    1.000
+
+analysed 31 antigens across 5 scores
+    elapsed 577s
+=== scripts/36_between_score_agreement.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+antigen              w score A   score B      tierJ      RBO
+CHIKV_E1             9 modal     shannon      1.000    0.179
+CHIKV_E1             9 modal     relent       0.129    0.098
+CHIKV_E1             9 modal     jsd          0.139    0.118
+CHIKV_E1             9 modal     blosum       0.081    0.094
+CMV_gB               9 modal     shannon      1.000    0.087
+CMV_gB               9 modal     relent       0.046    0.054
+CMV_gB               9 modal     jsd          0.068    0.066
+CMV_gB               9 modal     blosum       0.029    0.041
+DENV1_E              9 modal     shannon      0.952    0.947
+DENV1_E              9 modal     relent       0.051    0.141
+DENV1_E              9 modal     jsd          0.108    0.203
+DENV1_E              9 modal     blosum       0.323    0.398
+DENV2_E              9 modal     shannon      0.870    0.880
+DENV2_E              9 modal     relent       0.000    0.022
+DENV2_E              9 modal     jsd          0.024    0.049
+DENV2_E              9 modal     blosum       0.162    0.189
+DENV3_E              9 modal     shannon      0.786    0.799
+DENV3_E              9 modal     relent       0.000    0.026
+DENV3_E              9 modal     jsd          0.000    0.035
+DENV3_E              9 modal     blosum       0.000    0.017
+DENV4_E              9 modal     shannon      1.000    0.745
+DENV4_E              9 modal     relent       0.000    0.034
+DENV4_E              9 modal     jsd          0.073    0.082
+DENV4_E              9 modal     blosum       0.073    0.092
+EV71_VP1             9 modal     shannon      0.958    0.855
+EV71_VP1             9 modal     relent       0.222    0.322
+EV71_VP1             9 modal     jsd          0.222    0.387
+EV71_VP1             9 modal     blosum       0.257    0.399
+Ebola_GP             9 modal     shannon      1.000    0.181
+Ebola_GP             9 modal     relent       0.150    0.119
+Ebola_GP             9 modal     jsd          0.130    0.117
+Ebola_GP             9 modal     blosum       0.149    0.125
+HBV_HBsAg            9 modal     shannon      0.905    0.949
+HBV_HBsAg            9 modal     relent       0.026    0.107
+HBV_HBsAg            9 modal     jsd          0.081    0.167
+HBV_HBsAg            9 modal     blosum       0.053    0.102
+HPV16_L1             9 modal     shannon      1.000    0.204
+HPV16_L1             9 modal     relent       0.045    0.054
+HPV16_L1             9 modal     jsd          0.054    0.063
+HPV16_L1             9 modal     blosum       0.045    0.049
+InfluenzaA_H1_HA     9 modal     shannon      0.952    0.951
+InfluenzaA_H1_HA     9 modal     relent       0.079    0.100
+InfluenzaA_H1_HA     9 modal     jsd          0.139    0.140
+InfluenzaA_H1_HA     9 modal     blosum       0.079    0.091
+InfluenzaA_H3_HA     9 modal     shannon      1.000    0.920
+InfluenzaA_H3_HA     9 modal     relent       0.111    0.170
+InfluenzaA_H3_HA     9 modal     jsd          0.143    0.187
+InfluenzaA_H3_HA     9 modal     blosum       0.026    0.077
+InfluenzaA_H5_HA     9 modal     shannon      1.000    0.940
+InfluenzaA_H5_HA     9 modal     relent       0.000    0.017
+InfluenzaA_H5_HA     9 modal     jsd          0.000    0.040
+InfluenzaA_H5_HA     9 modal     blosum       0.000    0.023
+InfluenzaA_N2_NA     9 modal     shannon      1.000    0.935
+InfluenzaA_N2_NA     9 modal     relent       0.026    0.062
+InfluenzaA_N2_NA     9 modal     jsd          0.212    0.240
+InfluenzaA_N2_NA     9 modal     blosum       0.026    0.030
+InfluenzaB_HA        9 modal     shannon      1.000    0.474
+InfluenzaB_HA        9 modal     relent       0.039    0.067
+InfluenzaB_HA        9 modal     jsd          0.082    0.104
+InfluenzaB_HA        9 modal     blosum       0.082    0.107
+JEV_E                9 modal     shannon      0.864    0.897
+JEV_E                9 modal     relent       0.000    0.027
+JEV_E                9 modal     jsd          0.025    0.068
+JEV_E                9 modal     blosum       0.000    0.042
+Mumps_F              9 modal     shannon      0.656    0.835
+Mumps_F              9 modal     relent       0.000    0.015
+Mumps_F              9 modal     jsd          0.000    0.021
+Mumps_F              9 modal     blosum       0.000    0.004
+Mumps_HN             9 modal     shannon      1.000    0.340
+Mumps_HN             9 modal     relent       0.088    0.099
+Mumps_HN             9 modal     jsd          0.088    0.105
+Mumps_HN             9 modal     blosum       0.087    0.100
+Polio_VP1            9 modal     shannon      0.548    0.866
+Polio_VP1            9 modal     relent       0.091    0.144
+Polio_VP1            9 modal     jsd          0.091    0.173
+Polio_VP1            9 modal     blosum       0.067    0.116
+RSV_F                9 modal     shannon      0.870    0.890
+RSV_F                9 modal     relent       0.132    0.166
+RSV_F                9 modal     jsd          0.132    0.195
+RSV_F                9 modal     blosum       0.162    0.154
+RSV_G                9 modal     shannon      0.800    0.829
+RSV_G                9 modal     relent       0.154    0.173
+RSV_G                9 modal     jsd          0.154    0.176
+RSV_G                9 modal     blosum       0.071    0.117
+Rabies_G             9 modal     shannon      1.000    0.922
+Rabies_G             9 modal     relent       0.000    0.058
+Rabies_G             9 modal     jsd          0.000    0.078
+Rabies_G             9 modal     blosum       0.000    0.047
+Rotavirus_VP4        9 modal     shannon      1.000    0.910
+Rotavirus_VP4        9 modal     relent       0.000    0.015
+Rotavirus_VP4        9 modal     jsd          0.000    0.076
+Rotavirus_VP4        9 modal     blosum       0.000    0.011
+Rotavirus_VP7        9 modal     shannon      0.905    0.942
+Rotavirus_VP7        9 modal     relent       0.081    0.205
+Rotavirus_VP7        9 modal     jsd          0.081    0.319
+Rotavirus_VP7        9 modal     blosum       0.143    0.256
+Rubella_E1           9 modal     shannon      1.000    0.337
+Rubella_E1           9 modal     relent       0.072    0.084
+Rubella_E1           9 modal     jsd          0.104    0.097
+Rubella_E1           9 modal     blosum       0.042    0.055
+SARSCoV2_N           9 modal     shannon      0.706    0.777
+SARSCoV2_N           9 modal     relent       0.174    0.136
+SARSCoV2_N           9 modal     jsd          0.125    0.152
+SARSCoV2_N           9 modal     blosum       0.174    0.166
+SARSCoV2_S           9 modal     shannon      1.000    0.091
+SARSCoV2_S           9 modal     relent       0.026    0.027
+SARSCoV2_S           9 modal     jsd          0.030    0.034
+SARSCoV2_S           9 modal     blosum       0.000    0.010
+VZV_gE               9 modal     shannon      1.000    0.041
+VZV_gE               9 modal     relent       0.032    0.034
+VZV_gE               9 modal     jsd          0.034    0.035
+VZV_gE               9 modal     blosum       0.043    0.037
+WNV_E                9 modal     shannon      1.000    0.087
+WNV_E                9 modal     relent       0.037    0.040
+WNV_E                9 modal     jsd          0.033    0.041
+WNV_E                9 modal     blosum       0.102    0.065
+Measles_H            9 modal     shannon      0.760    0.888
+Measles_H            9 modal     relent       0.000    0.021
+Measles_H            9 modal     jsd          0.025    0.047
+Measles_H            9 modal     blosum       0.000    0.008
+Measles_F            9 modal     shannon      1.000    0.536
+Measles_F            9 modal     relent       0.047    0.051
+Measles_F            9 modal     jsd          0.071    0.080
+Measles_F            9 modal     blosum       0.000    0.011
+
+Summary: within-score reproducibility against between-score agreement, width 9
+between-score RBO over 310 antigen pairs: median 0.166, 10th pct 0.027, 90th pct 0.807
+within-score RBO over 155 antigen score combinations: median 0.953
+
+  modal    within-score RBO median 0.566 | distinct fraction median 0.361 | between-score RBO median 0.103
+  shannon  within-score RBO median 0.558 | distinct fraction median 0.855 | between-score RBO median 0.102
+  relent   within-score RBO median 0.988 | distinct fraction median 0.987 | between-score RBO median 0.261
+  jsd      within-score RBO median 0.965 | distinct fraction median 0.987 | between-score RBO median 0.274
+  blosum   within-score RBO median 0.981 | distinct fraction median 0.965 | between-score RBO median 0.246
+    elapsed 5s
+=== scripts/37_multiscore_inference.py ===
+Q1. Within-score reproducibility minus between-score agreement
+
+width  median within median between median gap        95% CI on gap      p_raw
+9           0.960      0.105      0.836     [0.7908, 0.8597]     0.0001
+15          0.962      0.100      0.826      [0.786, 0.8666]     0.0001
+
+Q2. Score pairs within a conceptual family against pairs across families
+  width 9: difference 0.694, 95% CI [0.6425, 0.7253], p 0.0001
+  width 15: difference 0.704, 95% CI [0.639, 0.7252], p 0.0001
+
+Q3. Distinct score fraction against the degeneracy term, within each score
+score     width    tau_b     95% CI (cluster)      p_raw
+modal     9       -0.766   [-0.8759, -0.6015]     0.0001
+modal     15      -0.815    [-0.9231, -0.687]     0.0001
+shannon   9       -0.846   [-0.9302, -0.7344]     0.0001
+shannon   15      -0.818   [-0.8993, -0.6816]     0.0001
+relent    9       -0.615   [-0.7221, -0.3672]     0.0034
+relent    15      -0.350   [-0.5613, -0.1548]     0.0036
+jsd       9       -0.617   [-0.7449, -0.3424]     0.0028
+jsd       15      -0.340    [-0.5708, -0.133]     0.0038
+blosum    9       -0.783   [-0.8639, -0.6068]     0.0001
+blosum    15      -0.701   [-0.8486, -0.5487]     0.0004
+
+Holm across 14 prespecified tests
+  Q1_w9            p_raw   0.0001  p_holm   0.0014  reject
+  Q1_w15           p_raw   0.0001  p_holm   0.0014  reject
+  Q2_w9            p_raw   0.0001  p_holm   0.0014  reject
+  Q2_w15           p_raw   0.0001  p_holm   0.0014  reject
+  Q3_modal_w9      p_raw   0.0001  p_holm   0.0014  reject
+  Q3_modal_w15     p_raw   0.0001  p_holm   0.0014  reject
+
+written results/multiscore_inference.json
+    elapsed 21s
+=== scripts/38_multiscore_audit.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+CLASS: double counting. BLOSUM sum of pairs against brute force.
+  PASS  n=20 brute=  -236 formula=  -236
+  PASS  n=30 brute=  -527 formula=  -527
+  PASS  n=13 brute=   -99 formula=   -99
+  PASS  n=19 brute=  -188 formula=  -188
+  PASS  n=32 brute=  -392 formula=  -392
+
+CLASS: silent coercion. Integer scores must stay integer, floats must not be cast.
+  PASS  modal dtype integer  int64
+  PASS  blosum dtype integer  int64
+  PASS  shannon dtype float64  float64
+  PASS  relent dtype float64  float64
+  PASS  jsd dtype float64  float64
+
+CLASS: score orientation. Every score must increase with conservation.
+  PASS  modal invariant > uniform  100.0000 vs 5.0000
+  PASS  shannon invariant > uniform  1.0000 vs 0.0000
+  PASS  relent invariant > uniform  4.1456 vs 0.1652
+  PASS  jsd invariant > uniform  0.8410 vs 0.0375
+  PASS  blosum invariant > uniform  19800.0000 vs -5615.0000
+
+CLASS: numerical precision. Canonicalisation must group exactly equal values
+       and must not merge values that differ by more than the tolerance.
+  PASS  values within 1e-12 share a group  [0, 0, 0, 1, 2, 2]
+  PASS  values separated by 1e-9 do not  [0, 0, 0, 1, 2, 2]
+  PASS  exactly equal values share a group  [0, 0, 0, 1, 2, 2]
+  PASS  canonicalisation is order preserving
+  PASS  integer input is returned unchanged
+
+CLASS: off-by-one. Window counts must equal L minus w plus 1.
+  PASS  L= 200 w= 9 windows= 192
+  PASS  L= 200 w=15 windows= 186
+  PASS  L= 550 w= 9 windows= 542
+  PASS  L= 550 w=15 windows= 536
+  PASS  L= 617 w= 9 windows= 609
+  PASS  L= 617 w=15 windows= 603
+  PASS  L=1261 w= 9 windows=1253
+  PASS  L=1261 w=15 windows=1247
+
+CLASS: structural ties against tolerance ties, on real data.
+  PASS  Measles_F shannon: structural ties all captured (struct 16, tol 1979)
+  PASS  Measles_F relent: structural ties all captured (struct 16, tol 16)
+  PASS  Measles_F jsd: structural ties all captured (struct 16, tol 16)
+  PASS  VZV_gE shannon: structural ties all captured (struct 32, tol 123382)
+  PASS  VZV_gE relent: structural ties all captured (struct 32, tol 32)
+  PASS  VZV_gE jsd: structural ties all captured (struct 32, tol 32)
+  PASS  Rubella_E1 shannon: structural ties all captured (struct 31, tol 10041)
+  PASS  Rubella_E1 relent: structural ties all captured (struct 31, tol 31)
+  PASS  Rubella_E1 jsd: structural ties all captured (struct 31, tol 31)
+  note: tolerance groups exceeded structural groups in 3 of 9 score and antigen
+  combinations, which is expected where distinct count multisets give equal sums.
+
+CLASS: seed dependence. Per-antigen seeding must not depend on run order.
+  PASS  same key gives same seed
+  PASS  different antigens give different seeds
+
+CLASS: truncation bound. RBO truncated at depth 400.
+  PASS  residual below 1e-8  0.95^400 = 1.23e-09
+  PASS  identical rankings give RBO 1 to within the residual  1.000000000000
+
+CLASS: external table. BLOSUM62 provenance.
+  PASS  matrix is symmetric
+  PASS  matrix is integer
+  PASS  known entry W,W = 11
+  PASS  known entry C,C = 9
+  PASS  known entry D,E = 2
+
+CLASS: background composition. Must be a probability vector over the 20 residues.
+  PASS  sums to 1  1.000000000000000
+  PASS  all strictly positive  min 0.01459
+  PASS  length 20
+written results/tolerance_tie_audit.json (9 records)
+
+AUDIT CLEAN: 0 failures
+    elapsed 0s
+=== scripts/40_score_monotonicity.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+within a fixed dominant residue, scores that are not monotone in its frequency: ['G']
+
+variable column scoring above a fully invariant column, over 74040 comparisons
+score       inversions    percent
+modal                0      0.00%
+shannon              0      0.00%
+relent            6766      9.14%
+     worst: variable column of W/Q scores 5.8630 against 3.5203 for a column invariant for L
+jsd               3634      4.91%
+     worst: variable column of H/W scores 0.9229 against 0.7811 for a column invariant for L
+blosum            2928      3.95%
+     worst: variable column of W/Q scores 50649.0000 against 19800.0000 for a column invariant for A
+
+written results/score_monotonicity.json
+    elapsed 0s
+=== scripts/45_epitope_audit.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+CLASS: ties and arbitrary ordering. The AUC must treat ties as one half.
+  PASS  all values tied gives 0.5
+  PASS  perfect separation gives 1.0
+  PASS  reverse separation gives 0.0
+  PASS  half-tied case equals 0.875  0.8750
+  PASS  second hand-checked case equals 0.875  0.8750
+
+CLASS: double counting. A record occurring twice must count once,
+       and both occurrences must be marked as covered.
+  PASS  two occurrences found  hits=2
+  PASS  record counted once
+  PASS  both spans covered  covered=18 expected=18
+
+CLASS: chance matching. An 8-mer is the shortest peptide accepted.
+  PASS  random 8-mers match a 1269-residue sequence at most rarely  0 of 20000 random 8-mers matched
+
+CLASS: the null preserves what it must.
+  PASS  coverage fraction preserved
+  PASS  block length multiset preserved  [20, 30, 60] vs [20, 30, 60]
+  PASS  alignment is destroyed
+
+CLASS: window coverage. A window's covered fraction must be a mean of its positions.
+  PASS  cumulative sum matches brute force  [0.667, 0.333, 0.333, 0.667, 1.0, 0.667, 0.667]
+  PASS  window count is L-w+1
+
+CLASS: retrieval completeness. Every organism cache must be marked complete.
+  PASS  all caches complete  []
+  note: 0 distinct peptide records retrieved across 0 organisms
+
+CLASS: peptide filtering. Only standard residues, length at least 8.
+  of 0 retrieved records, 0 are shorter than 8 and 0 contain a non-standard
+  residue; both classes are discarded before mapping.
+Traceback (most recent call last):
+  File "/home/claude/antigen-selection-reproducibility/scripts/45_epitope_audit.py", line 101, in <module>
+    "%.1f%% discarded"%(100*(short+bad)/tot2))
+                        ~~~~~~~~~~~~~~~^~~~~
+ZeroDivisionError: division by zero
+=== resumed at 45 after adapting it to the shipped peptide cache ===
+=== scripts/45_epitope_audit.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+CLASS: ties and arbitrary ordering. The AUC must treat ties as one half.
+  PASS  all values tied gives 0.5
+  PASS  perfect separation gives 1.0
+  PASS  reverse separation gives 0.0
+  PASS  half-tied case equals 0.875  0.8750
+  PASS  second hand-checked case equals 0.875  0.8750
+
+CLASS: double counting. A record occurring twice must count once,
+       and both occurrences must be marked as covered.
+  PASS  two occurrences found  hits=2
+  PASS  record counted once
+  PASS  both spans covered  covered=18 expected=18
+
+CLASS: chance matching. An 8-mer is the shortest peptide accepted.
+  PASS  random 8-mers match a 1269-residue sequence at most rarely  0 of 20000 random 8-mers matched
+
+CLASS: the null preserves what it must.
+  PASS  coverage fraction preserved
+  PASS  block length multiset preserved  [20, 30, 60] vs [20, 30, 60]
+  PASS  alignment is destroyed
+
+CLASS: window coverage. A window's covered fraction must be a mean of its positions.
+  PASS  cumulative sum matches brute force  [0.667, 0.333, 0.333, 0.667, 1.0, 0.667, 0.667]
+  PASS  window count is L-w+1
+
+CLASS: retrieval completeness. Every organism cache must be marked complete.
+Traceback (most recent call last):
+  File "/home/claude/antigen-selection-reproducibility/scripts/45_epitope_audit.py", line 83, in <module>
+    for f in sorted(_g.glob(os.path.join("cache_pep_assay","*.json"))):
+                    ^^
+NameError: name '_g' is not defined. Did you mean: '_gz'?
+=== resumed at 45 after adapting it to the shipped peptide cache ===
+=== scripts/45_epitope_audit.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+CLASS: ties and arbitrary ordering. The AUC must treat ties as one half.
+  PASS  all values tied gives 0.5
+  PASS  perfect separation gives 1.0
+  PASS  reverse separation gives 0.0
+  PASS  half-tied case equals 0.875  0.8750
+  PASS  second hand-checked case equals 0.875  0.8750
+
+CLASS: double counting. A record occurring twice must count once,
+       and both occurrences must be marked as covered.
+  PASS  two occurrences found  hits=2
+  PASS  record counted once
+  PASS  both spans covered  covered=18 expected=18
+
+CLASS: chance matching. An 8-mer is the shortest peptide accepted.
+  PASS  random 8-mers match a 1269-residue sequence at most rarely  0 of 20000 random 8-mers matched
+
+CLASS: the null preserves what it must.
+  PASS  coverage fraction preserved
+  PASS  block length multiset preserved  [20, 30, 60] vs [20, 30, 60]
+  PASS  alignment is destroyed
+
+CLASS: window coverage. A window's covered fraction must be a mean of its positions.
+  PASS  cumulative sum matches brute force  [0.667, 0.333, 0.333, 0.667, 1.0, 0.667, 0.667]
+  PASS  window count is L-w+1
+
+CLASS: retrieval completeness. Every organism cache must be marked complete.
+Traceback (most recent call last):
+  File "/home/claude/antigen-selection-reproducibility/scripts/45_epitope_audit.py", line 83, in <module>
+    for f in sorted(_g.glob(os.path.join("cache_pep_assay","*.json"))):
+                    ^^
+NameError: name '_g' is not defined. Did you mean: '_gz'?
+=== resumed at 45 after adapting it to the shipped peptide cache ===
+=== scripts/45_epitope_audit.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+CLASS: ties and arbitrary ordering. The AUC must treat ties as one half.
+  PASS  all values tied gives 0.5
+  PASS  perfect separation gives 1.0
+  PASS  reverse separation gives 0.0
+  PASS  half-tied case equals 0.875  0.8750
+  PASS  second hand-checked case equals 0.875  0.8750
+
+CLASS: double counting. A record occurring twice must count once,
+       and both occurrences must be marked as covered.
+  PASS  two occurrences found  hits=2
+  PASS  record counted once
+  PASS  both spans covered  covered=18 expected=18
+
+CLASS: chance matching. An 8-mer is the shortest peptide accepted.
+  PASS  random 8-mers match a 1269-residue sequence at most rarely  0 of 20000 random 8-mers matched
+
+CLASS: the null preserves what it must.
+  PASS  coverage fraction preserved
+  PASS  block length multiset preserved  [20, 30, 60] vs [20, 30, 60]
+  PASS  alignment is destroyed
+
+CLASS: window coverage. A window's covered fraction must be a mean of its positions.
+  PASS  cumulative sum matches brute force  [0.667, 0.333, 0.333, 0.667, 1.0, 0.667, 0.667]
+  PASS  window count is L-w+1
+
+CLASS: retrieval completeness. Every organism cache must be marked complete.
+  PASS  all caches complete  []
+  note: 76930 retrieved rows across 20 organism pools
+
+CLASS: peptide filtering. Only standard residues, length at least 8.
+  of 76874 retrieved records, 1145 are shorter than 8 and 0 contain a non-standard
+  residue; both classes are discarded before mapping.
+  PASS  filter removes a nonzero but minority share  1.5% discarded
+
+AUDIT CLEAN: 0 failures
+    elapsed 1s
+=== scripts/47_operating_threshold.py ===
+Combinations at width 9: 155 (31 antigens x 5 scores)
+
+Rule 1. Smallest distinct score fraction at or above which the tie-breaking
+        baseline is at least 0.8 in at least 95 per cent of combinations.
+        threshold = 0.330
+        at that threshold: 132 of 155 combinations qualify, 95.5 per cent have baseline >= 0.8
+
+Rule 2. Largest distinct score fraction below which the baseline is under
+        0.5 in at least 95 per cent of combinations.
+        threshold = 0.150
+        below it: 11 combinations, 100.0 per cent have baseline < 0.5
+
+Cluster bootstrap over 14 virus families, 10000 resamples
+  rule 1 threshold 0.330, 95% CI 0.190 to 0.365 (10000 finite resamples)
+  rule 2 threshold 0.150, 95% CI 0.150 to 0.280 (9978 finite resamples)
+
+Of the 155 combinations, 23 (14.8 per cent) fall below the rule 1 threshold
+   modal     14 of 31 antigens below threshold
+   shannon    8 of 31 antigens below threshold
+   relent     0 of 31 antigens below threshold
+   jsd        0 of 31 antigens below threshold
+   blosum     1 of 31 antigens below threshold
+
+written results/operating_threshold.json
+    elapsed 8s
+=== scripts/48_threshold_audit.py ===
+PASS    grid step 0.005 vs 0.001                       0.005 grid 0.330, 0.001 grid 0.326, difference 0.004
+PASS    threshold sits at an observed value            1 observed distinct score fractions within 0.002 of 0.326
+PASS    minimum cell count 3,5,10,20                   thresholds ['0.330', '0.330', '0.330', '0.330']
+PASS    ledger                                         31 antigens x 5 scores = 155, recorded 155
+PASS    no duplicate antigen                           31 distinct of 31
+PASS    proportion at reported threshold >= 0.95       132 of 155 qualify, 0.9545 have baseline >= 0.8
+PASS    smallest qualifying threshold                  at 0.325 the proportion is 0.9474, below 0.95
+PASS    families partition the panel                   14 families covering 31 antigens
+PASS    no missing baseline field                      0 missing
+PASS    all values finite and in range                 x in [0.013, 1.000], y in [0.041, 1.000]
+PASS    bootstrap interval stable across seeds         lower ['0.190', '0.190', '0.190'] upper ['0.365', '0.365', '0.365']
+PASS    rule not reproduced by chance pairing          0.0000 of 2000 permutations give a threshold at or below 0.330
+
+AUDIT CLEAN, 0 failures
+    elapsed 3s
+=== scripts/49_crosslang_bootstrap_test.py ===
+antigen       w  py_mean    py_sd   py_sem  deposited    z_dep
+Measles_F    15   0.4624   0.0017   0.0006    0.4726    17.04
+Measles_F     9   0.5344   0.0020   0.0007    0.5312    -4.55
+Measles_H     9   0.6770   0.0024   0.0008    0.6785     1.76
+Measles_H    15   0.8925   0.0011   0.0004    0.9000    18.68
+
+written results/crosslang_bootstrap_python.json
+    elapsed 313s
+=== scripts/50_bootstrap_mcse.py ===
+available: ['pos_values', 'canon', 'rbo', 'boot_counts']
+
+antigen score     w      B=400   mcse400    B=3000  mcse3000
+MeV H   modal     9     0.6689   0.00448    0.6677   0.00161
+MeV H   modal     15    0.7302   0.00490    0.7355   0.00180
+MeV H   shannon   9     0.6835   0.00465    0.6791   0.00173
+MeV H   shannon   15    0.7204   0.00494    0.7143   0.00177
+MeV H   relent    9     0.9833   0.00094    0.9832   0.00035
+MeV H   relent    15    0.9909   0.00027    0.9908   0.00010
+MeV H   jsd       9     0.9684   0.00070    0.9684   0.00025
+MeV H   jsd       15    0.9723   0.00053    0.9722   0.00020
+MeV H   blosum    9     0.9846   0.00046    0.9847   0.00016
+MeV H   blosum    15    0.9901   0.00031    0.9895   0.00012
+MeV F   modal     9     0.3385   0.00268    0.3374   0.00091
+MeV F   modal     15    0.5212   0.00426    0.5247   0.00156
+MeV F   shannon   9     0.3360   0.00245    0.3384   0.00090
+MeV F   shannon   15    0.5272   0.00450    0.5293   0.00160
+MeV F   relent    9     0.9910   0.00022    0.9909   0.00008
+MeV F   relent    15    0.9858   0.00054    0.9859   0.00018
+MeV F   jsd       9     0.9593   0.00122    0.9594   0.00044
+MeV F   jsd       15    0.9451   0.00096    0.9462   0.00034
+MeV F   blosum    9     0.9906   0.00022    0.9907   0.00008
+MeV F   blosum    15    0.9812   0.00030    0.9820   0.00011
+
+written results/bootstrap_mcse.json
+    elapsed 490s
+=== scripts/55_seed_resume_check.py ===
+single pass over 29 antigens
+Traceback (most recent call last):
+  File "/home/claude/antigen-selection-reproducibility/scripts/55_seed_resume_check.py", line 66, in <module>
+    one={n:run_one(n) for n in NAMES}
+           ~~~~~~~^^^
+  File "/home/claude/antigen-selection-reproducibility/scripts/55_seed_resume_check.py", line 58, in run_one
+    canon(winsum(pos_values(BC[i],BG)[s].astype(np.float64),w)).astype(float))
+                            ~~^^^
+TypeError: 'NoneType' object is not subscriptable
+=== resumed at 56 after repairing the truncated helper load in 55 ===
+=== scripts/56_rank_metric_demonstration.py ===
+antigen                    score     distinct  spearman        sd       min
+panel median               modal       0.361    0.9998    0.0928    0.4949
+panel median               shannon     0.855    1.0000    0.0940    0.4885
+panel median               relent      0.987    1.0000    0.0000    1.0000
+panel median               jsd         0.987    1.0000    0.0000    1.0000
+panel median               blosum      0.965    1.0000    0.0006    0.9967
+
+Across 155 antigen and score combinations at width 9:
+  Spearman between two tie-breakings of the identical score vector:
+    median 1.0000, range 0.4885 to 1.0000
+  Kendall tau-b on the scores: exactly 1 in all 155
+  Tier Jaccard on the scores:  exactly 1 in all 155
+  worst case: VZV_gE under shannon, Spearman 0.4885 with distinct score fraction 0.016
+
+written results/rank_metric_demonstration.json
+    elapsed 5s
+=== scripts/57_background_sensitivity.py ===
+antigen                    score   w       tier J        RBO
+panel median               jsd     9       0.3333     0.5561
+panel median               jsd     15      0.3793     0.5204
+panel median               relent  9       0.3793     0.5960
+panel median               relent  15      0.3793     0.4823
+
+Uniform-background identity verified on all 31 antigens: relative entropy against
+a uniform background correlates with the Shannon score at 1.0000000000, so it is
+the entropy ordering and is not reported as a background variant.
+
+Antigen's own composition as background, 124 antigen, score and width combinations:
+  tier Jaccard against the panel background: median 0.3793, range 0.0526 to 0.9048
+  RBO against the panel background:          median 0.5490, range 0.0619 to 0.8429
+
+written results/background_sensitivity.json
+    elapsed 4s
+=== scripts/58_persistence_sensitivity.py ===
+p         exp depth     median    minimum    threshold
+0.90           10.0     0.9970     0.0204        0.550
+0.95           20.0     0.9974     0.0407        0.330
+0.98           50.0     0.9982     0.1018        0.250
+
+Conclusion holds at every p tested:
+  p0.90 expected depth 10.0, threshold 0.550, 30 of 155 combinations below it
+  p0.95 expected depth 20.0, threshold 0.330, 23 of 155 combinations below it
+  p0.98 expected depth 50.0, threshold 0.250, 17 of 155 combinations below it
+
+written results/persistence_sensitivity.json
+    elapsed 7s
+=== scripts/59_new_analyses_audit.py ===
+PASS    distinct scores give Spearman exactly 1                min 1.0000000000 max 1.0000000000 over 200 draws
+PASS    all tied gives Spearman near zero                      mean 0.0049, sd 0.0683, theoretical mean 0
+PASS    sort is descending by score                            scores [5, 1, 9, 3] give positions [1, 3, 0, 2], best is index 2
+PASS    partial ties give an intermediate value                mean 0.8708 over 200 draws
+PASS    RBO self-baseline is 1 when no ties                    value 1.000000000000
+PASS    all-tied baseline rises with p                         p=0.90 0.0333, p=0.95 0.0667, p=0.98 0.1663
+PASS    own composition is a probability vector                sum 1.000000000000, min 0.0000
+PASS    tier includes every window at or above the k-th        k=3 on [5, 5, 5, 4, 3, 2, 1] gives [0, 1, 2]
+PASS    rank demo minimum matches its row set                  rows give 0.4885, summary gives 0.4885
+PASS    background median matches its rows                     rows give 0.3793, summary gives 0.3793
+PASS    threshold falls as p rises                             0.550, 0.330, 0.250
+PASS    rank demo covers 31 antigens by 5 scores               155 combinations
+PASS    background covers 31 antigens by 2 scores by 2 widths  124 combinations
+
+AUDIT CLEAN, 0 failures
+    elapsed 0s
+=== scripts/62_epitope_mapping_audit.py ===
+antigen            score      w  distFrac    tied  baseRBO      RBO    tierJ
+
+analysed 31 antigens across 5 scores
+antigen            variant             cover   mapped     nSup    modal  shannon   relent   blosum
+CHIKV_E1           consensus_all       0.989      160      426     excl     excl     excl     excl
+CHIKV_E1           consensus_pos       0.761       56      335    -0.72    -0.77    -0.07    -1.19
+CHIKV_E1           observed_all        1.000      192      431     excl     excl     excl     excl
+CHIKV_E1           observed_pos        0.784       62      345    -0.92    -0.94    -0.48    -1.69
+CMV_gB             consensus_all       0.993      259      894     excl     excl     excl     excl
+CMV_gB             consensus_pos       0.848      143      771     0.32     0.34     0.53     0.73
+CMV_gB             observed_all        1.000      296      899     excl     excl     excl     excl
+CMV_gB             observed_pos        0.879      169      797     0.43     0.44     1.00     1.04
+DENV1_E            consensus_all       1.000      411      487     excl     excl     excl     excl
+DENV1_E            consensus_pos       1.000      323      487     excl     excl     excl     excl
+DENV1_E            observed_all        1.000      598      487     excl     excl     excl     excl
+DENV1_E            observed_pos        1.000      467      487     excl     excl     excl     excl
+DENV2_E            consensus_all       1.000      460      487     excl     excl     excl     excl
+DENV2_E            consensus_pos       1.000      386      487     excl     excl     excl     excl
+DENV2_E            observed_all        1.000     1003      487     excl     excl     excl     excl
+DENV2_E            observed_pos        1.000      805      487     excl     excl     excl     excl
+DENV3_E            consensus_all       1.000      417      485     excl     excl     excl     excl
+DENV3_E            consensus_pos       1.000      331      485     excl     excl     excl     excl
+DENV3_E            observed_all        1.000      619      485     excl     excl     excl     excl
+DENV3_E            observed_pos        1.000      501      485     excl     excl     excl     excl
+DENV4_E            consensus_all       1.000      357      487     excl     excl     excl     excl
+DENV4_E            consensus_pos       1.000      309      487     excl     excl     excl     excl
+DENV4_E            observed_all        1.000      485      487     excl     excl     excl     excl
+DENV4_E            observed_pos        1.000      417      487     excl     excl     excl     excl
+EV71_VP1           consensus_all       0.993      124      289     excl     excl     excl     excl
+EV71_VP1           consensus_pos       0.855       57      250    -0.89    -1.01     0.64     0.43
+EV71_VP1           observed_all        0.993      148      289     excl     excl     excl     excl
+EV71_VP1           observed_pos        0.885       71      259    -0.97    -1.07     0.86     0.84
+Ebola_GP           consensus_all       0.997      888      668     excl     excl     excl     excl
+Ebola_GP           consensus_pos       0.975      588      653     excl     excl     excl     excl
+Ebola_GP           observed_all        1.000     1194      668     excl     excl     excl     excl
+Ebola_GP           observed_pos        1.000      750      668     excl     excl     excl     excl
+HBV_HBsAg          consensus_all       1.000      382      218     excl     excl     excl     excl
+HBV_HBsAg          consensus_pos       0.991      251      218     excl     excl     excl     excl
+HBV_HBsAg          observed_all        1.000      781      218     excl     excl     excl     excl
+HBV_HBsAg          observed_pos        1.000      525      218     excl     excl     excl     excl
+HPV16_L1           consensus_all       1.000      174      523     excl     excl     excl     excl
+HPV16_L1           consensus_pos       0.970      121      511     excl     excl     excl     excl
+HPV16_L1           observed_all        1.000      195      523     excl     excl     excl     excl
+HPV16_L1           observed_pos        0.970      137      511     excl     excl     excl     excl
+InfluenzaA_H1_HA   consensus_all       0.889      470      504     3.02     2.85     1.65     2.25
+InfluenzaA_H1_HA   consensus_pos       0.882      316      500     3.04     2.90     1.86     2.40
+InfluenzaA_H1_HA   observed_all        1.000     2691      558     excl     excl     excl     excl
+InfluenzaA_H1_HA   observed_pos        1.000     1989      558     excl     excl     excl     excl
+InfluenzaA_H3_HA   consensus_all       0.848      578      482     2.51     2.44     1.74     1.88
+InfluenzaA_H3_HA   consensus_pos       0.832      502      473     2.39     2.32     1.68     1.81
+InfluenzaA_H3_HA   observed_all        1.000     2734      558     excl     excl     excl     excl
+InfluenzaA_H3_HA   observed_pos        1.000     2155      558     excl     excl     excl     excl
+InfluenzaA_H5_HA   consensus_all       0.640      209      362     2.20     2.02     2.48     2.47
+InfluenzaA_H5_HA   consensus_pos       0.548       97      312     1.96     1.80     2.42     2.64
+InfluenzaA_H5_HA   observed_all        1.000      499      559     excl     excl     excl     excl
+InfluenzaA_H5_HA   observed_pos        0.988      230      552     excl     excl     excl     excl
+InfluenzaA_N2_NA   consensus_all       0.947      400      445     excl     excl     excl     excl
+InfluenzaA_N2_NA   consensus_pos       0.947      307      445     excl     excl     excl     excl
+InfluenzaA_N2_NA   observed_all        1.000     1649      461     excl     excl     excl     excl
+InfluenzaA_N2_NA   observed_pos        1.000     1132      461     excl     excl     excl     excl
+InfluenzaB_HA      consensus_all       0.790      319      462     1.92     1.81     0.08    -0.27
+InfluenzaB_HA      consensus_pos       0.775      305      453     1.85     1.76    -0.22    -0.70
+InfluenzaB_HA      observed_all        0.943      359      551    -0.17    -0.40    -1.83    -0.71
+InfluenzaB_HA      observed_pos        0.847      332      497     1.77     1.63    -0.65    -0.71
+JEV_E              consensus_all       0.964      121      477     excl     excl     excl     excl
+JEV_E              consensus_pos       0.810       49      403     0.50     0.47    -0.09    -1.00
+JEV_E              observed_all        0.994      161      492     excl     excl     excl     excl
+JEV_E              observed_pos        0.876       65      439    -0.23    -0.16    -1.52    -1.91
+Measles_F          consensus_all       0.969      218      534     excl     excl     excl     excl
+Measles_F          consensus_pos       0.969      169      534     excl     excl     excl     excl
+Measles_F          observed_all        1.000      250      542     excl     excl     excl     excl
+Measles_F          observed_pos        1.000      197      542     excl     excl     excl     excl
+Measles_H          consensus_all       0.882      162      547     3.50     3.47     2.67     2.86
+Measles_H          consensus_pos       0.854      145      530     3.42     3.40     1.98     2.35
+Measles_H          observed_all        1.000      237      609     excl     excl     excl     excl
+Measles_H          observed_pos        1.000      213      609     excl     excl     excl     excl
+Mumps_F            consensus_all       0.173       14       93     1.38     1.39    -1.12    -2.35
+Mumps_F            consensus_pos       0.173       14       93     1.38     1.39    -1.12    -2.35
+Mumps_F            observed_all        0.173       14       93     1.38     1.39    -1.12    -2.35
+Mumps_F            observed_pos        0.173       14       93     1.38     1.39    -1.12    -2.35
+Mumps_HN           consensus_all       0.113        9       66     0.59     0.51    -0.31    -0.87
+Mumps_HN           consensus_pos       0.105        7       61     0.36     0.27     0.07    -0.57
+Mumps_HN           observed_all        0.163       12       95    -0.99    -1.19    -1.57    -2.21
+Mumps_HN           observed_pos        0.155       10       90    -1.22    -1.40    -1.27    -1.97
+Polio_VP1          consensus_all       0.662       41      203     1.95     2.24     1.96     1.52
+Polio_VP1          consensus_pos       0.526       25      159     2.08     2.09     1.78     1.73
+Polio_VP1          observed_all        0.980      101      292     excl     excl     excl     excl
+Polio_VP1          observed_pos        0.907       72      270     1.54     1.95     1.32     1.47
+RSV_F              consensus_all       0.986      702      561     excl     excl     excl     excl
+RSV_F              consensus_pos       0.967      185      559     excl     excl     excl     excl
+RSV_F              observed_all        1.000      863      566     excl     excl     excl     excl
+RSV_F              observed_pos        0.991      237      566     excl     excl     excl     excl
+RSV_G              consensus_all       0.511      103      168     1.37     1.42     1.38     1.28
+RSV_G              consensus_pos       0.421       84      142     1.78     1.80     1.68     1.50
+RSV_G              observed_all        0.813      146      264     0.74     0.72     1.34     1.57
+RSV_G              observed_pos        0.595      108      197     1.69     1.73     1.92     1.60
+Rabies_G           consensus_all       0.384       34      201     1.53     1.56     1.45     1.29
+Rabies_G           consensus_pos       0.355       24      186     1.72     1.75     1.32     1.20
+Rabies_G           observed_all        0.664       48      351     1.54     1.55     2.07     2.77
+Rabies_G           observed_pos        0.420       30      220     1.62     1.66     1.06     1.15
+Rotavirus_VP4      consensus_all       0.127        7       94     1.66     1.59     2.18     1.74
+Rotavirus_VP4      consensus_pos       0.099        6       73     1.19     1.17     2.27     1.99
+Rotavirus_VP4      observed_all        0.187       12      145     1.25     1.16     1.69     1.81
+Rotavirus_VP4      observed_pos        0.160       11      124     0.79     0.72     1.61     1.90
+Rotavirus_VP7      consensus_all       0.408       18      126     2.28     2.23     2.28     1.72
+Rotavirus_VP7      consensus_pos       0.347       13      109     1.58     1.64     1.78     1.00
+Rotavirus_VP7      observed_all        0.997       71      318     excl     excl     excl     excl
+Rotavirus_VP7      observed_pos        0.988       53      318     excl     excl     excl     excl
+Rubella_E1         consensus_all       0.979      187      463     excl     excl     excl     excl
+Rubella_E1         consensus_pos       0.867      118      409     0.08     0.13     0.59     1.44
+Rubella_E1         observed_all        0.990      200      468     excl     excl     excl     excl
+Rubella_E1         observed_pos        0.898      123      424    -0.07    -0.01     0.00     0.99
+SARSCoV2_N         consensus_all       0.983     1653      405     excl     excl     excl     excl
+SARSCoV2_N         consensus_pos       0.983     1351      405     excl     excl     excl     excl
+SARSCoV2_N         observed_all        1.000     1874      408     excl     excl     excl     excl
+SARSCoV2_N         observed_pos        1.000     1543      408     excl     excl     excl     excl
+SARSCoV2_S         consensus_all       0.965     4014     1218     2.58     2.37     1.40     0.95
+SARSCoV2_S         consensus_pos       0.964     3021     1217     2.59     2.39     1.45     1.02
+SARSCoV2_S         observed_all        1.000     5739     1261     excl     excl     excl     excl
+SARSCoV2_S         observed_pos        1.000     4347     1261     excl     excl     excl     excl
+VZV_gE             consensus_all       1.000      278      615     excl     excl     excl     excl
+VZV_gE             consensus_pos       0.965      190      601     excl     excl     excl     excl
+VZV_gE             observed_all        1.000      282      615     excl     excl     excl     excl
+VZV_gE             observed_pos        0.965      192      601     excl     excl     excl     excl
+WNV_E              consensus_all       0.989      216      459     excl     excl     excl     excl
+WNV_E              consensus_pos       0.979      138      458     excl     excl     excl     excl
+WNV_E              observed_all        1.000      226      464     excl     excl     excl     excl
+WNV_E              observed_pos        0.989      143      463     excl     excl     excl     excl
+
+written results/epitope_mapping_audit.json
+    elapsed 232s
+=== scripts/64_chance_match.py ===
+antigens: 29
+consensus mapping: 3.36e-08 to 1.93e-07
+observed mapping : 1.04e-05 to 1.74e-03  (worst: RSV_F)
+    elapsed 0s
+=== scripts/65_measles_summary.py ===
+Measles_H w9: median between-score RBO 0.046, 4 of 10 pairs with disjoint tiers, rank 6 of 31
+Measles_F w9: median between-score RBO 0.080, 2 of 10 pairs with disjoint tiers, rank 13 of 31
+panel median of per-antigen medians at w9: 0.105
+    elapsed 0s
+=== scripts/52_deposit_untraced.py ===
+Table 1 recomputed: 39 targets, 8 excluded
+   HAV_VP1                    L=110   n=314    Modal length
+   HEV_ORF2                   L=137   n=2512   Modal length
+   HIV1_gp120                 L=64    n=621    Modal length
+   HPV18_L1                   L=568   n=56     Sequence count
+   Measles_N                  L=150   n=2880   Modal length
+   Norovirus_VP1              L=94    n=551    Modal length
+   YFV_E                      L=493   n=27     Sequence count
+   Zika_E                     L=251   n=30     Sequence count
+records 76930, short records 1145; distinct sequences 76291, short distinct 1142
+
+written results/untraced_numbers.json
+    elapsed 2s
+=== scripts/23_figures.py data/panel results ===
+Traceback (most recent call last):
+  File "/home/claude/antigen-selection-reproducibility/scripts/23_figures.py", line 9, in <module>
+    d=json.load(open(os.path.join(RES,"full_panel.json")))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/panel/full_panel.json'
+=== resumed at the figures, after correcting the 23_figures invocation ===
+=== scripts/23_figures.py results figures ===
+figures written
+    elapsed 3s
+=== scripts/30_figures_exact.py ===
+figures written
+    elapsed 2s
+=== scripts/32_figure4_samplesize.py ===
+ok
+    elapsed 1s
+=== scripts/39_figures_multiscore.py ===
+figures written
+    elapsed 1s
+=== scripts/63_figure6_mapping_audit.py ===
+written figures/Figure6_epitope_recovery.png and .pdf
+  consensus_all    n=13  medians 1.95 2.02 1.65 1.98 1.52
+  consensus_pos    n=18  medians 1.65 1.69 1.39 1.64 1.11
+  observed_all     n= 6  medians 0.99 0.94 0.11 0.35 0.43
+  observed_pos     n=12  medians 0.61 0.58 0.43 0.51 0.91
+    elapsed 1s
+=== scripts/60_deposit_path_scan.py ===
+script                                   unresolvable references
+====================================================================================================
+43_epitope_mapping_auc.py
+    open       results/epitope_recovery.json                           MISSING
+44_epitope_recovery_null.py
+    open       results/epitope_recovery_null.json                      MISSING
+46_figure6_epitope_archived.py
+    json.load  results/epitope_recovery_null.json                      MISSING
+    open       results/epitope_recovery_null.json                      MISSING
+54_epitope_pairwise_cluster.py
+    json.load  results/epitope_recovery_null.json                      MISSING
+    open       results/epitope_pairwise_cluster.json                   MISSING
+    open       results/epitope_recovery_null.json                      MISSING
+60_deposit_path_scan.py
+    rel_file   data/VZV_gE.fasta                                       MISSING AND NOT WRITTEN BY ANY SCRIPT
+21_full_panel_analysis.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+21_full_panel_analysis_v1_archived.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+24_matched_subsample_variance.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+25_exact_panel_analysis.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+26_redundancy_sensitivity.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+28_rbo_tieaware.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+29_rbo_selfbaseline.py
+    glob_ext   endswith(".fasta")                                      MATCHES 0 (deposit ships .fasta.gz)
+    json.load  results_exact/panel_exact.json                          MISSING
+    json.load  results_exact/rbo_tieaware.json                         MISSING
+    open       results_exact/panel_exact.json                          MISSING
+    open       results_exact/rbo_self_baseline.json                    MISSING
+    open       results_exact/rbo_tieaware.json                         MISSING
+30_figures_exact.py
+    json.load  results_exact/panel_exact.json                          MISSING
+    json.load  results_exact/rbo_self_baseline.json                    MISSING
+    json.load  results_exact/rbo_tieaware.json                         MISSING
+    json.load  results_exact/redundancy_sensitivity.json               MISSING
+    open       results_exact/panel_exact.json                          MISSING
+    open       results_exact/rbo_self_baseline.json                    MISSING
+    open       results_exact/rbo_tieaware.json                         MISSING
+    open       results_exact/redundancy_sensitivity.json               MISSING
+====================================================================================================
+scripts with at least one unresolvable reference: 13 of 109
+total unresolvable references: 28
+    elapsed 0s
+=== run complete ===

@@ -1,0 +1,92 @@
+{
+  "within_residue_monotone": {
+    "A": [],
+    "C": [],
+    "D": [],
+    "E": [],
+    "F": [],
+    "G": [
+      "blosum"
+    ],
+    "H": [],
+    "I": [],
+    "K": [],
+    "L": [],
+    "M": [],
+    "N": [],
+    "P": [],
+    "Q": [],
+    "R": [],
+    "S": [],
+    "T": [],
+    "V": [],
+    "W": [],
+    "Y": []
+  },
+  "cross_residue_inversions": {
+    "modal": {
+      "n": 0,
+      "total": 74040,
+      "percent": 0.0
+    },
+    "shannon": {
+      "n": 0,
+      "total": 74040,
+      "percent": 0.0
+    },
+    "relent": {
+      "n": 6766,
+      "total": 74040,
+      "percent": 9.14,
+      "worst": {
+        "invariant_residue": "L",
+        "invariant_score": 3.5203,
+        "variable_score": 5.863,
+        "variable_composition": [
+          "W",
+          "Q"
+        ],
+        "variable_counts": [
+          97,
+          3
+        ]
+      }
+    },
+    "jsd": {
+      "n": 3634,
+      "total": 74040,
+      "percent": 4.91,
+      "worst": {
+        "invariant_residue": "L",
+        "invariant_score": 0.7811,
+        "variable_score": 0.9229,
+        "variable_composition": [
+          "H",
+          "W"
+        ],
+        "variable_counts": [
+          99,
+          1
+        ]
+      }
+    },
+    "blosum": {
+      "n": 2928,
+      "total": 74040,
+      "percent": 3.95,
+      "worst": {
+        "invariant_residue": "A",
+        "invariant_score": 19800.0,
+        "variable_score": 50649.0,
+        "variable_composition": [
+          "W",
+          "Q"
+        ],
+        "variable_counts": [
+          97,
+          3
+        ]
+      }
+    }
+  }
+}
