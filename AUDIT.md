@@ -1891,3 +1891,13 @@ one of the 3,066 fusion sequences is 550. No defect.
 superseded result file. A manuscript whose argument is that every number traces to a deposited file
 cannot cite an archive that contradicts it, so v1.0.1 is required and the data availability
 statement cites the version DOI of v1.0.1 rather than that of v1.0.0.
+
+**66. The supplement relation in `.zenodo.json` was pinned to a tag and went stale on the first
+bump.** The file carried `isSupplementTo https://github.com/AlexCaFu/antigen-selection-reproducibility/tree/v1.0.0`
+as a literal value. The v1.0.1 release therefore archived the correct tree, 19b3600, while telling
+DataCite it supplemented the v1.0.0 tree. The archived files and the version metadata were right;
+only the cross-reference was wrong. Caught by reading the minted record against DataCite rather
+than trusting the release. The field now names the repository rather than a tag, so it cannot go
+stale again, and the version-specific binding is carried by the Zenodo version DOI itself, which is
+what the manuscript cites. The published v1.0.1 record needs the same correction applied by hand,
+which Zenodo permits as a metadata edit without affecting the DOI.

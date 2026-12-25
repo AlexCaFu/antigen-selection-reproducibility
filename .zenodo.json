@@ -65,7 +65,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/AlexCaFu/antigen-selection-reproducibility/tree/v1.0.0",
+      "identifier": "https://github.com/AlexCaFu/antigen-selection-reproducibility",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
