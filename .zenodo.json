@@ -2,22 +2,73 @@
   "title": "Analysis code and results: score choice dominates conservation-based antigen selection across 31 viral antigens, with measles haemagglutinin and fusion protein as a worked pair",
   "upload_type": "software",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-25",
   "creators": [
-    { "name": "Serrano-Ortega, María Magdalena", "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico" },
-    { "name": "Hernández-Huerta, María Teresa", "affiliation": "SECIHTI, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico" },
-    { "name": "Fuentes-Ríos, Luz del Rosario", "affiliation": "Centro de Investigación Facultad de Medicina UNAM-UABJO, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico" },
-    { "name": "Nájera-Segura, Nahui Samanta", "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico" },
-    { "name": "Jarquín González, Efrén Emmanuel", "affiliation": "Dirección General de los Servicios de Salud de Oaxaca, Secretaria de Salud, Servicios de Salud de Oaxaca, Oaxaca, Mexico" },
-    { "name": "Pérez-Campos, Eduardo", "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México / Instituto Tecnológico de Oaxaca, Oaxaca, Mexico" },
-    { "name": "Moreno-Cabral, Sonia", "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico" },
-    { "name": "Castañeda-Hernández, Gilberto", "affiliation": "Departamento de Farmacología, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Mexico City, Mexico" },
-    { "name": "Cabrera-Fuentes, Héctor A.", "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico", "orcid": "0000-0002-8502-7098" }
+    {
+      "name": "Serrano-Ortega, María Magdalena",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico",
+      "orcid": "0000-0003-4007-2386"
+    },
+    {
+      "name": "Hernández-Huerta, María Teresa",
+      "affiliation": "SECIHTI, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico",
+      "orcid": "0000-0003-2182-2540"
+    },
+    {
+      "name": "Fuentes-Ríos, Luz del Rosario",
+      "affiliation": "Centro de Investigación Facultad de Medicina UNAM-UABJO, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico"
+    },
+    {
+      "name": "Nájera-Segura, Nahui Samanta",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico",
+      "orcid": "0009-0009-1802-7846"
+    },
+    {
+      "name": "Jarquín González, Efrén Emmanuel",
+      "affiliation": "Dirección General de los Servicios de Salud de Oaxaca, Secretaria de Salud, Servicios de Salud de Oaxaca, Oaxaca, Mexico",
+      "orcid": "0009-0009-4203-5555"
+    },
+    {
+      "name": "Pérez-Campos, Eduardo",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México / Instituto Tecnológico de Oaxaca, Oaxaca, Mexico",
+      "orcid": "0000-0001-6720-7952"
+    },
+    {
+      "name": "Moreno-Cabral, Sonia",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico",
+      "orcid": "0009-0002-9324-3791"
+    },
+    {
+      "name": "Castañeda-Hernández, Gilberto",
+      "affiliation": "Departamento de Farmacología, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Mexico City, Mexico",
+      "orcid": "0000-0001-9149-885X"
+    },
+    {
+      "name": "Cabrera-Fuentes, Héctor A.",
+      "affiliation": "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico",
+      "orcid": "0000-0002-8502-7098"
+    }
   ],
-  "keywords": ["antigen prioritization", "immunoinformatics", "sequence conservation", "ranking stability", "score ties", "rank-biased overlap", "reproducibility", "measles virus", "research software", "cluster bootstrap", "score degeneracy"],
+  "keywords": [
+    "antigen prioritization",
+    "immunoinformatics",
+    "sequence conservation",
+    "ranking stability",
+    "score ties",
+    "rank-biased overlap",
+    "reproducibility",
+    "measles virus",
+    "research software",
+    "cluster bootstrap",
+    "score degeneracy"
+  ],
   "related_identifiers": [
-    { "identifier": "https://github.com/AlexCaFu/antigen-selection-reproducibility/tree/v1.0.0", "relation": "isSupplementTo", "scheme": "url" }
+    {
+      "identifier": "https://github.com/AlexCaFu/antigen-selection-reproducibility/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ],
   "description": "Analysis code, curated sequence data with checksums, result files, figure scripts, two independent base R reimplementations and the full defect register for a study of whether conservation-based antigen selection reproduces across 31 viral antigens and five conservation scores, taking measles virus haemagglutinin and fusion protein as a worked pair. Every result file is produced by a single documented run of RUN_ALL.sh and verified by RUN_R.sh. The study concerns selection procedures and methodology. It identifies no vaccine candidate and makes no claim that any peptide is immunogenic, protective or safe. Peptide records are reproduced from the Immune Epitope Database with acknowledgement."
 }

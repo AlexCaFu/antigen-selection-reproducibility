@@ -8,14 +8,20 @@ sequence set and the chance-match probability grows with it. This script quantif
 the panel's own residue composition rather than a uniform alphabet, because the composition is
 skewed and a uniform calculation understates the probability by about a factor of four.
 
-Writes results/chance_match_by_mapping.json. AUDIT.md 50.
+The depth searched is the curated set, not the retrieved file. Curation keeps a sequence only
+if its length equals the reference length and it contains none but the twenty standard residues,
+as in 35_multiscore.py, and the earlier version of this script counted retrieved records instead.
+Two antigens sat at the retrieval cap of 20,000 and the discrepancy reached 1,541 sequences.
+
+Writes results/chance_match_by_mapping.json. AUDIT.md 50, repaired under 64.
 """
-import gzip, glob, json, os
+import gzip, glob, json, os, re
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(ROOT, "results")
 K = 8
+NON_STANDARD = r"[^ACDEFGHIKLMNPQRSTVWY]"
 
 bg = json.load(open(os.path.join(R, "panel_background.json")))
 f = np.array(bg["frequencies"], dtype=float)
@@ -31,17 +37,26 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "panel", "*.fasta.gz")))
     ag = os.path.basename(path).replace(".fasta.gz", "")
     if ag not in included:
         continue
-    n = tot = L = cur = 0
+    seqs = []; cur = []
     for line in gzip.open(path, "rt"):
         if line.startswith(">"):
             if cur:
-                tot += cur; n += 1; L = max(L, cur)
-            cur = 0
-        else:
-            cur += len(line.strip())
+                seqs.append("".join(cur))
+            cur = []
+        elif line.strip():
+            cur.append(line.strip())
     if cur:
-        tot += cur; n += 1; L = max(L, cur)
-    rows.append({"antigen": ag, "n_sequences": n, "modal_length": L,
+        seqs.append("".join(cur))
+    if not seqs:
+        continue
+    # The curation rule of 35_multiscore.py, which defines the set the mapping actually searches.
+    L = len(seqs[0])
+    seqs = [s for s in seqs if len(s) == L and not re.search(NON_STANDARD, s)]
+    n = len(seqs); tot = n * L
+    if n != ms[ag].get("n_sequences", n):
+        raise SystemExit("curated count for %s disagrees with multiscore.json: %d against %d"
+                         % (ag, n, ms[ag].get("n_sequences")))
+    rows.append({"antigen": ag, "n_curated_sequences": n, "reference_length": L,
                  "p_consensus": max(L - K + 1, 0) * p_site,
                  "p_observed": max(tot - (K - 1) * n, 0) * p_site})
 

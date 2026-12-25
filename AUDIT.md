@@ -1838,3 +1838,56 @@ overwrite an earlier one.
 `score_denominator` and `n_distinct_scores`; the script fails on that file with a type error rather
 than a clear message. It requires `panel_exact.json`. The usage line now says so. This cost a cycle
 today and would have cost one to any reader.
+
+## Round 19, 25 December 2026. Cross-platform R verification, and the chance-match estimand
+
+The R suite was run a second time on macOS under R 4.6.1, against the results of the single
+documented run. `verify_multiscore.R`: 2,232 fields compared, 0 disagreements. `verify_panel.R`:
+566 deterministic comparisons across the 31 antigens, 0 disagreements. `verify_new_analyses.R`:
+6 of 6. The counts match the Linux run under R 4.3.3 exactly, so every deterministic quantity in
+the manuscript now holds across two operating systems, two R builds and two BLAS implementations.
+Reading the per-antigen table of that run against the deposit exposed the following.
+
+**64. The chance-match control was computed on the retrieved set, not the set the mapping
+searches.** `64_chance_match.py` counted every record in `data/panel/*.fasta.gz`. The pipeline
+searches the curated set: `35_multiscore.py` keeps a sequence only where its length equals the
+reference length and it contains none but the twenty standard residues. Five antigens differ:
+DENV2 E 5,497 against 5,463, influenza A H3 haemagglutinin 20,000 against 19,215, mumps HN 140
+against 138, respiratory syncytial virus F 20,000 against 18,459, rubella E1 143 against 141.
+Two antigens standing at exactly 20,000 is the retrieval cap, not a count, and that was the tell.
+
+The arithmetic was right and the estimand was wrong. Repaired, the observed-sequence range moves
+from 1.039 by 10 to the power -5 through 1.738 by 10 to the power -3, down to 1.024 by 10 to the
+power -5 through 1.646 by 10 to the power -3, and the maximum changes identity from respiratory
+syncytial virus F to influenza A H3 haemagglutinin. Tied at the cap, respiratory syncytial virus F
+led on protein length, 574 residues against 566; curation removes 1,541 of its records against 785
+for H3, and the ordering reverses. The consensus-mapping range is unchanged at 3.356 by 10 to the
+power -8 through 1.934 by 10 to the power -7, since it depends on the reference length alone. The
+conclusion stands: the two mapping rules differ by four orders of magnitude.
+
+The manuscript reported the superseded bound and named the wrong antigen as the maximum. Both are
+corrected, and the sentence now says which set is searched. The repaired script raises if its
+curated count disagrees with `multiscore.json`, so the two can no longer drift apart in silence.
+The recomputation was confirmed by an independent implementation that replicates the curation rule
+and reproduces the deposited sequence count for all 29 antigens before any value is compared.
+
+**65. A field named for the mode held the maximum.** The same script wrote `modal_length` while
+computing `max`. On this panel the maximum equals the mode for all 29 included antigens, so no
+reported value was wrong, but on a panel where they diverge it would have emitted a false modal
+length without failing. The field is now `reference_length`, which is what the curation rule uses,
+and `n_sequences` is now `n_curated_sequences`. The related construction in `35_multiscore.py`,
+which takes the first record's length as the reference, is recorded and not repaired: changing it
+would move every deposited number, and the first record's length is in fact the modal length for
+all 37 panel files and for both measles files.
+
+A false alarm of ours, recorded because it nearly reached this register as a finding. Measuring
+`seqs_H.txt` and `seqs_F.txt` by raw line length gave modal lengths of 631 and 564 against the 617
+and 550 the manuscript reports, a gap of exactly 14 in both. The files are TSV, read as such at
+line 156 of `35_multiscore.py`, and 14 is the width of the accession, the genotype and their two
+tabs. Parsed correctly, every one of the 4,185 haemagglutinin sequences is 617 residues and every
+one of the 3,066 fusion sequences is 550. No defect.
+
+**Consequence for the deposit.** Version 1.0.0, archived under 10.5281/zenodo.25638694, carries the
+superseded result file. A manuscript whose argument is that every number traces to a deposited file
+cannot cite an archive that contradicts it, so v1.0.1 is required and the data availability
+statement cites the version DOI of v1.0.1 rather than that of v1.0.0.
