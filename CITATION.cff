@@ -1,41 +1,52 @@
 cff-version: 1.2.0
 message: "If you use this software or these results, please cite the archived release."
-title: "antigen-selection-reproducibility: reproducibility of conservation-based antigen prioritization in measles H and F"
+title: "antigen-selection-reproducibility: analysis code and results for score choice in conservation-based antigen selection"
 abstract: >-
-  Analysis code, sequence provenance and result files for an assessment of
-  whether conservation-based ranking of candidate epitope windows in measles
-  virus hemagglutinin and fusion glycoproteins is reproducible under
-  resampling, subsampling, genotype stratification and preprocessing choices.
+  Analysis code, sequence provenance, result files and two independent base R
+  reimplementations for an assessment of whether conservation-based selection of
+  candidate epitope windows reproduces across 31 viral antigens under five
+  conservation scores, taking measles virus haemagglutinin and fusion protein as a
+  worked pair. Every result file is produced by a single documented run.
 type: software
 license: MIT
-version: "2.5.0"
-date-released: "2026-11-18"
+version: "1.0.0"
+date-released: "2026-12-25"
 authors:
   - family-names: "Serrano-Ortega"
     given-names: "María Magdalena"
+    affiliation: "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
   - family-names: "Hernández-Huerta"
     given-names: "María Teresa"
+    affiliation: "SECIHTI, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico"
   - family-names: "Fuentes-Ríos"
     given-names: "Luz del Rosario"
+    affiliation: "Centro de Investigación Facultad de Medicina UNAM-UABJO, Facultad de Medicina y Cirugía, Universidad Autónoma Benito Juárez de Oaxaca, Oaxaca 68020, Mexico"
   - family-names: "Nájera-Segura"
     given-names: "Nahui Samanta"
+    affiliation: "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
   - family-names: "Jarquín González"
     given-names: "Efrén Emmanuel"
+    affiliation: "Dirección General de los Servicios de Salud de Oaxaca, Secretaria de Salud, Servicios de Salud de Oaxaca, Oaxaca, Mexico"
   - family-names: "Pérez-Campos"
     given-names: "Eduardo"
+    affiliation: "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México / Instituto Tecnológico de Oaxaca, Oaxaca, Mexico"
   - family-names: "Moreno-Cabral"
     given-names: "Sonia"
+    affiliation: "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
   - family-names: "Castañeda-Hernández"
     given-names: "Gilberto"
+    affiliation: "Departamento de Farmacología, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Mexico City, Mexico"
   - family-names: "Cabrera-Fuentes"
     given-names: "Héctor A."
+    affiliation: "División de Estudios de Posgrado e Investigación, Tecnológico Nacional de México, Instituto Tecnológico de Tijuana, Baja California, Mexico"
     orcid: "https://orcid.org/0000-0002-8502-7098"
 keywords:
-  - measles
-  - reverse vaccinology
+  - antigen prioritization
   - immunoinformatics
+  - sequence conservation
+  - ranking stability
+  - score ties
+  - rank-biased overlap
   - reproducibility
-  - benchmark stability
-  - hemagglutinin
-  - fusion protein
+  - measles virus
 repository-code: "https://github.com/AlexCaFu/antigen-selection-reproducibility"
